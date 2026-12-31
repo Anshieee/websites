@@ -1,0 +1,131 @@
+[
+  {
+    "id": "press",
+    "name": "Stripe Press",
+    "url": "https://stripe.press/",
+    "frames": [
+      {
+        "file": "19.jpg",
+        "view": "archive cover"
+      }
+    ]
+  },
+  {
+    "id": "play",
+    "name": "Playdate",
+    "url": "https://play.date/",
+    "frames": [
+      {
+        "file": "17.jpg",
+        "view": "archive cover"
+      },
+      {
+        "file": "17-0.jpg",
+        "view": "archive detail 1"
+      },
+      {
+        "file": "17-1.jpg",
+        "view": "archive detail 2"
+      },
+      {
+        "file": "17-2.jpg",
+        "view": "archive detail 3"
+      }
+    ]
+  },
+  {
+    "id": "lusion",
+    "name": "Lusion",
+    "url": "https://lusion.co/",
+    "frames": [
+      {
+        "file": "15.jpg",
+        "view": "archive cover"
+      },
+      {
+        "file": "15-0.jpg",
+        "view": "archive detail 1"
+      },
+      {
+        "file": "15-1.jpg",
+        "view": "archive detail 2"
+      },
+      {
+        "file": "15-2.jpg",
+        "view": "archive detail 3"
+      }
+    ]
+  },
+  {
+    "id": "zeitler",
+    "name": "Zeitler Design",
+    "url": "https://zeitlerdesign.com/",
+    "frames": [
+      {
+        "file": "2.jpg",
+        "view": "archive cover"
+      },
+      {
+        "file": "2-0.jpg",
+        "view": "archive detail 1"
+      },
+      {
+        "file": "2-1.jpg",
+        "view": "archive detail 2"
+      },
+      {
+        "file": "2-2.jpg",
+        "view": "archive detail 3"
+      }
+    ]
+  },
+  {
+    "id": "grids",
+    "name": "Grids S03",
+    "url": "https://grids03.obys.agency/",
+    "frames": [
+      {
+        "file": "8.jpg",
+        "view": "archive cover"
+      },
+      {
+        "file": "8-0.jpg",
+        "view": "archive detail 1"
+      }
+    ]
+  },
+  {
+    "id": "silencio",
+    "name": "Silencio",
+    "url": "https://silencio.es/",
+    "frames": [
+      {
+        "file": "12.jpg",
+        "view": "archive cover"
+      }
+    ]
+  },
+  {
+    "id": "watch",
+    "name": "Prägen Hätlen",
+    "url": "https://www.pragenhatlen.com/",
+    "frames": [
+      {
+        "file": "37.jpg",
+        "view": "archive cover"
+      },
+      {
+        "file": "37-0.jpg",
+        "view": "archive detail 1"
+      },
+      {
+        "file": "37-1.jpg",
+        "view": "archive detail 2"
+      },
+      {
+        "file": "37-2.jpg",
+        "view": "archive detail 3"
+      }
+    ]
+  }
+]

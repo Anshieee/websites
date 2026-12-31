@@ -1,0 +1,27 @@
+path	git_blob_sha1	bytes	mode	source_provenance
+dist/assets/payload-01.js	f32e402657981388ac7e12e5ed5593b2f6b8b219	8157777	100644	hosted v4 original Site tracked source
+dist/assets/payload-02.js	9ce1bacf330873069de326a72d8546a04bc68301	8306882	100644	hosted v4 original Site tracked source
+dist/assets/payload-03.js	f1a1585a1e02f22b6dd05a2dfc9a7a554c4be6ad	8905154	100644	hosted v4 original Site tracked source
+dist/assets/payload-04.js	16572df9c1e7f7732d27c36b7724c69bdad9cd48	9219730	100644	hosted v4 original Site tracked source
+dist/assets/payload-05.js	fb84af2134046e1b7e6ffe61e9857bec41fd3817	4598598	100644	hosted v4 original Site tracked source
+dist/assets/raincheck-bootstrap-floor-r4.js	0b303b70c94df6e9b58aab0d10828f4c7a97b4a5	5187	100644	hosted v4 original Site tracked source
+dist/assets/raincheck-bootstrap-r3.css	b7432540f7dfa1551499512b87836fac6e9cf18b	2057	100644	hosted v4 original Site tracked source
+dist/assets/raincheck-error-r3.js	5521256e65cd6e9ab1a6e1cc7e6ea0fdb461cb18	2146	100644	hosted v4 original Site tracked source
+dist/assets/raincheck-runtime-floor-r4.js	036e4c1ba52bbdd74ba23a111f50f9e3d8780444	3580446	100644	hosted v4 original Site tracked source
+dist/index.html	5c2f12ea451432ba4f49dfa7b8f42b58b0a55d07	39445	100644	hosted v4 original Site tracked source
+offline/After-Hours-Night-Mart-Threshold-Reproduction.md	f74e0f1041f32a2927eb68ed936849006de527cf	2540	100644	separate offline milestone original recipe
+offline/After-Hours-Night-Mart-Threshold-Source.py	b0e286dfb5a2a5d25fe178f9265d88691de46e91	14866	100644	separate offline milestone original recipe
+recovery/README.md	c7c9a8d483e9f73f29f1768c28ba4e35728d4ee5	4068	100644	exact extracted authored v4 release/QA source
+recovery/production-qa/assemble-host-launch-rc.py	5ae0ac84df4b057522deecb7440cb5befacb4a03	1842	100644	exact extracted authored v4 release/QA source
+recovery/production-qa/assemble-host-reflection-rc.py	86c7bea4d29248c4e99b2cc5079a375aba543e98	4649	100644	exact extracted authored v4 release/QA source
+recovery/production-qa/host-input-patch.py	fa3268902783f4c2116d5b5f766588ae0418c17d	6245	100644	exact extracted authored v4 release/QA source
+recovery/production-qa/host-reflection-rc-manifest.json	cd51ef7dbdf055aba1adc03bade01be706fb1551	1397	100644	exact extracted authored v4 release/QA source
+recovery/production-qa/host-reflection-smoke.mjs	2c07942cd4206db3e46bc2e3f92440adb9069093	7262	100644	exact extracted authored v4 release/QA source
+recovery/production-qa/pack-raincheck-boot.py	e2a4d4d401d377cbb6b9c94d33a851c423f8a038	4848	100644	exact extracted authored v4 release/QA source
+recovery/production-qa/package-raincheck-site.py	6f0096556c8d430fc4e4d6bb444710167ca449bf	4439	100644	exact extracted authored v4 release/QA source
+recovery/production-qa/raincheck-bootstrap.css	b7432540f7dfa1551499512b87836fac6e9cf18b	2057	100644	exact extracted authored v4 release/QA source
+recovery/production-qa/raincheck-bootstrap.js	cdefe92849e6774415635f5c9163b620f2975bd8	5178	100644	exact extracted authored v4 release/QA source
+recovery/production-qa/rebuild-raincheck-floor-release.sh	b2fdce61b7300c51f66741ff1dbd21d3470a11a6	1351	100644	exact extracted authored v4 release/QA source
+recovery/production-qa/reflection-stability/check_projection.py	31ce261acbd7777937736b4252ed25cbfac86e14	1867	100644	exact extracted authored v4 release/QA source
+recovery/production-qa/reflection-stability/floor_reprojection.py	555d067a7955273de478f5e06fef578c80d4d16a	2702	100644	exact extracted authored v4 release/QA source
+recovery/production/raincheck_front_ui.py	9a65aa3b6cac21ba37c178b2ee46cb243407da7d	11804	100644	exact extracted authored v4 release/QA source

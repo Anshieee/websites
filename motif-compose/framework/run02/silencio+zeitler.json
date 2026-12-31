@@ -1,0 +1,18 @@
+[
+"Transit",
+"A luggage collection shifts from an inventory label to a campaign photograph. Pull the hangtag down to find the material notes.",
+"horizontal",
+3,
+"Drag to change the campaign frame.",
+"Drag to compare the materials.",
+"#edefe9",
+"#31281c",
+"#63483a",
+["Carry the thin capitals and barcode on a detachable inventory tag.","Make the canvas duffel and embossed initials from detail 3 the centre of the campaign."],
+[
+["b",550,320,1100,640,"#e7e9e3",0],
+["g","550:667:733",320,[["f",0,0,"467:810:1040","534:640:678",["2-2.jpg","2-1.jpg","2.jpg"],{"by":"u"}]],{"r":"0:0:-4"}],
+["g",32,0,[["t",0,60,"PORTER","Tight",50,"#211c18",-3,"start"],["t",0,105,"BAGS     /     OBJECTS","Mono",14,"#211c18",1,"start"],["t",0,411,"In","Italic",112,"#211c18",-5,"start"],["t",0,559,"Transit","Fine",151,"#211c18",-5,"start"]],{"z":".9:1:.8"}],
+["g","926:927:901","142 q 178 * +",[["b",6,7,164,236,"#272823",0,{"a":0.26}],["b",0,0,164,236,"#faf6e8",1],["o",0,-95,8,8,"#59472f"],["b",0,-299,2,410,"#51492c",0],["t",0,-48,["No. 01","No. 02","No. 03"],"Fine",41,"#272014",0,"middle",{"by":"u"}],["t",0,-3,["Canvas","Woven tape","Oak"],"Italic",29,"#272014",0,"middle",{"by":"u"}],["b","i 4 * 54 -",59,"i 11 * 3 % 1 +",54,"#171713",0,{"n":28}]],{"r":"0:11:15 p sin 9 * + q 12 * -","z":".9:.86:1.13"}],
+["t",34,605,"Autumn collection","Book",18,"#30251c",0,"start"]
+]]

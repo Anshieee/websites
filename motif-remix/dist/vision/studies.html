@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mix · Motif</title>
+<link rel="stylesheet" href="./fonts.css">
+<link rel="stylesheet" href="./mix.css">
+</head>
+<body>
+<header>
+<a class="brand" href="../" aria-label="Motif home"><svg width="28" height="28" viewBox="0 0 30 30"><g fill="none" stroke="#f04c20" stroke-width="2.1"><circle r="8" cx="10.5" cy="11"/><circle cx="19.5" cy="19" r="8"/></g></svg><span>Motif</span> Mix</a>
+<nav><button id="back" aria-label="Previous pair">←</button><button id="browse" aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 15 15" fill="currentColor"><path d="M0 0h6v6H0zM9 0h6v6H9zM0 9h6v6H0zM9 9h6v6H9z"/></svg>All pairs <span>15</span></button><button id="next" aria-label="Next pair">→</button></nav>
+<button id="download" class="pill" disabled><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 1v10m-4-4 4 4 4-4M2 10v4h12v-4"/></svg>design.md</button>
+</header>
+<main>
+<section id="frame"><div id="stage" tabindex="0" role="group" aria-label="Artwork. Drag or use arrow keys to explore. Press Enter to toggle detail."><svg id="art" viewBox="0 0 1100 640" aria-hidden="true"></svg></div></section>
+<section class="desk">
+<div class="meta"><strong id="name">Loading…</strong><span id="hint"></span><div class="actions"><button id="prev" aria-label="Previous item">‹</button><output id="page"></output><button id="forward" aria-label="Next item">›</button><button id="detail" aria-pressed="false">Detail</button><button id="focus" aria-label="Focus artwork" title="Focus artwork"><svg width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 7V2H7M11 2h5V7M2 11v5H7M11 16h5v-5"/></svg></button></div></div>
+<div class="strip" id="strip"></div>
+<div id="line"><div class="track"></div><input type="range" id="weight" aria-label="Influence of second source" min="0" max="1000" value="500" step="1"></div>
+<div class="ends"><button id="left"></button><button id="play" class="pill">Play mix</button><button id="right"></button></div>
+</section>
+</main>
+<dialog id="gallery"><div class="top"><h1>All pairs</h1><a href="./?run=02">Earlier studies</a><button id="close" aria-label="Close gallery">×</button></div><div id="rows"></div></dialog>
+<div id="error" role="alert" hidden></div>
+<script type="module" src="./mix.mjs"></script>
+</body></html>

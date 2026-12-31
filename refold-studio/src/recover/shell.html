@@ -1,0 +1,36 @@
+<div id="rfstudio" hidden>
+  <div class="rf-top">
+    <div class="rf-brand"><svg viewBox="0 0 36 36" aria-hidden="true">
+            <path d="M2 6 20 1l14 6-17 6Z" fill="#FAFAFA"/>
+            <path d="M2 6v20l15 9V13Z" fill="#747474"/>
+            <path d="M17 13 34 7v13L17 35Z" fill="#D4D4D4"/>
+            <path d="M17 13v22l17-15Z" fill="#A0A0A0"/>
+          </svg>Refold</div>
+    <div class="rf-switch"><button id="rf-recover" aria-pressed="true">Recover a banner</button><button id="rf-design" aria-pressed="false">Design for reuse</button></div>
+    <div class="rf-project"><button id="rf-workshop" data-ico="back" hidden>Workshop</button><button id="rf-open">Open</button><button id="rf-save">Save project</button></div>
+  </div>
+  <div id="rf-steps" class="rf-steps" aria-label="Workflow">
+    <button aria-pressed="true"><b>1</b> Banner</button>
+    <button disabled><b>2</b> Review</button>
+    <button disabled><b>3</b> Layout</button>
+    <button disabled><b>4</b> Fold</button>
+  </div>
+  <div class="rf-body">
+    <div class="rf-stage">
+      <div class="rf-stagebar"><div id="rf-status"></div><button id="rf-undo" aria-label="Undo edit">Undo</button><button id="rf-redo" aria-label="Redo edit">Redo</button></div>
+      <div class="rf-board" id="rf-board"><canvas id="rf-view" width="1040" height="640" role="img" aria-label="Banner with four adjustable corner handles"></canvas><canvas id="rf-model" hidden aria-label="3D product preview"></canvas><div id="rf-lens" hidden></div><div id="rf-drop" hidden>Drop your banner photo</div></div>
+      <div class="rf-bar" id="rf-bar"></div>
+      <div id="rf-caption" aria-live="polite"></div><div id="rf-strip" hidden></div>
+    </div>
+    <div class="rf-controls">
+      <div id="rf-panel"></div>
+      <div role="alert" id="rf-alert"></div>
+      <div class="rf-acts"><button id="rf-back">Back</button><button class="rf-main" id="rf-next">Straighten banner</button></div>
+    </div>
+  </div>
+  <input hidden type="file" id="rf-pick" accept="image/png,image/jpeg,image/webp">
+  <input hidden type="file" id="rf-load" accept="application/json,.json">
+
+  <div id="rf-output" hidden><strong id="rf-filelabel"></strong><button id="rf-dismiss">Close</button><label>If the download is blocked, copy the contents into a file with this name.<textarea id="rf-source" rows="3" readonly></textarea></label></div>
+</div>
+

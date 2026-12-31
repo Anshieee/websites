@@ -1,0 +1,74 @@
+{
+  "press": {
+    "observed": "The cover packs narrow spines along a common foot. A wide olive book projects above them with a small gold trace.",
+    "colors": [
+      "eae7dd",
+      "373929",
+      "b77728"
+    ],
+    "motion": [
+      1.4,
+      0.18
+    ]
+  },
+  "play": {
+    "observed": "The cover pairs a butter-yellow shell and offset crank with a dark screen. Detail 2 separates the casing into horizontal layers.",
+    "colors": [
+      "ffc632",
+      "201921",
+      "7c26cc"
+    ],
+    "motion": [
+      0.65,
+      0.38
+    ]
+  },
+  "lusion": {
+    "observed": "The cover crops tubular crosses around a white wordmark. Detail 3 pulls the black, white and cobalt pieces into a knot.",
+    "colors": [
+      "eff0fa",
+      "131525",
+      "294bff"
+    ],
+    "motion": [
+      1.65,
+      0.14
+    ]
+  },
+  "zeitler": {
+    "observed": "The cover splits a photograph and slim menu. Detail 1 repeats a looping brown ligature in blue columns. Detail 2 shows woven bands.",
+    "colors": [
+      "b0c5ce",
+      "3c2016",
+      "975435"
+    ],
+    "motion": [
+      1.3,
+      0.19
+    ]
+  },
+  "grids": {
+    "observed": "The cover places a numbered timetable to the right of a large void. In detail 1 square counters cut through heavy capitals.",
+    "colors": [
+      "f6f6f2",
+      "10100f",
+      "888882"
+    ],
+    "motion": [
+      0.8,
+      0.34
+    ]
+  },
+  "silencio": {
+    "observed": "On the cover two lines of fine capitals straddle a cylindrical pack. A narrow barcode sits near the right margin.",
+    "colors": [
+      "efeeeb",
+      "141412",
+      "959691"
+    ],
+    "motion": [
+      1.1,
+      0.21
+    ]
+  }
+}

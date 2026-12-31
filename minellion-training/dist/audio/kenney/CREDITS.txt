@@ -1,0 +1,10 @@
+Game sound effects by Kenney (CC0 1.0). These are locally hosted copies of the library clips.
+Impact Sounds: https://kenney.nl/assets/impact-sounds
+  impactMining_000, impactPlate_medium_000
+Interface Sounds: https://kenney.nl/assets/interface-sounds
+  click_001, click_002, confirmation_001, drop_002
+Sci-Fi Sounds: https://kenney.nl/assets/sci-fi-sounds
+  explosionCrunch_000
+Music Jingles: https://kenney.nl/assets/music-jingles
+  jingles_HIT09, jingles_NES12
+MP3 distributions and original-name mapping: https://github.com/manuel-palacio/brickstorm/blob/main/CREDITS.md

@@ -1,0 +1,548 @@
+{
+  "stamp": "770bd5858dad66c3db6e58a0cd90a0ff9c16606fed9e8f0d518c780352c2c08e",
+  "notes": "Compared the same 40% composition on old and new builds at 1862 × 1003 with a transparent popover. Only the active Mix dialog dims the new build. Compared Plissé and Veil photos at full size, checked six detail prints, 216 plate cases and Pleat phone and desktop sheets. All eighteen poses and the original portrait assets are unchanged.",
+  "run": {
+    "selection": {
+      "spec": {
+        "revision": "motif.director/1",
+        "ids": [
+          "zeitler",
+          "grids"
+        ],
+        "brief": "Browse six looks from one experimental fashion collection and inspect the construction of each garment.",
+        "evidence": "359a9c9d55d732c4c2f1d1b03ae3dc2814e26704bb33bb3c63585fd2e01f6a7f"
+      },
+      "observations": [
+        {
+          "id": "zeitler",
+          "signature": "The cover frames a tall, hairline menu inside warm still life. Detail 1 repeats an interlocked monogram like warp threads.",
+          "interaction": "The cover shows an open navigation panel with a close affordance. Propose pull-to-reveal for the layer beneath.",
+          "composition": "A soft inset project sample faces a strict slate half on the laptop. Detail 2 sets a single angled phone on a woven field.",
+          "personality": "Quiet, tactile studio. Objects look hand placed.",
+          "typography": "A narrow high-contrast serif in capitals carries navigation. Small practical type sits low.",
+          "imagery": "Low warm daylight, wood and plaster on the cover. Detail 3 gives a canvas bag and strap the hero role.",
+          "materials": "Walnut, ink blue, parchment, faded blue weave and monogrammed cloth.",
+          "motion": "No recorded movement. Infer slow unwrapping from the textile and the menu split.",
+          "density": "A small knot of information leaves room around the product.",
+          "navigation": "A vertical sequence of destinations with a tiny secondary contact block."
+        },
+        {
+          "id": "grids",
+          "signature": "Huge stepped black shapes on grey at the top of the cover. Detail 1 makes the negative space into letter counters.",
+          "interaction": "A scroll cue and timed rows suggest exploration by chapter. Propose grabbing a row to inspect it.",
+          "composition": "A full-width shallow masthead. The right half fills with ruled rows and the left stays empty down to the low title.",
+          "personality": "Pedagogical, exacting, with a playful disregard for how big type should be.",
+          "typography": "Geometric modular display letters against a tightly spaced low grotesk title. Tiny sans entries with hanging numerals.",
+          "imagery": "No conventional photos appear in either frame. The letter grid supplies the image.",
+          "materials": "Pure black ink, white paper and warm grey in the header.",
+          "motion": "No recorded movement. Suggest stepped alignment as the active row changes.",
+          "density": "Very dense horizontal courses against an exceptionally clear field.",
+          "navigation": "Number, chapter, duration. Seventeen entries lead the eye down the right edge."
+        }
+      ],
+      "concepts": {
+        "name": "Bias",
+        "continuity": "Keep the same selected look and its construction note across ratios, at either source boundary and when switching editions.",
+        "directions": [
+          {
+            "id": "pleat",
+            "name": "Pleat",
+            "gesture": "Pull the pleated image open",
+            "idea": "Pull the portrait sideways to unfold the garment. Pick another look to see how its fabric holds the folds.",
+            "arc": [
+              "Photo inset beside a tall slate menu",
+              "Monogram wallpaper with a desk print and a fluted edge",
+              "Full-bleed diptych with a vertical fan at the seam",
+              "Gallery accordion between two cropped neighbours",
+              "Freestanding pleated portrait splitting a giant type specimen",
+              "Portrait teased into unequal column modules under block type",
+              "Accordion drops into horizontal stepped treads",
+              "Side-on sample with a measured right index",
+              "Narrow proof at the edge of an overscale syllabus"
+            ]
+          },
+          {
+            "id": "pattern",
+            "name": "Pattern",
+            "gesture": "Slide a tailor’s circular inspection window over a print to switch between surface and line",
+            "idea": "Move the lens over the photograph to study its cut. Tap the lens to switch between the finished look and its line drawing.",
+            "arc": [
+              "Quiet atelier print on a warm table",
+              "Paired slate drafting board and portrait",
+              "Floating overlapping pin-up proofs on tinted cloth",
+              "Large sewing pattern and small offset front print",
+              "Six overlapping prints on a workbench, a circular window cuts through the top sheet",
+              "Single red drafting plate against a strip of contact prints",
+              "Numbered light table with all six looks spaced out",
+              "Bleached gridded plate facing a contact column",
+              "Chapter index with an enlarged line study"
+            ]
+          },
+          {
+            "id": "selvedge",
+            "name": "Selvedge",
+            "gesture": "Scrub through a continuous roll of runway stills",
+            "idea": "Wind a roll to compare the hem of one garment with the next.",
+            "arc": [
+              "Framed spool",
+              "Narrow upright bolt",
+              "Ribbon through a menu",
+              "Side-by-side rolls",
+              "Twisted catwalk",
+              "Straight sample strip",
+              "Rows of stop frames",
+              "One lateral cutting line",
+              "Ruled spool catalogue"
+            ]
+          },
+          {
+            "id": "stitch",
+            "name": "Stitch",
+            "gesture": "Trace a seam to reveal a look",
+            "idea": "Thread the construction lines to reveal the material underneath.",
+            "arc": [
+              "Handwritten invitation",
+              "Needle over an inset",
+              "Loose looping embroidery",
+              "Laced double spread",
+              "Continuous drawn figure",
+              "Pinpoint silhouette",
+              "Stitched paths across columns",
+              "Subdivided route map",
+              "Numbered seam chart"
+            ]
+          }
+        ]
+      },
+      "criteria": [
+        "source fidelity",
+        "useful gesture",
+        "range across nine layouts",
+        "distinctiveness",
+        "mobile clarity"
+      ],
+      "ranking": [
+        {
+          "id": "pleat",
+          "points": [
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "reason": "A fold is both a textile and a column. Pulling it flat reveals the image at any size. Preserve a clear face between creases.",
+          "total": 25
+        },
+        {
+          "id": "pattern",
+          "points": [
+            5,
+            5,
+            5,
+            5,
+            4
+          ],
+          "reason": "Lens reveals construction instead of enlarging a pixel. Its six prints can be crowded on a phone, so keep a single active proof there.",
+          "total": 24
+        },
+        {
+          "id": "selvedge",
+          "points": [
+            4,
+            3,
+            3,
+            3,
+            4
+          ],
+          "reason": "The roll connects a woven bag and a lecture list, but three adjacent designs still read as carousels.",
+          "total": 17
+        },
+        {
+          "id": "stitch",
+          "points": [
+            4,
+            2,
+            4,
+            5,
+            2
+          ],
+          "reason": "Connecting an embroidered mark to a diagram is apt. Tracing with a finger hides exactly the seam one wants to see.",
+          "total": 17
+        }
+      ]
+    },
+    "rounds": [
+      {
+        "stamp": "3d996c954685f2e5af06183fbf77841b8c2585e500a98a5d32c65ed6d2a30446",
+        "reviewer": "In-session visual model · browser contact sheets and interactive preview",
+        "issues": [
+          {
+            "edition": "pleat",
+            "view": "both",
+            "steps": [
+              5
+            ],
+            "problem": "Creases cut through the face, the letters nearly fuse and one sleeve almost touches the selector.",
+            "fix": "Keep the centre photograph recognisable. Soften the ridge near the face, leave more room for the swatches and refine tracking."
+          },
+          {
+            "edition": "pleat",
+            "view": "desktop",
+            "steps": [
+              6,
+              7
+            ],
+            "problem": "Some faces lose the forehead. The stairs cover the last two letters. Five tabs are equally wide.",
+            "fix": "Refocus the crop high, use a measured variable width, and place the type below the stairs."
+          },
+          {
+            "edition": "pleat",
+            "view": "phone",
+            "steps": [
+              3,
+              8,
+              9
+            ],
+            "problem": "Name grazes the hint on step 3, final two layouts read like the same page.",
+            "fix": "Make the inverted fan clear and use a separate action and position at step eight."
+          },
+          {
+            "edition": "pattern",
+            "view": "both",
+            "steps": [
+              4,
+              7
+            ],
+            "problem": "Step four touches title on phone. Step seven doubles the contact strip on both screen sizes.",
+            "fix": "Make the six exposures the selector. Keep all six available with a keyboard."
+          },
+          {
+            "edition": "pattern",
+            "view": "desktop",
+            "steps": [
+              6
+            ],
+            "problem": "Crop cuts off upper face and proof nearly touches the block name.",
+            "fix": "Reframe the print. Leave a full gutter."
+          },
+          {
+            "edition": "pleat",
+            "view": "both",
+            "steps": [
+              1,
+              9
+            ],
+            "problem": "Original and drawn mastheads double up. Navigation arrow renders as a missing glyph. Laptop sits in deep blue bars.",
+            "fix": "Use a moving opaque reveal at source boundaries, echo the photographic margin, replace font-dependent arrows and delay the new title until the photo has travelled."
+          },
+          {
+            "edition": "pattern",
+            "view": "both",
+            "steps": [
+              1,
+              9
+            ],
+            "problem": "Original and drawn mastheads double up. Navigation arrow renders as a missing glyph. Laptop sits in deep blue bars.",
+            "fix": "Use a moving opaque reveal at source boundaries, echo the photographic margin, replace font-dependent arrows and delay the new title until the photo has travelled."
+          }
+        ],
+        "changes": "Reframed the garments, softened pleat crests at the face, staggered the crop widths and gave the low title room. Changed the narrow rungs, removed the second light table navigator, cleared the step-four title, replaced the missing arrow and introduced an opaque source wipe."
+      },
+      {
+        "stamp": "15b330d84b11b6c967c5403666dddbaf7366c09c719e6f70d55332573c0bc5ac",
+        "reviewer": "In-session visual model · browser contact sheets and interactive preview",
+        "issues": [
+          {
+            "edition": "pleat",
+            "view": "both",
+            "steps": [
+              5,
+              6,
+              7
+            ],
+            "problem": "The fourth tab ends in the middle of the profile. Changing the number of creases mid-motion can pop and the stepped strips split the face.",
+            "fix": "Vary tab boundaries by garment. Keep a wider interval at each face, attenuate the adjacent creases, and flatten before switching strip count."
+          },
+          {
+            "edition": "pleat",
+            "view": "both",
+            "steps": [
+              1,
+              9
+            ],
+            "problem": "Some early endpoint previews show a miniature over the list and the moving crop crosses text.",
+            "fix": "Show the settled endpoint on direct entry, shrink the proof in its own column and delay secondary text."
+          },
+          {
+            "edition": "pattern",
+            "view": "both",
+            "steps": [
+              1,
+              9
+            ],
+            "problem": "Closing a source removes its background fill before the reveal has finished. Endpoint miniatures sit inside the entry list.",
+            "fix": "Match margin to actual visible frame. Settle the active sheet within the free column during an opaque wipe."
+          }
+        ],
+        "changes": "Defined six garment focal points, re-cut the five-panel arrangement, held adjacent stair treads level around the profile and flattened the sheet where panel count changes. Kept the source fill bound to its image throughout the wipe and stopped the print crossing the list."
+      },
+      {
+        "stamp": "538e27e7bbee9e5f1e2da413e64007d513f915fe64b2ce4b42eb372d3c02c386",
+        "reviewer": "In-session visual model · browser contact sheets and interactive preview",
+        "issues": [
+          {
+            "edition": "pattern",
+            "view": "both",
+            "steps": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "problem": "The aperture cuts from a photographed pose to a generic frontal garment. Silhouettes, folds, armholes and even the amount of the body visible do not match, and the scale has no basis.",
+            "fix": "Register a separate drawing to the actual image plane of each of the six portraits. Trace the visible edge, layering, folds and occlusions. Share one image transform across the lens and expose the same detail on reversal and resize."
+          }
+        ],
+        "changes": "Replaced all six unregistered frontal symbols with in-pose couture traces, matching silhouettes, figure occlusions, textile ridges and fold directions. Bound the aperture, both print sides and exported placement to a common photo transform, including interrupted reversals."
+      },
+      {
+        "stamp": "5693bb181158b906534a03d61f7feaccded85e3b78a3ce515249d102fe67512a",
+        "reviewer": "In-session visual model · browser contact sheets and interactive preview",
+        "issues": [
+          {
+            "edition": "pattern",
+            "view": "both",
+            "steps": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "problem": "The initial trace turns Plissé’s shaded arm into a thin round-ended opening. Sweep’s tulle is too angular, especially near the floor. A small lens on the dark coat loses much of its drape.",
+            "fix": "Follow the arm under its overlap, curve the transparent hem and strengthen the fine ridge work while keeping the same photograph coordinates."
+          }
+        ],
+        "changes": "Followed the dark arm beneath the pleat fan. Deepened the line hierarchy and directional hatching on the wool, added sleeve ribbing and eased the tulle silhouette into curves where the hem turns."
+      },
+      {
+        "stamp": "e35786167817831ccd282607b71a7b377b068c41ff4555c510d81ca1a202d4f1",
+        "reviewer": "In-session visual model · browser contact sheets and interactive preview",
+        "issues": [
+          {
+            "edition": "pleat",
+            "view": "both",
+            "steps": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "problem": "The 442 × 578 photographs are enlarged with plain canvas smoothing. The fixed backing resolution ignores stage magnification and drops during animation.",
+            "fix": "Sample each original once into a sharp reconstruction cache. Account for device and stage scale, maintain exact framing and keep every edition’s geometry and interaction."
+          },
+          {
+            "edition": "pattern",
+            "view": "both",
+            "steps": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "problem": "The 442 × 578 photographs are enlarged with plain canvas smoothing. The fixed backing resolution ignores stage magnification and drops during animation.",
+            "fix": "Sample each original once into a sharp reconstruction cache. Account for device and stage scale, maintain exact framing and keep every edition’s geometry and interaction."
+          }
+        ],
+        "changes": "Reconstruct a detail-preserving double-size photo texture once per look. Match the canvas to the physical stage and display resolution throughout motion. Use a larger drawing buffer on dense screens and remove a redundant filtered layer on Pattern. Both editions retain their original poses, palettes and gestures."
+      },
+      {
+        "stamp": "770bd5858dad66c3db6e58a0cd90a0ff9c16606fed9e8f0d518c780352c2c08e",
+        "reviewer": "In-session visual model · direct before/after comparison at reported scale, menu and popover tests, 216 plate cases and Pleat desktop and phone sheets. Existing composition and motion observations retained where layout, gesture and timing are unchanged.",
+        "issues": [],
+        "views": {
+          "pleat": {
+            "desktop": {
+              "stills": [
+                "Full laptop on warm extension",
+                "Menu has independent breathing room beside the portrait",
+                "Woven edge and fluted sheet are separable",
+                "Fan reads in front of a enlarged textile",
+                "Side exposures are smaller and clearly selectable",
+                "Split name frames the arch. Lower right is now clear",
+                "The red pleats and profile remain clear in the staggered slats.",
+                "The staircase clears the low title",
+                "Crisp little stencil with a deep accordion",
+                "Short index and wide white field echo the lecture list",
+                "Original Grids title at bottom"
+              ],
+              "forward": [
+                "Card appears inside left half",
+                "Sheet travels right before list settles",
+                "Sheet tips toward textile join",
+                "Side exposures approach from the back",
+                "Album flattens inside the two syllables",
+                "Tabs form with room for the profile",
+                "Sheet widens above the low title",
+                "Sample draws left to clear the index",
+                "Contraction keeps the proof on the left",
+                "White syllabus covers the last mark once"
+              ],
+              "back": [
+                "Studio replaces left print in a single sweep",
+                "Sheet arrives under the slate heading",
+                "Macro resolves into a paper mount",
+                "Triptych recedes behind the angled fan",
+                "Smaller proof has two neighbours again",
+                "Sheet moves right into the split type",
+                "Panel narrows before tabs return",
+                "Cloth widens as staircase begins",
+                "Sample grows vertically beside the rows",
+                "Small proof is clear of the lower stamp"
+              ]
+            },
+            "phone": {
+              "stills": [
+                "Full-height source with warm fill",
+                "Small print above two-column menu",
+                "Repeating border survives the inset",
+                "The hint has space above the title",
+                "Both side tabs sit at the outer edges",
+                "The tulle sweep reads across the inverted central fan, above the selector.",
+                "Five staggered widths emphasise the face",
+                "Long stairs have a separate high title",
+                "Accordion and narrow list are distinct",
+                "Small centred proof and six rules stack",
+                "Letterboxed contents image stays whole"
+              ],
+              "forward": [
+                "Studio case reveals the top print",
+                "Narrow print lengthens in the frame",
+                "Print moves up toward the fabric field",
+                "Left and right tabs emerge",
+                "Plate gains width above the swatches",
+                "Shorter tabs form above two columns",
+                "Photo expands under the lateral title",
+                "Image yields the right-hand menu",
+                "Proof recentres for the list",
+                "White edge clears the small header"
+              ],
+              "back": [
+                "Warm frame comes back across the print",
+                "Proof climbs to clear the two columns",
+                "The print drops into its mount",
+                "Fan swings up into the textile",
+                "Adjacent shots reappear at either side",
+                "The broad sheet settles lower in the arch",
+                "Cards form beneath the shallow header",
+                "The sheet expands from the left across blue",
+                "Narrow sheet moves off the centreline",
+                "Plate emerges above the index"
+              ]
+            }
+          },
+          "pattern": {
+            "desktop": {
+              "stills": [
+                "Laptop visible on a soft warm surround",
+                "Cocoon shoulder meets the ring on a tilted print",
+                "Drift’s raised arm leads into the slate board",
+                "Veil sleeve crosses the circle on top of a stack",
+                "Compared both sides at 1862 × 1003. Enlarged pleats and collar are crisp at 557 × 725, with a bright white toolbar even when a blank popover is present.",
+                "Sweep’s skirt continues across the movable aperture",
+                "Vermilion mount keeps the pleated fan registered under a wider crop",
+                "Dark wool shoulder remains outlined in the middle of the contact row",
+                "Drift’s upper folds show in the round window beside two samples",
+                "Veil’s small knit study clears the chapter index",
+                "Complete Grids masthead and list"
+              ],
+              "forward": [
+                "Warm edge retreats from the leaning portrait",
+                "Chalk outlines square up against slate",
+                "Paper turns left across the stack with the fan still visible",
+                "Profile and arm stay connected over the red inset",
+                "Six mounts spread behind a single central print",
+                "Ink fan stays over the shoulder while the red page widens",
+                "Prints settle into one horizontal strip",
+                "Right side expands into an outlined figure",
+                "The lower aperture follows the drawing left",
+                "Original index wipes over the page"
+              ],
+              "back": [
+                "Laptop and its warm surround return together",
+                "The small lens lands over the leaning arm",
+                "Drawing returns to the slate side",
+                "Two mounts fan underneath the front print",
+                "Profile keeps its outline as the stack reduces",
+                "Loose sheets frame the central aperture again",
+                "Vermilion holds a wider crop without stretching",
+                "The contact strip reforms behind the central handoff",
+                "Two swatches return left of the larger illustration",
+                "The low inset returns beside the chapter list"
+              ]
+            },
+            "phone": {
+              "stills": [
+                "Warm full source centred",
+                "Compact menu leaves the red photograph clear",
+                "White profile and collar on a slate ground",
+                "Small tilted fan fits the blue repeat",
+                "Arm line continues below the circular photograph",
+                "Loose portraits bracket the aperture",
+                "Face sits below stencil in the slightly wider crop",
+                "Central print clears five alternate looks",
+                "Two small proofs remain left of the ivory drawing",
+                "Small arm study clears the first index row",
+                "Grids index centred in white space"
+              ],
+              "forward": [
+                "Partial warm cover at the edge of the small print",
+                "The slate backing takes over under the outline",
+                "Stack appears behind the tilted fan",
+                "Ivory figure and corner print meet on the page",
+                "Leaning proof stays above its neighbours",
+                "White mount straightens on vermilion",
+                "Dark backing frames the plate as contacts rise",
+                "Left samples flank the larger tracing",
+                "Study shrinks into place above the menu",
+                "Only a narrow index strip remains in the wipe"
+              ],
+              "back": [
+                "Warm original covers the plate",
+                "Small aperture returns on the diagonal sheet",
+                "Slate print grows over the stack",
+                "Splayed mounts reappear beneath the tilted portrait",
+                "The small corner study returns beside the larger outline",
+                "Blue stack gathers behind the front sheet",
+                "The red image opens below the wide stencil",
+                "Five choices return beneath the dark sheet",
+                "Two proofs settle to the left of the returning outline",
+                "Low window tracks the figure above the chapter rows"
+              ]
+            }
+          }
+        }
+      }
+    ]
+  }
+}

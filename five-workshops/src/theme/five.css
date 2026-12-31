@@ -1,0 +1,353 @@
+/* Comparison controls stay outside all five production views. */
+#directions{display:none}
+body:has(#production:not([hidden]) [data-look] .workbench) #directions{
+ display:flex;align-items:center;justify-content:center;gap:4px;padding:6px;background:#191e1c;color:white;
+ font:14px var(--ui);position:relative;z-index:3
+}
+#directions button,#galleryFive button{letter-spacing:0;box-shadow:none;border:0;cursor:pointer;font-family:var(--ui)}
+#directions button{display:flex;align-items:center;gap:8px;background:none;color:#d2d6d2;padding:6px 14px;min-height:32px;font-size:13px;border-radius:8px}
+#directions button span{color:#adb7b0;font-variant-numeric:tabular-nums}
+#directions b{font-weight:500}
+#directions button:hover{background:#323935}
+#directions [aria-pressed=true],#directions [aria-pressed=true]:hover{background:white;color:#151a16}
+#directions [aria-pressed=true] span{color:#196b50}
+#directions #compareAll{border-right:1px solid #515652;border-radius:0;margin-right:8px;color:white}
+body:has(#galleryFive[open]){overflow:hidden}
+#galleryFive{background:#f6f6f1;width:100%;height:100dvh;max-width:none;max-height:none;margin:0;border:0;padding:0;overflow:auto;border-radius:0;color:#132f27;overscroll-behavior:contain}
+#galleryFive::backdrop{background:#f6f6f1}
+#galleryFive .review-wrap{width:min(92%,1480px);margin:0 auto;padding:clamp(24px,4vw,60px) 0}
+.review-head{display:flex;gap:16px;align-items:center;justify-content:space-between}
+#galleryFive h1{font:580 clamp(28px,3.5vw,54px)/1.1 var(--ui);letter-spacing:-.05em;margin:0}
+#galleryFive p{color:#52635c;font:400 16px/1.5 var(--ui);margin:12px 0 28px;letter-spacing:0}
+#galleryFive #resumeFive{background:#0c4a3c;color:white;display:flex;align-items:center;gap:12px;padding:12px 16px;font-size:14px;white-space:nowrap;border-radius:10px}
+.review-list{display:grid;grid-template-columns:repeat(6,1fr);gap:24px}
+#galleryFive .review-card{grid-column:span 2;background:white;border-radius:16px;padding:0;overflow:hidden;display:flex;flex-direction:column;align-items:stretch;text-align:left;gap:0;white-space:normal;box-shadow:0 0 0 1px #d7ded7;transition:box-shadow .2s,transform .2s;min-width:0}
+#galleryFive .review-card:nth-child(-n+2){grid-column:span 3}
+#galleryFive .review-card:hover{box-shadow:0 0 0 2px #136c54;transform:translateY(-2px)}
+.mini{--ratio:.35;width:100%;aspect-ratio:1366/860;overflow:hidden;pointer-events:none;border-bottom:1px solid #d7ded7;position:relative;contain:strict}
+.review-caption{display:flex;align-items:baseline;gap:12px;padding:20px;flex:1;color:#152f29}
+.review-caption>span{font-size:14px;color:#63746b;font-variant-numeric:tabular-nums}
+.review-caption>svg{flex-shrink:0;margin-left:auto;align-self:center}
+.review-caption strong{font:600 22px/1.1 var(--ui);letter-spacing:-.03em}
+#galleryFive .review-caption p{margin:6px 0 0;font-size:14px}
+@media(max-width:1040px){.review-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}#galleryFive .review-card:nth-child(n){grid-column:span 1}}
+@media(max-width:760px){
+ #directions button{padding:6px 9px;gap:4px}
+ #directions button:not([aria-pressed=true]) b{display:none}
+ #directions #compareAll{margin-right:0}
+ #directions [aria-pressed=true] span{display:none}
+ .review-list{grid-template-columns:1fr}
+ .review-head{align-items:start;flex-direction:column}
+ #galleryFive #resumeFive{display:none}
+ #galleryFive p{font-size:14px;margin:8px 0 20px}
+ .review-caption{padding:16px}
+}
+@media(max-width:390px){#directions button{padding-inline:7px;font-size:12px}#directions #compareAll svg{display:none}}
+@media print{#directions,#galleryFive{display:none!important}}
+/* Shared measuring grid and quieter controls. */
+.stage-lead,.allocation,.gauge,.side-gauge{display:none}
+#production [data-look]{
+ --edge:none;--field-radius:10px;--card-radius:16px;--gap:16px;--inset:16px;
+ background:var(--space);min-height:calc(100dvh - 44px);font-variant-numeric:tabular-nums;
+}
+#production [data-look] button{letter-spacing:0}
+#production [data-look] .workbench{--gap:16px;--inset:16px}
+#production [data-look] .workbench .model-stage{background:#f1f3ef}
+#production [data-look] .workbench :is(.model-actions,.reuse-actions,.pick-steps){gap:8px}
+#production [data-look] .workbench .model-stage #v-product{object-fit:contain}
+#production [data-look] .workbench :is(.v-legend,.map-head){padding-inline:16px}
+#production [data-look] .workbench .pick-steps button{height:36px;width:36px}
+#production [data-look] .workbench .product-size{margin-left:36px;letter-spacing:0;font-size:13px}
+#production [data-look] .product-name{gap:8px}
+#production [data-look] .product-name>span{min-width:28px;height:28px}
+#production [data-look] .v-title .v-actions button,#production [data-look] #v-present,#production [data-look] .workbench :is(.model-actions,.reuse-actions) button{border-radius:var(--field-radius)}
+#production [data-look] .workbench .pick-help{font-size:13px;letter-spacing:0}
+#production [data-look] .workbench .pick-help svg{display:none}
+#production [data-look] #v-present{background:none;box-shadow:none;border:1px solid var(--line);color:var(--ink)}
+#production [data-look] #v-present svg{stroke:var(--green);fill:var(--green)}
+#production [data-look] #v-present:hover{background:var(--pale)}
+#production [data-look] .workbench #v-pieces button{border-radius:12px}
+#production [data-look] .workbench .v-mapbox{min-height:0}
+#production [data-look] .workbench #v-map{box-shadow:0 4px 10px #1218111c}
+@media(min-width:961px){
+ #production [data-look] .v-header{height:60px}
+ #production [data-look] .v-content{padding-top:16px}
+ #production [data-look] .v-title{margin-bottom:16px}
+ #production [data-look] .v-title h1{font-size:30px;font-weight:600}
+ #production [data-look] .workbench .map-frame{width:min(100%,calc(var(--aspect)*clamp(254px,100dvh - 538px,416px)))}
+ #production [data-look] .workbench .model-stage{height:clamp(152px,100dvh - 675px,244px)}
+}
+/* 01 Pressroom. Crop marks and real dimensions around the sheet. */
+#production [data-look=pressroom]{--line:#d4dbd3;--space:#f6f6f0;--ink:#15362e}
+#production [data-look=pressroom] .workbench .v-mapbox{
+ padding:36px 7% 24px;background-color:#eeefe7;
+ background-image:radial-gradient(#cdd3c9 .7px,transparent .8px);background-size:16px 16px
+}
+#production [data-look=pressroom] .workbench .model-stage{background:#f4f4ed}
+#production [data-look=pressroom] .workbench .product-showcase{border-top:3px solid #006951}
+#production [data-look=pressroom] .workbench .v-legend{border-top:1px solid var(--line)}
+#production [data-look=pressroom] #v-svg{background:white;color:var(--green);border:1px solid var(--green)}
+#production [data-look=pressroom] #v-svg:hover{background:var(--pale)}
+#production [data-look=pressroom] .workbench .model-stage #v-resetView{border-radius:50%}
+#production [data-look=pressroom] .workbench #v-pieces{gap:8px}
+#production [data-look=pressroom] .v-header{background:#fff}
+#production :is([data-look=pressroom],[data-look=plotter]) .gauge{
+ position:absolute;left:0;right:0;bottom:calc(100% + 6px);display:flex;justify-content:space-between;
+ font:11px/16px ui-monospace,monospace;letter-spacing:0;color:var(--muted);padding-bottom:6px;
+ background:repeating-linear-gradient(to right,currentColor 0 1px,transparent 1px 5%) left bottom/100% 4px no-repeat
+}
+#production :is([data-look=pressroom],[data-look=plotter]) .side-gauge{position:absolute;display:block;top:50%;left:-14px;transform:translate(-50%,-50%) rotate(-90deg);font:11px ui-monospace,monospace;white-space:nowrap;color:var(--muted)}
+/* 02 Catalogue. Large product photographs generated from the actual print. */
+#production [data-look=catalogue]{--space:#f7f4ef;--ink:#302e28;--muted:#696556;--line:#dad6ce;--field-radius:24px;--green:#315a49;--card-radius:0px;color:var(--ink)}
+#production [data-look=catalogue] .v-header{background:var(--space)}
+#production [data-look=catalogue] .v-title h1,
+#production [data-look=catalogue] .workbench h2{font-family:Georgia,'Liberation Serif',serif;font-weight:400;letter-spacing:-.035em}
+#production [data-look=catalogue] .v-title h1{font-size:clamp(34px,3.2vw,48px)}
+#production [data-look=catalogue] .workbench h2{font-size:26px}
+#production [data-look=catalogue] .product-name h2{font-size:34px}
+#production [data-look=catalogue] .workbench .product-showcase{display:flex;flex-direction:column;background:transparent;border:0;padding:0}
+#production [data-look=catalogue] .product-showcase .v-proof{display:contents}
+#production [data-look=catalogue] .product-showcase .model-stage{order:-1;background:#e8e4da;height:clamp(256px,44vh,500px);border-radius:4px;margin-bottom:16px}
+#production [data-look=catalogue] .piece-heading{margin-bottom:0}
+#production [data-look=catalogue] .piece-heading button{border-radius:50%}
+#production [data-look=catalogue] .workbench .v-mapbox{background:#eae7de;padding:20px 4%}
+#production [data-look=catalogue] .workbench .bench-board{border:none;border-radius:4px}
+#production [data-look=catalogue] .workbench .model-actions #v-fold{background:#315a49;border-radius:24px}
+#production [data-look=catalogue] .product-name>span{background:#315a49;color:white;border:0}
+#production [data-look=catalogue] .workbench #v-pieces button{border-radius:4px;border:1px solid transparent;background:#edeae2}
+#production [data-look=catalogue] .workbench #v-pieces button[aria-pressed=true]{box-shadow:none;background:white;border-color:#315a49}
+#production [data-look=catalogue] .workbench #v-pieces i{background:none;border:none;box-shadow:none;color:#315a49;font:14px Georgia,serif}
+@media(min-width:961px){
+ #production [data-look=catalogue] .workbench{grid-template-columns:minmax(350px,39%) minmax(0,1fr);gap:24px 32px}
+ #production [data-look=catalogue] .workbench :is(.bench-left,.bench-right){display:contents}
+ #production [data-look=catalogue] .product-showcase{grid-area:1/1/3/2}
+ #production [data-look=catalogue] .bench-board{grid-area:1/2;height:auto}
+ #production [data-look=catalogue] .product-group{grid-area:2/2}
+ #production [data-look=catalogue] .reuse-panel{grid-area:3/1/4/-1}
+ #production [data-look=catalogue] .workbench .map-frame{width:min(100%,calc(var(--aspect)*clamp(200px,100dvh - 594px,340px)))}
+ #production [data-look=catalogue] .workbench .model-stage{height:clamp(368px,100dvh - 406px,564px)}
+ #production [data-look=catalogue] .workbench #v-pieces{grid-auto-columns:calc((100% - 40px)/6);gap:8px}
+ #production [data-look=catalogue] .workbench #v-pieces button{min-height:124px;padding:12px 4px}
+ #production [data-look=catalogue] .workbench #v-pieces button canvas{height:60px}
+ #production [data-look=catalogue] .workbench .pick-help{display:none}
+ #production [data-look=catalogue] #v-checks span{display:none}
+}
+/* 03 Plotter. A dark cutting mat, an indexed strip and a narrow inspector. */
+#production [data-look=plotter]{
+ --green:#a5e6c2;--space:#151c20;--ink:#f2f5f4;--muted:#acbdbd;--line:#36444a;--pale:#2a373c;
+ --mint:#2d403c;--card-radius:8px;--field-radius:6px;color:var(--ink)
+}
+#production [data-look=plotter] :is(.v-card,.v-header,.workbench .model-stage,.workbench .v-legend,#v-pieces button){background:#20292e;border-color:var(--line);color:var(--ink)}
+#production [data-look=plotter] :is(h1,h2,h3,.v-brand,.recover-ring strong,#v-pieces b,.product-name h2,.recover-key span,.recover-key b){color:var(--ink)}
+#production [data-look=plotter] :is(.project-meta,.product-size,.pick-help,.rotate-note,.recover-key small,.recover-ring span,.guide-key,#v-pieces span,.v-small,.v-fields label,.r-hint){color:var(--muted)}
+#production [data-look=plotter] :is(.project-meta,.product-size,.recover-key b,#v-pieces span,.guide-key){font-family:ui-monospace,'Liberation Mono',monospace;letter-spacing:0}
+#production [data-look=plotter] .workbench .v-mapbox{
+ background-color:#11191e;
+ background-image:linear-gradient(#243136 1px,transparent 1px),linear-gradient(90deg,#243136 1px,transparent 1px);
+ background-size:24px 24px;padding:48px 7% 36px
+}
+#production [data-look=plotter] .workbench .model-stage{background:#141d21}
+#production [data-look=plotter] :is(#v-help,#v-recover,#v-tally,#v-checks,.v-switch button){color:#cbdbd8}
+#production [data-look=plotter] #v-checks.is-warning{color:#733312}
+#production [data-look=plotter] .map-head .v-switch,#production [data-look=plotter] .paper-note{background:#141d21;color:#c7dcd7;border-radius:6px}
+#production [data-look=plotter] .map-head .rf-slide:before{background:#38484d;border-radius:4px}
+#production [data-look=plotter] .v-switch button[aria-pressed=true]{color:var(--green)}
+#production [data-look=plotter] .v-switch:not(.rf-slide) button[aria-pressed=true]{background:#334548}
+#production [data-look=plotter] .v-header .v-switch button[aria-pressed=true]{background:transparent}
+#production [data-look=plotter] :is(#v-inspect,#v-edit,#v-weigh,#v-try,#v-prev,#v-next,#v-opt,#v-layout,#v-resetView){background:#2c393e;color:#e0ece9;border:1px solid #445256}
+#production [data-look=plotter] :is(#v-inspect,#v-edit,#v-weigh,#v-try,#v-prev,#v-next,#v-opt,#v-layout,#v-resetView):hover{background:#3d5052}
+#production [data-look=plotter] :is(#v-svg,#v-fold,#v-pattern){color:#102a22;background:#a5e6c2}
+#production [data-look=plotter] #v-fold:hover,#production [data-look=plotter] #v-svg:hover{background:#b8f3d1}
+#production [data-look=plotter] .workbench #v-pieces button{border-radius:6px}
+#production [data-look=plotter] .workbench #v-pieces button:is(:hover,.linked,[aria-pressed=true]){border-color:#92d9b9;background:#283e39;box-shadow:none}
+#production [data-look=plotter] .workbench #v-pieces button i{color:#132b24;background:#d3dbda;box-shadow:none}
+#production [data-look=plotter] .workbench #v-pieces [aria-pressed=true] i,
+#production [data-look=plotter] .workbench .product-name>span{background:#a5e6c2;border:0}
+#production [data-look=plotter] .workbench .v-pickhead h2 span{background:#35444a;color:#eee}
+#production [data-look=plotter] .workbench .v-legend .guide-key span:first-child:before{border-color:#d3e4e0;background-color:#d3e4e0}
+#production [data-look=plotter] .workbench .rotate-note{background:transparent}
+#production [data-look=plotter] .workbench :is(#v-weight,#v-trial){background:#f4f7f5;color:#183931;padding:16px;border-radius:8px;--muted:#46655e;--green:#175644;--ink:#153929;--line:#c5d5d2}
+#production [data-look=plotter] :is(#v-trial,#v-weight) :is(h3,label,.v-small){color:#244139}
+@media(min-width:1170px){
+ #production [data-look=plotter] .workbench{display:grid;grid-template-columns:184px minmax(0,1fr) 324px;gap:12px;--inset:12px;--gap:12px;align-items:stretch}
+ #production [data-look=plotter] .workbench .bench-left{display:contents}
+ #production [data-look=plotter] .workbench .product-group{grid-area:1/1;border-top:1px solid var(--line);padding-top:12px}
+ #production [data-look=plotter] .workbench .bench-board{grid-area:1/2}
+ #production [data-look=plotter] .workbench .bench-right{grid-area:1/3}
+ #production [data-look=plotter] .workbench .pick-help,#production [data-look=plotter] .workbench #v-checks span{display:none}
+ #production [data-look=plotter] .workbench #v-pieces{display:flex;flex-direction:column;max-height:clamp(530px,100dvh - 236px,900px);overflow-y:auto;gap:6px;padding:0}
+ #production [data-look=plotter] .workbench #v-pieces button{display:grid;grid-template-columns:64px 1fr;grid-template-rows:1fr 1fr;gap:4px;min-height:80px;text-align:left;padding:8px;justify-items:start;flex:none}
+ #production [data-look=plotter] .workbench #v-pieces i{width:16px;height:16px;top:4px;left:4px;font-size:10px}
+ #production [data-look=plotter] .workbench #v-pieces canvas{grid-area:1/1/3/2;width:64px;height:48px;align-self:center}
+ #production [data-look=plotter] .workbench #v-pieces b{align-self:end;font-size:14px}
+ #production [data-look=plotter] .workbench #v-pieces span{align-self:start;font-size:11px;white-space:normal}
+ #production [data-look=plotter] .workbench .v-mapbox{padding:44px 5%}
+ #production [data-look=plotter] .workbench .map-frame{width:min(100%,calc(var(--aspect)*460px))}
+ #production [data-look=plotter] .workbench .model-stage{height:clamp(160px,100dvh - 630px,296px)}
+ #production [data-look=plotter] .workbench .map-head .v-switch button{padding-inline:8px}
+ #production [data-look=plotter] .workbench :is(#v-opt,#v-weigh){font-size:13px}
+}
+/* 04 Impact. Material balance is a measured strip, allocated by actual cut area. */
+#production [data-look=impact]{--space:#fbfcfa;--line:#d4e1d8;--ink:#113b30;--field-radius:8px}
+#production [data-look=impact] .workbench .reuse-panel{background:#0a4539;color:#fff;border:none;align-self:stretch;display:grid;grid-template-columns:1fr auto;gap:12px 24px;align-items:center;padding:20px 24px}
+#production [data-look=impact] .reuse-panel>.v-line{margin:0;justify-content:flex-start;gap:16px;flex-wrap:wrap}
+#production [data-look=impact] .reuse-panel :is(h2,#v-tally){color:white}
+#production [data-look=impact] .reuse-panel #v-tally{color:#d2f48d;text-decoration:underline;text-underline-offset:4px}
+#production [data-look=impact] .reuse-panel #v-tally:hover{background:#184f42}
+#production [data-look=impact] .reuse-panel .recover-grid{display:none}
+#production [data-look=impact] .reuse-panel .paper-note{padding:0;color:white;background:none}
+#production [data-look=impact] .paper-note :is(b,small){color:#d2f48d}
+#production [data-look=impact] .allocation{display:flex;gap:40px;align-items:center;grid-column:1/-1;grid-row:2}
+#production [data-look=impact] .allocation>div{display:grid;gap:4px}
+#production [data-look=impact] .allocation strong{font-size:44px;font-weight:550;letter-spacing:-.045em;line-height:1.05;white-space:nowrap}
+#production [data-look=impact] .allocation>div:first-child strong{color:#d5fa8d}
+#production [data-look=impact] .allocation span{font-size:14px;color:#dfeee7;letter-spacing:0;white-space:nowrap}
+#production [data-look=impact] .allocation .meter{flex:1;gap:12px}
+#production [data-look=impact] .meter>div{display:flex;align-items:center;justify-content:space-between}
+#production [data-look=impact] .meter>div:first-child{gap:3px;border-radius:4px;overflow:hidden}
+#production [data-look=impact] .meter i{display:inline-block;width:10px;height:10px;margin-right:6px;border-radius:2px}
+#production [data-look=impact] .meter>div:first-child i{margin:0;height:20px}
+#production [data-look=impact] .meter .r-c0{background:#d5fa8d}
+#production [data-look=impact] .meter .r-c1{background:#72cfb4}
+#production [data-look=impact] .meter .r-c2{background:#b8c8c2}
+#production [data-look=impact] .reuse-actions{margin:0;grid-area:1/2}
+#production [data-look=impact] .reuse-panel #v-balance{grid-area:1/1;justify-self:center;margin-left:24%}
+#production [data-look=impact] .reuse-panel :is(.material-entry,.r-undo){grid-column:1/-1;padding:12px;color:#163e34;background:white;border-radius:8px}
+#production [data-look=impact] .workbench .v-mapbox{background:#edf1ec;padding:16px 3%}
+@media(min-width:961px){
+ #production [data-look=impact] .workbench{grid-template-columns:minmax(0,1.45fr) minmax(340px,1fr)}
+ #production [data-look=impact] .workbench :is(.bench-left,.bench-right){display:contents}
+ #production [data-look=impact] .workbench .reuse-panel{grid-area:1/1/2/-1}
+ #production [data-look=impact] .workbench .bench-board{grid-area:2/1}
+ #production [data-look=impact] .workbench .product-showcase{grid-area:2/2;align-self:stretch}
+ #production [data-look=impact] .workbench .product-group{grid-area:3/1/4/-1}
+ #production [data-look=impact] .workbench .map-frame{width:min(100%,calc(var(--aspect)*clamp(208px,100dvh - 620px,340px)))}
+ #production [data-look=impact] .workbench .model-stage{height:clamp(180px,100dvh - 642px,310px)}
+ #production [data-look=impact] .workbench #v-pieces{grid-auto-columns:calc((100% - 40px)/6);gap:8px}
+ #production [data-look=impact] .workbench #v-pieces button{min-height:96px;display:grid;grid-template-columns:48% 1fr;grid-template-rows:1fr 1fr;gap:2px;align-items:end;text-align:left;justify-items:start;padding:8px}
+ #production [data-look=impact] .workbench #v-pieces canvas{grid-area:1/1/3/2;align-self:center}
+ #production [data-look=impact] .workbench #v-pieces span{align-self:start}
+}
+@media(max-width:1220px){
+ #production [data-look=impact] .reuse-panel #v-balance{grid-area:auto;grid-column:1/-1;margin:0;justify-self:start}
+ #production [data-look=impact] .allocation{gap:20px}
+ #production [data-look=impact] .workbench #v-checks span{display:none}
+}
+/* 05 Showcase. The presentation opens on a single, connected before/after stage. */
+#production [data-look=showcase]{--space:#f8faf4;--line:#dee5da;--ink:#0b3f34;--field-radius:24px}
+#production [data-look=showcase] .v-header{background:#073c32;color:white;--muted:#c2d5d0;--green:#dcff93;border:0}
+#production [data-look=showcase] .v-header :is(.v-brand,#v-help,#v-recover){color:#fff}
+#production [data-look=showcase] .v-header :is(#v-help,#v-recover):hover{background:#195043}
+#production [data-look=showcase] #v-present{background:#dcff93;color:#123a30;border:0;padding-inline:20px}
+#production [data-look=showcase] #v-present svg{fill:#123a30;stroke:#123a30}
+#production [data-look=showcase] .v-title h1{font-size:24px}
+#production [data-look=showcase] .v-title #v-svg{background:none;color:#125244;border:1px solid #cad8d2}
+#production [data-look=showcase] .workbench .stage-lead{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#073c32;color:white;border-radius:20px 20px 0 0;padding:28px 28px 20px;flex-wrap:wrap}
+#production [data-look=showcase] .stage-lead h2{color:white;font-size:clamp(30px,3.6vw,54px);font-weight:500;line-height:1.1;letter-spacing:-.05em}
+#production [data-look=showcase] .stage-lead em{color:#d5fb8c;font-style:normal}
+#production [data-look=showcase] .stage-lead p{color:#dbebdf;margin:0;font-size:16px}
+#production [data-look=showcase] .workbench .bench-board{border:none;border-radius:0 0 0 20px;background:#073c32;padding:0 20px 20px}
+#production [data-look=showcase] .workbench .v-mapbox{background:#073c32;padding:12px 0}
+#production [data-look=showcase] .workbench .map-head,#production [data-look=showcase] .workbench .v-legend{background:none;border:none;padding:0;color:white}
+#production [data-look=showcase] .workbench .map-head .v-switch{background:#1a5146;--muted:#e5efe9}
+#production [data-look=showcase] .workbench .map-head .v-switch button:hover{color:#13382f}
+#production [data-look=showcase] .workbench #v-checks:not(.is-warning),#production [data-look=showcase] .workbench .guide-key{color:white}
+#production [data-look=showcase] .workbench #v-checks:hover{background:#1a5146}
+#production [data-look=showcase] .guide-key span:first-child:before{background:#fff;border-color:white}
+#production [data-look=showcase] .workbench .product-showcase{border:0;background:#073c32;border-radius:0 0 20px 0;padding:0 20px 20px 0}
+#production [data-look=showcase] .workbench .piece-heading{background:#eff3df;margin:0;padding:16px 20px 0;border-radius:14px 14px 0 0}
+#production [data-look=showcase] .workbench .v-proof{background:#eff3df;padding:0 16px 16px;border-radius:0 0 14px 14px}
+#production [data-look=showcase] .workbench .model-stage{background:transparent}
+#production [data-look=showcase] .workbench #v-pieces button{border:0;background:transparent;box-shadow:none;border-radius:0;border-bottom:2px solid var(--line)}
+#production [data-look=showcase] .workbench #v-pieces button[aria-pressed=true]{border-color:#185545;background:#edf3e2}
+#production [data-look=showcase] .workbench .product-group{margin-top:20px}
+@media(min-width:961px){
+ #production [data-look=showcase] .workbench{grid-template-columns:minmax(0,1.65fr) minmax(368px,1fr);gap:0;align-items:stretch}
+ #production [data-look=showcase] .workbench :is(.bench-left,.bench-right){display:contents}
+ #production [data-look=showcase] .workbench .stage-lead{grid-area:1/1/2/-1}
+ #production [data-look=showcase] .workbench .bench-board{grid-area:2/1}
+ #production [data-look=showcase] .workbench .product-showcase{grid-area:2/2;display:flex;flex-direction:column}
+ #production [data-look=showcase] .workbench .v-proof{flex:1;display:flex;flex-direction:column}
+ #production [data-look=showcase] .workbench .model-stage{height:clamp(184px,100dvh - 666px,320px);flex:1}
+ #production [data-look=showcase] .workbench .map-frame{width:min(100%,calc(var(--aspect)*clamp(225px,100dvh - 596px,410px)))}
+ #production [data-look=showcase] .workbench .product-group{grid-area:3/1/4/-1}
+ #production [data-look=showcase] .workbench .reuse-panel{grid-area:4/1/5/-1;margin:20px 0}
+ #production [data-look=showcase] .workbench #v-pieces{grid-auto-columns:calc((100% - 40px)/6);gap:8px}
+ #production [data-look=showcase] .workbench #v-pieces button{min-height:108px;padding-block:4px 8px}
+ #production [data-look=showcase] .workbench #v-pieces canvas{height:56px}
+ #production [data-look=showcase] #v-checks span{display:none}
+ #production :is([data-look=catalogue],[data-look=showcase]) .workbench .reuse-panel{
+   display:grid;grid-template-columns:1fr minmax(340px,1fr);gap:16px 48px;border-radius:12px
+ }
+ #production :is([data-look=catalogue],[data-look=showcase]) .reuse-panel #v-balance{grid-area:1/2/3/3}
+ #production :is([data-look=catalogue],[data-look=showcase]) .reuse-panel .recover-grid{grid-template-columns:100px 1fr}
+ #production :is([data-look=catalogue],[data-look=showcase]) .reuse-panel .recover-ring span{font-size:11px}
+ #production :is([data-look=catalogue],[data-look=showcase]) .reuse-panel .material-entry{grid-column:1/-1}
+}
+@media(max-width:960px){
+ #production [data-look] .workbench :is(.v-legend,.map-head){padding-inline:8px}
+ #production [data-look=catalogue] .workbench .product-showcase{grid-area:1/1/2/-1}
+ #production [data-look=catalogue] .workbench .bench-board{grid-area:3/1/4/-1}
+ #production [data-look=catalogue] .workbench .product-group{grid-area:2/1/3/-1}
+ #production [data-look=catalogue] .workbench .reuse-panel{grid-area:4/1/5/-1}
+ #production [data-look=catalogue] .workbench .model-stage{height:clamp(225px,34vh,325px)}
+ #production [data-look=showcase] .workbench{gap:0;grid-template-columns:minmax(0,1fr)}
+ #production [data-look=showcase] .workbench .stage-lead{grid-row:1;padding:20px 16px}
+ #production [data-look=showcase] .workbench .bench-board{grid-row:2;padding:0 12px 12px;border-radius:0}
+ #production [data-look=showcase] .workbench .product-showcase{grid-row:3;padding:0 12px 12px;border-radius:0 0 20px 20px}
+ #production [data-look=showcase] .workbench .product-group{grid-row:4}
+ #production [data-look=showcase] .workbench .reuse-panel{grid-area:5/1;margin-top:20px}
+ #production [data-look=showcase] .workbench .v-proof{padding:0 8px 12px}
+ #production [data-look=showcase] #v-present{padding-inline:10px}
+ #production [data-look=impact] .workbench .reuse-panel{grid-area:1/1/2/-1;display:flex;flex-direction:column;align-items:stretch;gap:12px;padding:16px}
+ #production [data-look=impact] .workbench .bench-board{grid-area:2/1/3/-1}
+ #production [data-look=impact] .workbench .product-showcase{grid-area:3/1/4/-1}
+ #production [data-look=impact] .workbench .product-group{grid-area:4/1/5/-1}
+ #production [data-look=impact] .allocation{flex-wrap:wrap;gap:16px 32px}
+ #production [data-look=impact] .allocation .meter{flex:1 1 100%}
+ #production [data-look=impact] .allocation strong{font-size:32px}
+ #production [data-look=impact] .reuse-actions{order:5}
+ #production [data-look=impact] .reuse-panel .material-entry{order:6}
+ #production [data-look=impact] .allocation span{font-size:12px}
+ #production [data-look=impact] .meter span b{display:block;margin:4px 0 0 16px}
+ #production [data-look=impact] .reuse-panel>.v-line{justify-content:space-between;gap:4px}
+}
+@media(max-width:530px){
+ #production [data-look] .workbench .pick-help{font-size:0}
+ #production [data-look] .workbench .pick-help:after{font-size:12px}
+ #production [data-look] .workbench .product-size{font-size:12px}
+ #production [data-look] .workbench .pick-steps button{width:32px;height:32px}
+ #production [data-look] .workbench .map-head .v-switch button{font-size:12px;padding-inline:5px}
+ #production [data-look] .workbench .v-legend{padding-inline:4px}
+ #production [data-look] .workbench .model-actions button{font-size:13px;padding-inline:6px}
+ #production [data-look=showcase] .workbench .map-head{padding-inline:0}
+ #production [data-look=showcase] .stage-lead p{font-size:14px}
+ #production [data-look=impact] .allocation{gap:12px}
+ #production [data-look=impact] .allocation strong{font-size:26px}
+ #production [data-look=impact] .reuse-panel>.v-line h2{font-size:16px}
+ #production [data-look=catalogue] .product-name h2{font-size:26px}
+ #production [data-look=showcase] .workbench .guide-key{gap:6px}
+}
+@media(prefers-reduced-motion:reduce){#galleryFive .review-card:hover{transform:none}}
+#production [data-look=impact] .workbench .reuse-panel #v-tally,
+#production [data-look=impact] .workbench .reuse-panel .paper-note svg,
+#production [data-look=plotter] .workbench .reuse-panel #v-tally,
+#production [data-look=plotter] .workbench .reuse-panel .paper-note svg{color:#cbf397}
+#production [data-look=plotter] .workbench .reuse-panel #v-tally:hover{background:#34474a}
+#production [data-look=plotter] .workbench #v-pieces button :is(b,span){color:var(--ink)}
+#production [data-look=plotter] .workbench .reuse-panel #v-balance .paper-note b{color:#cbf397}
+@media(min-width:961px){
+ #production [data-look=impact] .workbench .reuse-panel{grid-template-columns:auto 1fr auto;gap:12px 20px}
+ #production [data-look=impact] .workbench .reuse-panel>.v-line{grid-area:1/1}
+ #production [data-look=impact] .workbench .reuse-actions{grid-area:1/3}
+ #production [data-look=impact] .workbench .reuse-panel #v-balance{grid-area:1/2;margin:0;justify-self:center}
+ #production [data-look=impact] .workbench .allocation{grid-area:2/1/3/-1}
+ #production [data-look=impact] .workbench .paper-note{font-size:13px}
+}
+@media(min-width:961px) and (max-width:1080px){
+ #production [data-look=impact] .workbench .reuse-panel{padding:16px}
+ #production [data-look=impact] .workbench .reuse-panel>.v-line{gap:6px}
+ #production [data-look=impact] .workbench .reuse-panel h2{font-size:17px}
+}
+#galleryFive .review-card:focus-visible{outline:3px solid #09674e}
+#galleryFive #resumeFive:focus:not(:focus-visible){outline:none}

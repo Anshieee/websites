@@ -1,0 +1,89 @@
+<!doctype html>
+<meta name="viewport" content="width=device-width">
+<title>Loading plate proofs</title>
+<link rel="stylesheet" href="./vision/pairs/zeitler-grids/style.css">
+<style>
+*{box-sizing:border-box;padding:0;margin:0;border:0}
+body{display:grid;grid-template-columns:repeat(3,1fr);background:#777;gap:3px}
+.instrument{height:calc(50vh - 2px);position:relative;overflow:hidden}
+.instrument>:not(.exhibit){display:none!important}
+.instrument .exhibit{left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important}
+output{position:fixed;top:0;left:0;max-width:100%;font:14px monospace;color:white;background:maroon}
+</style>
+<body>
+<output></output>
+<script type="module">
+// Local only. Stage a reviewed pair before opening this page.
+import {mount} from './vision/pairs/zeitler-grids/main.mjs'
+const output=document.querySelector('output')
+function check(pass,message){
+ if(!pass){
+  output.textContent=message
+  document.title='Proof failed'
+  throw Error(message)
+ }
+}
+const plan=await (await fetch('./vision/pairs/zeitler-grids/plan.json')).json()
+const edition=plan.editions.find(e=>e.id==='pattern')
+const q=new URLSearchParams(location.search),step=Number(q.get('step')||5)
+const pose=structuredClone(edition.poses[step-1])
+const h=Math.min(innerHeight/2-16,(innerWidth/3-20)*578/442)
+pose.params.wide.art=[0,0,h*442/578,h,0]
+pose.params.lens[3]=q.has('photo')?0:1
+if(q.has('full'))pose.params.lens[2]=0
+
+let checks=0
+for(let i=0;i<6;i++){
+ const root=document.createElement('div')
+ root.className='instrument'
+ document.body.append(root)
+ const view=mount({root,plan,announce:()=>{}})
+ const render=(p,phone=false)=>view.update({step:p.step,edition,pose:p,phone,endpoint:false,reduced:true})
+ view.setScale(1.386)
+ render(pose)
+ const button=root.querySelectorAll('nav button')[i]
+ button.click()
+ const plate=root.querySelector('.exhibit')
+ const ctx=plate.querySelector('canvas').getContext('2d')
+ const draws=[]
+ const draw=ctx.drawImage
+ ctx.drawImage=function(source,...box){
+  draws.push({source,box})
+  return draw.call(this,source,...box)
+ }
+ const timeout=performance.now()+8000
+ while(!draws.length&&performance.now()<timeout){
+  await new Promise(requestAnimationFrame)
+  render(pose)
+ }
+ check(draws.length,'Missing image '+i)
+ for(const p of edition.poses){
+  for(const phone of [false,true]){
+   render(p,phone)
+   for(const invert of [false,true]){
+    if(invert)plate.click()
+    const [outer,inner]=draws.slice(-2)
+    const reversed=Boolean(p.params.lens[3])!==invert
+    const photo=reversed?inner:outer,ink=reversed?outer:inner
+    const key='Look '+(i+1)+' · step '+p.step+' · phone '+phone+' · inverted '+invert
+    check(photo.source.dataset.portrait?.endsWith('/look-'+i+'.webp'),key+' wrong portrait')
+    check(photo.source.width===884&&photo.source.height===1156,key+' incorrect reconstruction size')
+    check(ink.source instanceof HTMLCanvasElement&&ink.source.width*578===ink.source.height*442,key+' distorted ink')
+    check(JSON.stringify(photo.box)===JSON.stringify(ink.box),key+' crop mismatch')
+    const [x,y,w,h]=photo.box
+    check(Math.abs(w*578-h*442)<.0001,key+' stretched photo')
+    const [,,width,height]=p.params[phone?'phone':'wide'].art
+    const ratio=Math.min(3,Math.max(1,1.386*devicePixelRatio))
+    check(ctx.canvas.width===Math.round(width*ratio)&&ctx.canvas.height===Math.round(height*ratio),key+' stage scale ignored')
+    check(x<=.001&&y<=.001&&x+w>=width-.001&&y+h>=height-.001,key+' uncovered edge')
+    check(view.describe().includes(reversed?'photograph inside':'drawing inside'),key+' export orientation')
+    checks++
+   }
+   plate.click()
+  }
+ }
+ ctx.drawImage=draw
+ render(pose)
+}
+document.title=checks+' plate checks · ready'
+</script>

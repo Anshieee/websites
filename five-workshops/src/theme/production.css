@@ -1,0 +1,516 @@
+/* Forms, pricing and batch records */
+#production .v-header .v-switch button {
+  outline-offset: -4px;
+}
+#production .v-header .v-switch button:not(:focus-visible) {
+  outline: none;
+}
+#production .site-actions b {
+  display: none;
+  font-weight: inherit;
+}
+#production .v-impact {
+  gap: 20px;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+}
+#production .v-impact .v-account,
+#production .v-impact .v-cost {
+  padding: clamp(20px, 2vw, 28px);
+}
+#production .v-desk :is(input[type='number'], input[type='search'], input[type='text'], select),
+#rfstudio #rf-panel input:not([type='checkbox']):not([type='range']),
+#rfstudio #rf-panel select {
+  border-radius: 12px;
+  min-height: 41px;
+  border: 1px solid #d4dfd9;
+  box-shadow: 0 1px 2px #07251605;
+  padding: 9px 12px;
+  background-color: #fbfcfb;
+  font-family: var(--ui);
+  font-size: 14px;
+  color: var(--ink);
+  line-height: 1.4;
+  font-weight: 440;
+  min-width: 0;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.015em;
+}
+#production .v-desk select,
+#rfstudio #rf-panel select,
+#designStudio select:not(#speed) {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23436258' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E");
+  background-size: 16px;
+  background-position: right 10px center;
+  background-repeat: no-repeat;
+  padding-right: 31px;
+}
+#production input[type='number'] {
+  appearance: textfield;
+}
+#production input[type='number']::-webkit-inner-spin-button,
+#production input[type='number']::-webkit-outer-spin-button {
+  appearance: none;
+}
+#production input::placeholder,
+#designStudio input::placeholder {
+  color: #75887f;
+  opacity: 1;
+}
+#production .v-desk :is(input:not([type='checkbox']), select):focus,
+#rfstudio #rf-panel :is(input:not([type='checkbox']), select):focus,
+.price-input:focus-within,
+#production .count-field:focus-within {
+  border-color: #098664;
+  outline: 0;
+  box-shadow: 0 0 0 3px #0a9f7a18;
+  background-color: white;
+}
+#production .v-desk :is(input, select):user-invalid {
+  border-color: #c04e22;
+}
+#production .v-desk .r-weight :is(input, select) {
+  margin-top: 7px;
+  width: 100%;
+}
+#production .v-account .r-weight {
+  margin-top: 16px;
+}
+#production .r-table {
+  font-size: 14px;
+  gap: 10px;
+}
+#production .v-impact #v-summary p {
+  padding: 10px 13px;
+  border-radius: 11px;
+  background: #f2f7f3;
+  margin-top: 15px;
+  font-size: 14px;
+}
+#production .v-account .r-balance {
+  margin: 16px 0;
+  height: 16px;
+}
+#production .v-impact .v-switch button {
+  font-size: 14px;
+  padding: 8px 13px;
+}
+#production .v-impact #v-currency {
+  min-height: 35px;
+  font-size: 13px;
+  font-weight: 590;
+  padding: 6px 32px 6px 12px;
+}
+#production .v-impact .v-log > div,
+#production .r-receipt .v-log > div {
+  grid-template-columns: minmax(88px, 1fr) 80px 112px;
+  text-align: center;
+  gap: 8px;
+  padding: 8px 0;
+}
+#production .count-field {
+  display: grid;
+  grid-template-columns: 32px 1fr 32px;
+  align-items: center;
+  padding: 2px;
+  background: #f3f6f3;
+  border: 1px solid #dfe7e2;
+  border-radius: 12px;
+}
+#production .count-field button {
+  height: 30px;
+  min-height: 0;
+  padding: 0;
+  width: 32px;
+  background: white;
+  border-radius: 9px;
+  border: 1px solid #e0e8e4;
+  color: var(--green);
+  box-shadow: 0 1px 2px #0a513808;
+}
+#production .count-field button:enabled:hover {
+  background: #e1f4eb;
+  border-color: #badacf;
+}
+#production .v-desk .count-field input[type='number'] {
+  width: 100%;
+  text-align: center;
+  padding: 0 1px;
+  min-height: 30px;
+  outline: 0;
+  box-shadow: none;
+  border: 0;
+  background: transparent;
+  font-weight: 580;
+}
+#production .v-log b {
+  font-weight: 570;
+}
+#production .v-cost .price-input {
+  display: flex;
+  align-items: center;
+  border: 1px solid #d4dfd9;
+  background: #fbfcfb;
+  border-radius: 12px;
+  padding-left: 12px;
+  gap: 9px;
+  font-size: 15px;
+  font-weight: 490;
+  color: #56736a;
+  margin-top: 6px;
+}
+#production .v-cost .price-input:focus-within {
+  border-color: var(--green);
+  box-shadow: 0 0 0 3px #0a9f7a18;
+  background: white;
+}
+#production .v-cost .price-input input[type='number'] {
+  border: 0;
+  background: none;
+  outline: none;
+  box-shadow: none;
+  flex: 1;
+  margin: 0;
+  padding: 9px 7px 9px 0;
+  min-height: 40px;
+}
+#production .v-cost .v-fields,
+#production .v-account .r-weight {
+  column-gap: 14px;
+  row-gap: 14px;
+}
+#production .v-impact .v-check {
+  font-size: 14px;
+}
+#production #v-net,
+#production .v-foot {
+  border-radius: 15px;
+  background: #edf6f0;
+  color: #123f31;
+}
+#production #v-net .v-netline strong {
+  font-size: 21px;
+}
+#production #v-net .v-line,
+#production .v-netline {
+  flex-wrap: wrap;
+  overflow-wrap: anywhere;
+}
+#production .v-impact .v-small {
+  line-height: 1.5;
+}
+#production #v-outcome {
+  font-size: 13px;
+  text-align: center;
+}
+#production #v-track {
+  padding: 8px 12px;
+  background: #e1f4eb;
+  margin: 14px 0 0;
+  min-height: 37px;
+}
+#production .v-fields :is(input, select) {
+  margin-top: 6px;
+}
+#production #v-track:hover {
+  background: #d9eee5;
+}
+#production .r-ledhead p {
+  font-size: 14px;
+  margin-top: 6px;
+}
+#production .r-kpis {
+  border-radius: 18px;
+  background: #0a493c;
+}
+#production .r-kpis b {
+  color: #d4f992;
+  letter-spacing: -0.045em;
+}
+#production .r-register h3,
+#production .r-receipt h3 {
+  font-size: 18px;
+}
+#production .r-register .v-small,
+#production #v-note {
+  font-size: 13px;
+  margin-top: 7px;
+}
+#production .r-filter {
+  margin-top: 18px;
+}
+#production .r-ledger #v-find {
+  background: white;
+}
+#production .r-empty {
+  padding: 12% 8%;
+}
+#production .r-empty svg {
+  width: 64px;
+  height: 64px;
+  background: #e3f4ec;
+  color: #087752;
+  padding: 14px;
+  border-radius: 18px;
+}
+#production .r-empty p {
+  max-width: 360px;
+  margin: 9px auto;
+  font-size: 15px;
+  line-height: 1.5;
+}
+#production .r-receipt .v-line {
+  flex-wrap: wrap;
+}
+#production .r-receipt .v-line h2 {
+  overflow-wrap: anywhere;
+}
+#production .r-register p {
+  overflow-wrap: anywhere;
+}
+#production .r-receipt .r-qr {
+  margin-bottom: 12px;
+}
+#production .r-register .r-quiet {
+  font-size: 14px;
+}
+#production .r-optiontop {
+  margin: 0 0 15px;
+}
+#production .r-optiontop #v-cancel {
+  padding: 6px 10px;
+  gap: 8px;
+}
+#production .r-opt .r-choose {
+  gap: 9px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 12px;
+}
+#production .r-opt .r-choose .v-check {
+  margin: 0;
+  padding: 10px 8px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-weight: 530;
+  font-size: 13px;
+}
+#production .r-opt .r-choose .v-check:has(input:checked) {
+  color: #105b46;
+  background: #eff9f2;
+  border-color: #b4dbc8;
+}
+#production .r-opt #v-delta {
+  background: #e9f6ef;
+  border-radius: 14px;
+  padding: 16px;
+}
+#production .r-opt #v-delta p {
+  font-size: 14px;
+}
+#production .r-opt .r-compare > div {
+  padding: 10px 8px;
+}
+#production .r-opt #v-apply {
+  min-height: 45px;
+}
+#production .r-opt .v-layout {
+  height: auto;
+}
+#production .v-proof .v-fields {
+  grid-template-columns: 1.1fr 1fr;
+}
+#production .v-proof .v-fields select {
+  padding-left: 9px;
+}
+#production .v-proof .v-fields label {
+  font-size: 13px;
+}
+#production .r-main #v-checks svg {
+  flex: none;
+}
+#production .v-show .v-chapters button[aria-pressed='true'] {
+  background: #fff;
+  color: #085c47;
+  box-shadow: 0 2px 8px #0a311b0d;
+}
+#production .v-show .v-shownote {
+  letter-spacing: -0.03em;
+  font-weight: 600;
+}
+#production .v-show .v-playbar button {
+  border-radius: 12px;
+}
+@media (max-width: 1060px) {
+  #production .v-impact {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    gap: 16px;
+  }
+  #production .v-impact .v-account > .v-line {
+    flex-wrap: wrap;
+  }
+  #production .v-impact .v-account,
+  #production .v-impact .v-cost {
+    padding: 19px;
+  }
+}
+@media (max-width: 955px) {
+  #production #v-recover b {
+    display: inline;
+  }
+  #production .site-actions {
+    gap: 4px;
+  }
+  #production #v-recover {
+    font-size: 13px;
+    gap: 5px;
+    padding: 5px;
+  }
+  #production #v-recover svg {
+    width: 17px;
+  }
+  #production .v-header {
+    gap: 12px;
+  }
+  #production .v-impact {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 810px) {
+  #production #v-present span {
+    display: none;
+  }
+  #production #v-present b {
+    display: inline;
+  }
+  #production .v-header {
+    gap: 10px;
+  }
+}
+@media (max-width: 685px) {
+  #production .r-main .r-overview {
+    align-items: stretch;
+  }
+  #production .r-main .r-overview .v-line,
+  #production .r-main #v-balance {
+    width: 100%;
+  }
+  #production .v-impact .v-account,
+  #production .v-impact .v-cost {
+    padding: 16px;
+  }
+  #production .v-impact .v-switch button {
+    font-size: 13px;
+    padding-inline: 9px;
+  }
+  #production .r-receipt .v-log > div,
+  #production .v-impact .v-log > div {
+    grid-template-columns: minmax(70px, 1fr) 58px 108px;
+    gap: 5px;
+    padding: 7px 0;
+  }
+  #production .r-ledhead .v-actions {
+    display: flex;
+    gap: 6px;
+  }
+  #production .r-ledhead .v-actions button {
+    gap: 6px;
+    font-size: 13px;
+    padding: 8px 10px;
+  }
+  #production .r-register .r-quiet {
+    font-size: 13px;
+    padding-inline: 4px;
+  }
+  #production .r-filter select {
+    padding-left: 10px;
+  }
+  #production .v-show .v-shownote {
+    font-size: 15px;
+  }
+  #production .r-optiontop span {
+    font-size: 13px;
+  }
+  #production .r-opt .r-compare > div {
+    padding: 8px 1px;
+  }
+  #production .v-show .v-chapters button {
+    font-size: 12px;
+    padding: 6px;
+  }
+}
+@media (max-width: 385px) {
+  #production .v-log > div > span {
+    font-size: 13px;
+  }
+  #production .v-desk .r-weight select {
+    padding-left: 8px;
+    padding-right: 25px;
+    background-position: right 6px center;
+  }
+  #production .r-filter input[type='search'] {
+    font-size: 13px;
+    padding: 8px;
+  }
+  #production .r-ledhead .v-actions button {
+    padding-inline: 7px;
+  }
+  #production .r-register .r-quiet {
+    font-size: 12px;
+  }
+  #production .r-row #v-log {
+    padding-inline: 9px;
+  }
+  #production .r-optiontop span {
+    display: none;
+  }
+  #production .v-impact .r-model button {
+    font-size: 12px;
+    padding-inline: 6px;
+  }
+  #production .r-opt .r-choose .v-check {
+    gap: 4px;
+    padding: 9px 5px;
+  }
+  #production .r-ledger .r-register .r-row {
+    flex-wrap: wrap;
+  }
+  #production .v-account .r-weight label {
+    font-size: 12px;
+  }
+  #production .v-ledhead h1 {
+    font-size: 26px;
+  }
+  #production .v-show .v-chapters button {
+    font-size: 11px;
+    padding: 4px;
+  }
+}
+@media (max-width: 355px) {
+  #production #v-recover b,
+  #production .r-ledhead .v-actions button svg {
+    display: none;
+  }
+  #production #v-recover {
+    padding-inline: 6px;
+  }
+  #production .v-title > .v-actions button svg {
+    display: none;
+  }
+  #production .v-proof .v-fields {
+    grid-template-columns: 1fr;
+  }
+  #production .r-receiptact button {
+    font-size: 12px;
+    padding: 8px 7px;
+  }
+  #production .r-qr {
+    gap: 5px;
+  }
+  #production .r-receipt .r-qr > svg {
+    width: 88px;
+  }
+  #production .r-table {
+    font-size: 12px;
+  }
+}

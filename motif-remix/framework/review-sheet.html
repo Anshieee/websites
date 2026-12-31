@@ -1,0 +1,42 @@
+<!doctype html><meta name="viewport" content="width=device-width"><title>Offline review</title>
+<style>*{box-sizing:border-box}body{margin:0;display:flex;flex-wrap:wrap;background:#777;gap:2px}div{overflow:hidden;background:white}iframe{border:none;transform-origin:0 0;display:block}</style><body>
+<script type="module">
+const q=new URLSearchParams(location.search),phone=q.has('phone'),ed=q.get('edition')||'pleat',pair=q.get('pair')||'zeitler-grids',mode=q.get('dir')
+const frames=(q.get('n')||(mode?(mode==='back'?'123456789x':'0123456789'):'1234567890x')).split('').map(i=>i==='x'?10:+i)
+const cols=+(q.get('cols')||(phone?6:4)),rows=Math.ceil(frames.length/cols)
+const a=phone?390:1236,b=phone?846:760,k=Math.min((innerWidth-26)/a/cols,(innerHeight-26)/b/rows)
+const ready=frames.map(step=>new Promise(resolve=>{
+ const box=document.createElement('div'),f=document.createElement('iframe')
+ box.style.cssText='width:'+a*k+'px;height:'+b*k+'px'
+ f.width=a;f.height=b;f.style.transform='scale('+k+')'
+ const params=new URLSearchParams({pair,edition:ed,mix:10*step})
+ f.onload=async()=>{
+  const w=f.contentWindow,d=f.contentDocument
+  const tick=()=>new Promise(ok=>requestAnimationFrame(ok))
+  while(!d.getElementById('s1')?.oninput)await tick()
+  await d.fonts.ready
+  await Promise.all(Array.from(d.images,img=>img.decode().catch(()=>{})))
+  if(q.has('looks'))d.querySelectorAll('nav button')[step%6]?.click()
+  await Promise.allSettled(d.getAnimations().filter(a=>a.effect.getTiming().iterations!==Infinity).map(a=>a.finished))
+  await new Promise(ok=>w.requestAnimationFrame(()=>w.requestAnimationFrame(ok)))
+  if(mode){
+   const slider=d.getElementById('s1')
+   const ms=Number(q.get('time')||168)
+   const pending=[]
+   w.requestAnimationFrame=fn=>pending.push(fn)
+   slider.value=10*(step+(mode==='back'?-1:1))
+   slider.dispatchEvent(new Event('input',{bubbles:true}))
+   w.requestAnimationFrame=()=>1
+   for(const callback of pending)callback(w.performance.now()+ms)
+   for(const a of d.getAnimations()){a.pause();a.currentTime=ms}
+  }
+  await tick()
+  await tick()
+  resolve()
+ }
+ f.src='./vision/mix.html?'+params
+ box.append(f);document.body.append(box)
+}))
+await Promise.all(ready)
+document.title=ed+' '+(phone?'phone':'desktop')+' '+(mode||'still')+' · ready'
+</script>

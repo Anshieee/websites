@@ -1,0 +1,259 @@
+/* Atlas: the controls stay in place as the reference moves between views. */
+.atHeading{position:absolute;left:var(--g);top:8px;display:flex;align-items:baseline;gap:11px}
+.atHeading strong{font:400 37px/1 var(--serif);letter-spacing:-.035em}
+.atlasMode .exToolbar{gap:8px}
+.atlasMode .exTabs button{padding-inline:13px}
+.atlasMode .exToolbar .atCopy,.atlasMode .exToolbar .atClear{padding:0;height:37px;min-width:37px;position:relative}
+.atlasMode .exToolbar .atClear{gap:3px}
+.atlasMode .atCopy span{position:absolute;top:100%;background:var(--ink);color:white;border-radius:5px;font-size:12px;padding:4px 8px}
+.atlasMode .exChoices button small{color:inherit;opacity:.6;font-size:11px;font-variant-numeric:tabular-nums}
+.atlasMode .exChoices button:disabled{pointer-events:none}
+.atlasMode .exPopover .solid{min-height:38px}
+.atlasMode .exFilter b{font-size:12px}
+.atlasMode .exScrim{background:transparent;z-index:1}
+.atlasMode .exPopover{z-index:2}
+.atlasMode .filterline{left:var(--g);translate:0 -50%;top:calc(var(--head) + 55px);max-width:19vw}
+.atlasMode .plTray .atCompare{border:1px solid var(--rule);margin-right:-1vw;flex-shrink:0}
+.atlasMode .plTray .atCompare svg{width:17px}
+@media(min-width:1100px){.atSmallCount{display:none}}
+@media(max-width:1150px){.atHeading{display:none}}
+@media(max-width:890px){
+ .atlasMode .exTabs button{padding-inline:10px}
+ .atlasMode .exTabs svg.lucide{display:none}
+ .atlasMode .plItem b{display:none}
+}
+@media(max-width:1350px){.atlasMode .plTray>span{display:none}}
+/* The focal plane and two arcs of related work. */
+.afStage{position:absolute;inset:57px var(--g) 0;container-type:size;isolation:isolate}
+.afFilaments{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.afFilaments g{transition:opacity .34s}
+.afWing,.afStrip{display:contents}
+.afWing h3,.afMatch,.afUtility{display:flex;align-items:center;justify-content:center;position:absolute;gap:7px;white-space:nowrap;color:var(--muted);font:500 14px/1.2 DM,sans-serif;letter-spacing:-.02em}
+.afWing h3{top:3%;left:11%;translate:-50% 0;color:var(--ink)}
+.afWing.far h3{left:89%}
+.afWing h3 svg.lucide,.afMatch svg.lucide,.afUtility svg.lucide{height:16px;width:16px}
+.afMatch,.afUtility{z-index:2;left:50%;translate:-50% 0;gap:3px}
+.afMatch{top:2%}
+.afUtility{bottom:1%}
+.afMatch label,.afMatch button,.afUtility button{height:34px;padding:0 10px;gap:6px;border-radius:24px;position:relative;display:flex;align-items:center;transition:background-color .2s}
+.afMatch label b{font-weight:600;color:var(--ink)}
+.afMatch label select{position:absolute;inset:0;width:100%;opacity:0}
+.afMatch label:focus-within{outline:2px solid #315ee9}
+.afMatch button:hover,.afMatch label:hover,.afUtility button:hover{background:var(--shade);color:var(--ink)}
+.afUtility button[aria-pressed=true]{background:var(--ink);color:white}
+.afMatch button svg{transition:transform .55s var(--ease)}
+.afMatch button:hover svg{transform:rotate(170deg)}
+.afCenter{position:absolute;top:50%;left:50%;translate:-50% -50%;width:min(43cqw,88cqh);text-align:center;z-index:1}
+.afMain{width:100%;aspect-ratio:40/21;position:relative;isolation:isolate}
+.afMain,.afNode .afPlate{border-radius:7px;box-shadow:0 1px 2px #18191614,0 5px 16px #1819160e,0 15px 35px -10px #18191622}
+.afMain,.afPlate,.afReveal,.afHero{overflow:hidden}
+.afReveal,.afHero,.afPlate,.afPlate>img,.afPlate>svg{display:block;width:100%;height:100%}
+.afHero{cursor:zoom-in}
+.afPlate{position:relative;isolation:isolate}
+.afPlate:after{content:'';position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px #17161212;pointer-events:none}
+.afPlate>img{object-fit:contain}
+.afPlate .placeholder{position:absolute;inset:0}
+.afMain:focus-within{outline:2px solid #315ee9;outline-offset:3px}
+.afHero .afPlate{animation:afIn .26s var(--ease)}
+.afFilm{position:absolute;bottom:10px;left:50%;translate:-50% 0;display:flex;align-items:center;background:#181916ba;border-radius:24px;padding:0 6px}
+.afFilm button{height:23px;padding:0 4px}
+.afFilm i{display:block;width:6px;height:6px;border-radius:4px;background:#ffffff83;transition:width .32s var(--ease)}
+.afFilm button:hover i{background:#fff}
+.afFilm button[aria-pressed=true] i{width:20px;background:white}
+.afInfo,.afPairInfo{padding-top:clamp(12px,2.8cqh,29px);width:100%}
+.afTitle,.afSide strong{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;max-width:100%;margin:auto;font:400 min(5.5cqw,9.1cqh)/1.12 var(--serif);letter-spacing:-.04em}
+.afTitle.long{font-size:min(3.85cqw,6.6cqh)}
+.afTitle:hover,.afSide:hover strong{color:var(--orange)}
+.afNote,.afActions,.afChips,.afPairInfo>div{display:flex;align-items:center;justify-content:center}
+.afNote{gap:4px;font-size:15px;color:var(--muted);height:28px;white-space:nowrap}
+.afNote b{font-weight:560;color:var(--ink)}
+.afNote>:not(.afChips),.afSide small{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.afChips{flex-shrink:0}
+.afChips>*{width:17px;height:17px;border-radius:50%;box-shadow:inset 0 0 0 1px #0001}
+.afChips>*+*{margin-left:-2px}
+.afNote .afChips{margin-left:9px}
+.afChips button:hover,.afChips button:focus-visible{transform:translateY(-3px) scale(1.2);z-index:1}
+.afActions{gap:8px;margin-top:clamp(9px,2.5cqh,26px)}
+.afActions button{font-size:14px;min-height:clamp(35px,6cqh,44px)}
+.afActions svg.lucide{width:17px}
+.afActions button[aria-pressed=true]{background:#eeeee8}
+.afNode{width:min(13cqw,23cqh);aspect-ratio:1.69;translate:-50% -50%;position:absolute;transition:left .52s var(--ease),top .52s var(--ease);animation:afArrive .52s var(--ease) var(--node-delay) backwards}
+.afGo{width:100%;height:100%;display:block}
+.afGo .afPlate{border-radius:4px;transform:rotate(var(--incline));transition:transform .55s var(--ease),box-shadow .3s}
+.afGo img{object-fit:cover;object-position:center}
+.afGo>span:last-child{position:absolute;top:calc(100% + 9px);left:50%;translate:-50% 0;white-space:nowrap;text-overflow:ellipsis;max-width:128%;font-size:clamp(12px,1.05cqw,15px);overflow:hidden;transition:transform .35s var(--ease)}
+.afNode.target{z-index:2}
+.afNode.target .afPlate{transform:scale(1.1);box-shadow:0 15px 34px #18191624,0 0 0 2px var(--paper),0 0 0 3px var(--pigment)}
+.afNode.target .afGo>span:last-child{transform:translateY(5px)}
+.afQuick{position:absolute;right:-14px;top:-14px;width:33px;height:33px;background:white;box-shadow:0 1px 8px #0002;border-radius:100%;opacity:0;transform:scale(.6);pointer-events:none}
+.afQuick svg.lucide{width:16px}
+.afNode:is(:hover,:focus-within) .afQuick{opacity:1;transform:scale(1);pointer-events:auto}
+.afQuick:hover,.afSwap:hover{background:var(--ink);color:white}
+@keyframes afArrive{from{opacity:0;transform:translateY(12px) scale(.94)}}
+@keyframes afIn{from{opacity:.8}}
+/* Compare references in the same frame. */
+.afReveal,.afClip,.afHandle,.afReveal input{position:absolute;inset:0}
+.afClip{clip-path:inset(0 calc(100% - var(--wipe)) 0 0)}
+.afHandle{left:var(--wipe);width:2px;translate:-50% 0;background:white;box-shadow:0 0 0 1px #1718121c}
+.afHandle i,.afSwap{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:white;box-shadow:0 1px 6px #0002}
+.afHandle i{position:absolute;left:50%;top:50%;translate:-50% -50%}
+.afReveal input{margin:0;width:100%;height:100%;opacity:0;appearance:none;cursor:ew-resize;touch-action:pan-y}
+.afReveal input::-webkit-slider-thumb{appearance:none;width:1px;height:100%}
+.afReveal input::-moz-range-thumb{border:none;width:1px;height:100%}
+.afSide{flex:1;flex-direction:column;min-width:0;gap:4px;text-align:center}
+.afSide strong{font-size:min(3cqw,5.3cqh)}
+.afSide small{display:block;white-space:nowrap;font-size:14px}
+.afSwap{background:transparent;box-shadow:none}
+.afSwap svg.lucide{width:16px}
+.afSide .afChips{margin-top:3px}
+.afSide .afChips i{width:14px;height:14px}
+.afDialog{color:var(--ink);padding:0;width:min(510px,94vw);background:var(--paper);border:0;border-radius:19px;box-shadow:0 20px 85px #0003;overflow:hidden}
+.afDialog[open]:modal::backdrop{background:#17171442}
+.afDialog section{padding:22px;display:flex;flex-direction:column;gap:12px;max-height:80dvh}
+.afDialog section>div,.afDialog label,.afDialog article button{display:flex;align-items:center;gap:12px}
+.afDialog section>div{justify-content:space-between}
+.afDialog h2{font-weight:530;font-size:25px}
+.afDialog .bare{flex-shrink:0}
+.afDialog label{background:white;border:1px solid var(--rule);border-radius:10px;padding:10px 14px}
+.afDialog label:focus-within{border-color:var(--ink)}
+.afDialog input{outline:0;width:100%;font-size:16px}
+.afDialog article{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.afDialog article button{width:100%;justify-content:start;padding:7px;border-radius:10px;text-align:left}
+.afDialog article button:hover,.afDialog article button:focus-visible{background:#0000000a;outline-offset:-2px}
+.afDialog article small{display:block;margin-top:2px}
+.afDialog .afPlate{width:20%;aspect-ratio:1.7;border-radius:4px;flex-shrink:0}
+.afDialog .afPlate img{object-fit:cover}
+.afDialog .afChips{margin-left:auto}
+
+@container (height < 550px){
+ .afCenter{width:min(41cqw,81cqh)}
+ .afWing h3{top:.5%}
+ .afInfo,.afPairInfo{padding-top:2cqh}
+ .afNote{font-size:13px;height:21px}
+ .afActions{margin-top:1.8cqh}
+ .afActions button{font-size:13px;min-height:34px;padding-inline:14px}
+ .afMatch{top:0}
+ .afUtility{bottom:0}
+ .afSide small{font-size:12px}
+ .afGo>span:last-child{top:calc(100% + 6px)}
+}
+@media(max-width:980px){
+ .afActions button{padding-inline:12px;gap:5px;font-size:13px}
+ .afNote{font-size:13px}
+}
+@media(max-width:760px),(max-height:565px){
+ .atlasMode .exToolbar{width:100%;justify-content:center;gap:4px;padding:0 8px}
+ .atlasMode .exTabs button{font-size:12px;padding-inline:6px}
+ .atlasMode .exToolbar .atClear,.atlasMode .exToolbar .atCopy{min-width:30px}
+ .atlasMode .filterline{top:calc(var(--head) - 6px);max-width:45vw;left:50%;translate:-50% -50%}
+ .afStage{inset:55px 0 0;overflow:auto;overscroll-behavior:contain;display:flex;align-items:center;flex-direction:column;scrollbar-width:thin;padding:0 0 18px;container-type:inline-size}
+ .afFilaments,.afQuick{display:none}
+ .afMatch,.afUtility{left:auto;right:4%;top:4px;bottom:auto;translate:none;font-size:13px}
+ .afMatch{right:auto;left:4%}
+ .afUtility button,.afMatch label,.afMatch button{padding:0 7px}
+ .afCenter{flex:none;position:relative;left:auto;top:auto;translate:none;width:min(92%,510px);margin-top:49px}
+ .afInfo,.afPairInfo{padding-top:10px}
+ .afTitle{font-size:clamp(36px,11cqw,52px)}
+ .afTitle.long{font-size:min(7.2cqw,38px)}
+ .afNote{font-size:13px;height:24px}
+ .afActions{margin-top:10px;gap:6px}
+ .afActions button{min-height:37px;font-size:13px;padding:0 13px;gap:6px}
+ .afWing{display:block;position:relative;width:100%;margin-top:24px}
+ .afWing h3,.afWing.far h3{position:static;translate:none;justify-content:flex-start;margin-left:4%;font-size:14px}
+ .afStrip{display:flex;align-items:flex-start;gap:12px;padding:10px 4% 4px;scroll-padding:4%;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}
+ .afNode{position:static;translate:none;flex:none;width:clamp(116px,33cqw,202px);aspect-ratio:auto;scroll-snap-align:start}
+ .afGo{height:auto;text-align:left}
+ .afGo .afPlate{aspect-ratio:1.72;transform:none;box-shadow:0 3px 8px #15161110}
+ .afGo>span:last-child{display:block;position:static;translate:none;margin-top:6px;font-size:12px;max-width:100%}
+ .afNode.target .afPlate{transform:none;box-shadow:0 0 0 2px var(--paper),0 0 0 3px var(--pigment)}
+ .afNode.target .afGo>span:last-child{transform:none}
+ .afSide strong{font-size:clamp(22px,6cqw,32px)}
+ .afSide small{font-size:12px}
+ .afDialog section{padding:15px}
+}
+@media(max-width:525px){
+ .atlasMode .exTabs{flex:1;justify-content:space-between;max-width:380px}
+ .atlasMode .exTabs button{font-size:clamp(11px,2.96vw,13px);padding-inline:0;flex:auto;min-width:0}
+ .atlasMode .exToolbar .exFilter{min-width:33px;padding-inline:7px;gap:2px}
+ .atlasMode .exToolbar .atClear{min-width:20px}
+ .atlasMode .atClear .exDot{display:none}
+ .atlasMode .exToolbar .atCopy{min-width:22px}
+ .atCopy span{right:0}
+ .atlasMode .plTray{gap:7px}
+ .atlasMode .plItem .art{width:14vw}
+ .atlasMode .plTray .atCompare{width:32px;height:32px;margin:0}
+ .atlasMode .plTray .solid{padding:0 11px}
+ .atlasMode .exMatch{gap:6px}
+ .atlasMode .exMatch .bare{width:29px;height:29px}
+ .atlasMode .exMatch svg.lucide{width:16px}
+ .atlasMode .exMatch .shortcut{font-size:12px}
+ .atlasMode .exMatch .solid{gap:5px;font-size:12px}
+ .afMatch,.afUtility{gap:0}
+}
+@media(max-width:380px){
+ .afMatch,.afUtility{font-size:12px}
+ .afUtility button,.afMatch label,.afMatch button{padding-inline:5px}
+ .afActions button{padding-inline:10px}
+ .atlasMode .exToolbar{gap:3px;padding-inline:5px}
+ .atlasMode .exTabs button{font-size:10.75px}
+ .atlasMode .exAlt>.art{width:40px}
+ .atlasMode .exMatch .solid svg{display:none}
+}
+@media(max-height:565px) and (orientation:landscape){
+ .afStage{top:40px}
+ .afCenter{width:min(60%,410px)}
+ .afUtility,.afMatch{top:0}
+ .afMatch{left:11%}
+ .afUtility{right:11%}
+ .atlasMode .exToolbar .exFilter span{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+ .afStage *{animation:none!important;transition:none!important}
+}
+
+.afLenses{display:flex;align-items:center;gap:1px}
+.afLenses span{margin-right:6px}
+.afLenses button{padding:0 9px;color:var(--ink)}
+.afLenses button[aria-pressed=true]{font-weight:660}
+.afLenses button[aria-pressed=true]:after{content:'';height:2px;border-radius:1px;background:var(--orange);left:9px;right:9px;bottom:2px;position:absolute}
+.afMatch label{display:none}
+.afTogether .afMain{border-radius:0;box-shadow:none;aspect-ratio:2.95;overflow:visible}
+.afSpread{position:absolute;inset:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.afSpread button{overflow:hidden;box-shadow:0 1px 2px #18191614,0 5px 16px #1819160e,0 15px 35px -10px #18191622;border-radius:6px;cursor:zoom-in}
+.afTogether .afMain:focus-within{outline:none}
+.afTogether .afSide strong{font-size:min(3.45cqw,5.3cqh)}
+@media(min-width:761px) and (min-height:566px){
+ .afTogether{width:min(56cqw,110cqh)}
+ .afTogether .afSwap{position:absolute}
+ .afTogether .afSide{max-width:50%;padding:0 24px}
+}
+@media(max-width:930px),(max-height:565px){
+ .afLenses{display:none}
+ .afMatch label{display:flex}
+}
+@media(max-width:760px),(max-height:565px){
+ .afTogether .afMain{aspect-ratio:2.25}
+ .afTogether .afSide strong{font-size:clamp(21px,6cqw,32px)}
+ .afSpread{gap:6px}
+ .afUtility .afMode span{display:none}
+ .afComparing .afUtility button{padding-inline:6px}
+}
+@media(max-width:370px){
+ .afComparing .afUtility span{display:none}
+}
+@media(prefers-reduced-motion:reduce){.afSignal{display:none}}
+
+.seeAlso h3{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.seeAlso button.atStart{font:530 14px DM,Arial,sans-serif;letter-spacing:-.025em;gap:5px}
+.seeAlso button.atStart svg.lucide{width:16px}
+@media(min-width:761px) and (min-height:566px){
+ .afComparing:has(.afTogether) .afNode .afGo>span:last-child{max-width:120%}
+}
+.afFilm.left{left:25%}
+.afFilm.right{left:75%}
+.afFilm{z-index:1}
+@media(max-width:760px){
+ .afFilm{bottom:5px;padding:0 3px}
+ .afFilm button{height:25px;padding-inline:5px}
+ .afFilm button[aria-pressed=true] i{width:13px}
+}

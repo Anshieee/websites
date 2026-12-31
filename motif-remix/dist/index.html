@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Motif — Remix</title>
+<meta name="description" content="Pair two sites from the Motif archive. Explore fifteen interactive compositions and export a design brief.">
+<link rel="icon" type="image/svg+xml" href="remix/mark.svg">
+<link rel="preload" href="type/Loom.ttf" as="font" crossorigin>
+<link rel="preload" href="type/Weft.ttf" as="font" crossorigin>
+<link rel="stylesheet" href="remix/site.css">
+</head><body>
+<header class="mast">
+ <a class="motif" href="./" aria-label="Motif home"><img src="remix/mark.svg" alt="">Motif</a>
+ <nav class="tabs" aria-label="View"><button id="remix" aria-pressed="true"><i data-i="mix"></i>Remix</button><button id="all" aria-pressed="false"><i data-i="grid"></i>All pairs <span id="total">15</span></button></nav>
+ <div class="actions"><button id="copy" title="Copy a link to this mix" aria-label="Copy link"><i data-i="link"></i><span>Copy link</span></button><button id="export" class="primary"><i data-i="save"></i>Export</button></div>
+</header>
+<main id="workspace">
+ <div id="backdrop"><section class="stage" id="stage" aria-label="Interactive composition"></section></div>
+ <div id="mixer">
+ <div class="influence">
+ <button class="src" id="a" aria-haspopup="dialog"></button>
+ <div class="level"><output for="weight" id="wa"></output><div class="range" id="range">
+ <div class="bar"></div><div class="ticks"></div><div class="thumb"></div>
+ <input type="range" id="weight" min="0" max="100" step="1" value="50" aria-label="Blend toward the second source">
+ </div><output for="weight" id="wb"></output></div>
+ <button class="src" id="b" aria-haspopup="dialog"></button>
+ </div>
+ </div>
+ <footer class="tools">
+ <div><button id="shuffle" title="Choose another pair"><i data-i="shuffle"></i>Shuffle</button><button id="swap" title="Swap sources"><i data-i="swap"></i><span>Swap</span></button><em></em><button id="tune"><i data-i="sliders"></i>Adjust</button></div>
+ <div class="toolsRight"><div class="device"><button id="desktop" aria-label="Desktop preview" title="Desktop preview" aria-pressed="true"><i data-i="desktop"></i></button><button id="phone" aria-label="Phone preview" title="Phone preview" aria-pressed="false"><i data-i="phone"></i></button></div><em></em>
+ <button id="pause" aria-label="Pause motion" title="Pause motion"><i data-i="pause"></i></button><button id="focus" aria-label="Expand preview" title="Expand preview"><i data-i="expand"></i></button>
+ </div></footer>
+</main>
+<section id="gallery" hidden aria-label="All pairs"></section>
+<dialog id="modal" aria-labelledby="modalTitle"><div class="dialogHead"><h2 id="modalTitle"></h2><button id="close" aria-label="Close"><i data-i="close"></i></button></div><div id="body"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script type="module" src="./remix/main.mjs"></script>
+</body></html>

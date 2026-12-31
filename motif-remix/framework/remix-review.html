@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><title>Pair review</title><link rel="stylesheet" href="./remix/site.css"><style>body{padding:6px;background:#bbb}section{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.stage{aspect-ratio:2}.mini{border-radius:0}.mini .pubFoot{display:flex!important}.mini .browse,.mini .gesture{gap:3px}.mini .pubFoot .round{width:3cqw;height:3cqw}.mini .browse svg,.mini .hint svg{width:1.5cqw;height:1.5cqw}.mini .hint button{font-size:1.2cqw}.mini .hint button span{display:block}h4{margin:2px 0;font:14px DM}body.phoneGrid section{grid-template-columns:repeat(5,1fr)}.phoneGrid .stage{aspect-ratio:390/650}.phoneGrid .stage .pubFoot,.phoneGrid .stage .pubHead{font-size:3.2cqw!important}.phoneGrid .stage .gesture span{display:none}.phoneGrid .stage .sign{width:6cqw}.phoneGrid .stage .browse .round{width:6cqw;height:6cqw}</style></head>
+<body><h4 id="name"></h4><section></section><script type="module">
+import {mount,fontsReady} from './remix/view.mjs'
+import {collection,sources} from './remix/score.mjs'
+const params=new URLSearchParams(location.search),group=+params.get('group')||0,phone=params.has('phone'),stops=(params.get('stops')||'20,50,80').split(',').map(Number)
+document.body.classList.toggle('phoneGrid',phone)
+const count=phone?5:3,list=collection.slice(count*group,count*(group+1))
+const names=list.map(c=>c.title+' · '+sources[c.a].name+' × '+sources[c.b].name)
+document.querySelector('h4').textContent=names.join('   /   ')+'    |    '+stops.join(', ')
+await fontsReady
+let i=0
+for(let pair of list)for(let v of stops){
+ let root=document.createElement('div');root.className='mini stage'
+ document.querySelector('section').append(root)
+ const view=mount(root,pair,'x'+(i++),true)
+ view.draw({n:0,time:1,turn:0,page:0},v)
+}
+</script></body></html>

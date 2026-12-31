@@ -1,0 +1,23 @@
+[
+"Totality",
+"Orrery",
+"Take the eclipse on a book cover apart. A single point of light becomes a moving atlas of the planets.",
+[
+["iris"],
+["iris",558,319],
+["gate"]
+],
+"turn",
+8,
+"Turn to move the moon",
+"Turn to separate the planets",
+[
+["b",550,320,1100,640,"#0c0d13",0],
+["o","i 733 * 1099 %","i 281 * 631 %","i 3 % .63 * .4 +","i 3 % .63 * .4 +","#fff9cc",{"n":152}],
+["g",550,320,[["o",0,0,374,374,"*#fff #fff8ac #f7a053 #a6461f #42191b #1e1014 #0c0d13"],["o",0,0,202,202,"#fffff8"],["o","p cos 16 * q 181 * +","p sin 18 *",200,200,"*#1a1a22 #0f0f14 #100e10"],["g",0,0,[["t",0,-250,["T","O","T","A","L","I","T","Y","·","T","H","E","·","E","C","L","I","P","S","E","·"],"Display",44,"#ffefd5",0,"middle"]],{"n":21,"r":"i 17.143 * p .25 * +"}]],{"z":"2:1:0"}],
+["g",550,320,[["o",0,0,"i 62 * 63 +","i 36 * 38 +","none",{"n":8,"s":"#897457","sw":1}],["o",0,0,41,41,"*#fff #ff9309"],["g","i 62 * 63 + i 117 * p + cos *","i 36 * 38 + i 117 * p + sin *",[["o",0,0,"i 3 % 11 * 9 +","i 3 % 11 * 9 +",["*#ffedb1 #ab4d11 #221c21","*#bbd5e2 #597d95 #181721","*#fff #bb8b6b #332017"]]],{"n":8,"z":"1 f q * 1.9 * +"}]],{"z":"0:0:1","r":"x 12 * -11 +"}],
+["t",34,58,"Vol. VIII","Italic",41,"#ffebc1",0,"start"],
+["t",1066,47,"THE NIGHT LIBRARY","Mono",16,"#ffebc1",2,"end"],
+["t",35,604,["Mercury","Venus","Earth","Mars","Jupiter","Saturn","Uranus","Neptune"],"Display",45,"#ffebc1",-1,"start",{"by":"u"}]
+]
+]

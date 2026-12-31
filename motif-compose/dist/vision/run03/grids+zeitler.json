@@ -1,0 +1,21 @@
+[
+"House rules",
+"Deal the deck",
+"A typographer’s specimen dealt as a fan of playing cards. Pull a card to study its suit or lay them all out.",
+[
+["gate"],
+["fan"],
+["diamond"]
+],
+"horizontal",
+7,
+"Drag to draw a card",
+"Drag to turn the suits",
+[
+["b",550,320,1100,640,"*#b42929 #660517",0],
+["t",33,74,"Maison Z.","Italic",65,"#f9e7c6",-3,"start"],
+["t",1065,53,"JEUX DE CARTES    № 07","Display",23,"#f9e7c6",0,"end"],
+["g",550,350,[["g","i 3 - 45:110:149 *","i 3 - i 3 - * 7:13:0 * f 43 * - q f * 30 * -",[["b",0,0,282,401,"#fff3d7",16,{"s":"#35121c","sw":2}],["b",0,0,256,375,"none",10,{"s":"#ab694c","sw":1}],["t",-98,-128,["A","K","Q","J","X","V","Z"],"Fine",59,["#9c1522","#2e2323"],0,"middle"],["t",97,127,["A","K","Q","J","X","V","Z"],"Fine",59,["#9c1522","#2e2323"],0,"middle",{"r":180}],["p",0,0,"M0 105C-15 67 -143 -7 -79 -69Q-39 -105 0 -55Q39 -105 79 -69C143 -7 15 67 0 105Z",["#9c1522","#2e2323"],{"r":"i 2 % 180 * f q * 180 * +"}],["t",-6,24,"Z","Italic",94,"#fff3d7",-3,"middle"]],{"n":7,"lift":true,"r":"i 3 - 4:13:0 * p sin 13 * +","z":"1:.9:.49 f .12 * +"}]]],
+["t",550,602,"House Rules","Display","60:46:134","#f9e7c6",-2,"middle"]
+]
+]

@@ -1,0 +1,944 @@
+[
+  {
+    "id": "r2",
+    "url": "https://zeitlerdesign.com/",
+    "name": "Zeitler Design",
+    "group": "Websites",
+    "topic": "Typography",
+    "method": "Headline scale",
+    "idea": "Authority",
+    "why": "A fine serif gets the largest area on the page. Its size carries the weight that a bold font normally would.",
+    "use": "Set the promise on two or three tightly spaced lines. Pair a light display face with small, plain navigation.",
+    "also": "Space",
+    "palette": [
+      "#28170f",
+      "#f8e9a8",
+      "#a68050"
+    ],
+    "cover": "/covers/2.jpg",
+    "credit": "Studio work"
+  },
+  {
+    "id": "r12",
+    "url": "https://silencio.es/",
+    "name": "Silencio",
+    "group": "Websites",
+    "topic": "Typography",
+    "method": "Type as texture",
+    "idea": "Energy",
+    "why": "The language of a shop receipt gives a digital studio a physical identity. Repetition makes even the small text feel designed.",
+    "use": "Borrow the contrast between a huge wordmark and a narrow column of labels. Keep the experience silent.",
+    "also": "Colour",
+    "palette": [
+      "#2434ed",
+      "#edff47",
+      "#141313"
+    ],
+    "cover": "/covers/12.jpg",
+    "credit": "Site artwork"
+  },
+  {
+    "id": "r10",
+    "url": "https://davidwhyte.com/experience/",
+    "name": "David Whyte",
+    "group": "Websites",
+    "topic": "Motion",
+    "method": "Painterly reveal",
+    "idea": "Calm",
+    "why": "The image takes time to resolve. That pause changes the pace of reading before the next line appears.",
+    "use": "Let colour bleed into a single image as a chapter opens. Keep the words still and offer a reduced-motion version.",
+    "also": "Colour",
+    "palette": [
+      "#e7e8e2",
+      "#737f4f",
+      "#303f2a"
+    ],
+    "cover": "/covers/10.jpg",
+    "credit": "Awwwards cover",
+    "source": "https://www.awwwards.com/sites/david-whyte-experience"
+  },
+  {
+    "id": "r1",
+    "url": "https://premotio.com/",
+    "name": "Premotio",
+    "group": "Websites",
+    "topic": "Motion",
+    "method": "Kinetic headline",
+    "idea": "Energy",
+    "why": "The headline leaves a space for movement. The product can demonstrate the idea while the rest of the page stays quiet.",
+    "use": "Split the main line across two edges. Give one moving element the space in the middle and let it settle.",
+    "also": "Typography",
+    "palette": [
+      "#f3f2f7",
+      "#131314",
+      "#9382fc"
+    ],
+    "cover": "/covers/1.jpg",
+    "credit": "Site capture"
+  },
+  {
+    "id": "r9",
+    "url": "https://sondaven.com/en",
+    "name": "Son Daven",
+    "group": "Websites",
+    "topic": "Colour",
+    "method": "Landscape palette",
+    "idea": "Warmth",
+    "why": "Warm stone, blue-grey distance and dark timber tie the type to the photograph. It feels like arriving at a place.",
+    "use": "Pull two neutrals and one warmer accent from the hero photograph. Keep controls in the same family.",
+    "also": "Depth",
+    "palette": [
+      "#bca58d",
+      "#ded6ca",
+      "#37322a"
+    ],
+    "cover": "/covers/9.jpg",
+    "credit": "Site capture"
+  },
+  {
+    "id": "r5",
+    "url": "https://www.siman.li/",
+    "name": "Siman Li",
+    "group": "Websites",
+    "topic": "Colour",
+    "method": "Quiet contrast",
+    "idea": "Calm",
+    "why": "An almost-black ground and a few hairline marks leave room for the introduction. The illustration never competes with the words.",
+    "use": "Use one thin illustration, generous unoccupied space and one high-contrast serif headline.",
+    "also": "Space",
+    "palette": [
+      "#191611",
+      "#ece6dc",
+      "#736957"
+    ],
+    "cover": "/covers/5.jpg",
+    "credit": "Site capture"
+  },
+  {
+    "id": "r8",
+    "url": "https://grids03.obys.agency/",
+    "name": "Grids S03",
+    "group": "Websites",
+    "topic": "Space",
+    "method": "Brutalist grid",
+    "idea": "Authority",
+    "why": "The oversized title shares a grid with tiny, precisely aligned text. The empty column makes the structure visible.",
+    "use": "Put one large, cropped heading above a compact numbered index. Use strict columns and avoid decorative boxes.",
+    "also": "Typography",
+    "palette": [
+      "#f8f8f5",
+      "#0c0c0c",
+      "#9b9b9b"
+    ],
+    "cover": "/covers/8.jpg",
+    "credit": "Site capture"
+  },
+  {
+    "id": "r7",
+    "url": "https://www.197historiasilustradas.com/en",
+    "name": "197 Illustrated Stories",
+    "group": "Websites",
+    "topic": "Space",
+    "method": "Infinite canvas",
+    "idea": "Discovery",
+    "why": "A collection can be explored in any direction. A list gives the same collection a second, more deliberate reading order.",
+    "use": "Offer a pannable field and a linear index. Preserve the visitor’s position when they return from a detail.",
+    "also": "Interaction",
+    "palette": [
+      "#f8f6ef",
+      "#292c29",
+      "#db5732"
+    ],
+    "cover": "/covers/7.jpg",
+    "credit": "Awwwards cover",
+    "source": "https://www.awwwards.com/sites/197-historias-ilustradas"
+  },
+  {
+    "id": "r6",
+    "url": "https://labs.griflan.com/projects/vvd",
+    "name": "Griflan Labs",
+    "group": "Websites",
+    "topic": "Interaction",
+    "method": "Shared transition",
+    "idea": "Discovery",
+    "why": "An overview makes the collection understandable. Following the selected piece into the detail keeps the visitor oriented.",
+    "use": "Enlarge the selected image in place, then introduce the caption. Reverse the movement back to its original position.",
+    "also": "Depth",
+    "palette": [
+      "#fe6327",
+      "#151514",
+      "#dedc8c"
+    ],
+    "cover": "/covers/6.jpg",
+    "credit": "Site artwork"
+  },
+  {
+    "id": "r3",
+    "url": "https://www.rebellionrecords.com/",
+    "name": "Rebellion Records",
+    "group": "Websites",
+    "topic": "Interaction",
+    "method": "Object as interface",
+    "idea": "Energy",
+    "why": "A sculptural object carries the character of a record label before a visitor reads anything.",
+    "use": "Give one tactile object a useful interaction, such as opening a release. Make the same action available by keyboard.",
+    "also": "Motion",
+    "palette": [
+      "#151515",
+      "#aaa39e",
+      "#f5f5f3"
+    ],
+    "cover": "/covers/3.jpg",
+    "credit": "Site capture"
+  },
+  {
+    "id": "r4",
+    "url": "https://rasa.com/mantle#skills",
+    "name": "Rasa Mantle",
+    "group": "Websites",
+    "topic": "Depth",
+    "method": "Layered explanation",
+    "idea": "Clarity",
+    "why": "Following a single conversation through the system makes each decision legible in context.",
+    "use": "Walk one example through input, decisions, tools and result. Reveal the layer responsible at each step.",
+    "also": "Interaction",
+    "palette": [
+      "#191213",
+      "#ff4564",
+      "#ffe4da"
+    ],
+    "cover": "/covers/4.svg",
+    "credit": "Illustrated study"
+  },
+  {
+    "id": "r11",
+    "url": "https://kriss.ai/home/administration-room",
+    "name": "Kriss AI",
+    "group": "Websites",
+    "topic": "Depth",
+    "method": "Room navigation",
+    "idea": "Clarity",
+    "why": "Assigning a job to a room gives the visitor a reason to remember its location. The spatial metaphor organises the feature set.",
+    "use": "Give each major workflow a recognizable room and a plain-language label. Let people jump directly between rooms.",
+    "also": "Space",
+    "palette": [
+      "#d4c7c8",
+      "#333e6d",
+      "#f6f4ef"
+    ],
+    "cover": "/covers/11.jpg",
+    "credit": "Awwwards cover",
+    "source": "https://www.awwwards.com/sites/kriss-ai"
+  },
+  {
+    "id": "r13",
+    "name": "Editorial New",
+    "url": "https://editorialnew.com/",
+    "group": "Websites",
+    "topic": "Typography",
+    "idea": "Clarity",
+    "also": "Interaction",
+    "method": "One face, many scales",
+    "why": "The typeface is the subject. Reading a headline, a column and a single glyph in turn lets you judge the same curves at three distances.",
+    "use": "Start with the whole printed sheet. Zoom into a line of type and let the reader change the specimen.",
+    "palette": [
+      "#161616",
+      "#f2f1ee",
+      "#b57864"
+    ],
+    "cover": "/covers/13.jpg",
+    "credit": "Site artwork"
+  },
+  {
+    "id": "r14",
+    "name": "Pentagram",
+    "url": "https://www.pentagram.com/",
+    "group": "Websites",
+    "topic": "Typography",
+    "idea": "Authority",
+    "also": "Space",
+    "method": "A fixed signature",
+    "why": "The wordmark stays recognisable alongside radically different identities. It gives a large archive one clear author.",
+    "use": "Keep one masthead and one caption style constant. Give the work below them control of colour and scale.",
+    "palette": [
+      "#e61529",
+      "#ffffff",
+      "#131313"
+    ],
+    "cover": "/covers/14.jpg",
+    "credit": "Site artwork"
+  },
+  {
+    "id": "r15",
+    "name": "Lusion",
+    "url": "https://lusion.co/",
+    "group": "Websites",
+    "topic": "Motion",
+    "idea": "Energy",
+    "also": "Depth",
+    "method": "Objects in motion",
+    "why": "Light travels over familiar shapes as they turn. The shifting highlights make the material feel tangible before you know what the studio does.",
+    "use": "Stage one group of objects under a fixed light. Move the objects together and give the heaviest one a little extra time to settle.",
+    "palette": [
+      "#163acd",
+      "#f1f1fa",
+      "#121418"
+    ],
+    "cover": "/covers/15.jpg",
+    "credit": "Site artwork",
+    "source": "https://www.awwwards.com/sites/lusion-v3"
+  },
+  {
+    "id": "r16",
+    "name": "Unseen Studio",
+    "url": "https://unseen.co/",
+    "group": "Websites",
+    "topic": "Motion",
+    "idea": "Calm",
+    "also": "Colour",
+    "method": "Slow reflections",
+    "why": "The still lettering gives the eye a place to rest while the water changes. The reflected light makes even a small movement visible.",
+    "use": "Hold the camera still. Introduce a soft ripple beneath a solid object and keep the headline anchored above it.",
+    "palette": [
+      "#e3bdc6",
+      "#625053",
+      "#f6dfd6"
+    ],
+    "cover": "/covers/16.jpg",
+    "credit": "Awwwards cover",
+    "source": "https://www.awwwards.com/sites/unseen-studio"
+  },
+  {
+    "id": "r17",
+    "name": "Playdate",
+    "url": "https://play.date/",
+    "group": "Websites",
+    "topic": "Colour",
+    "idea": "Warmth",
+    "also": "Interaction",
+    "method": "A signature yellow",
+    "why": "The casing, illustrations and interface repeat the same sunny yellow. Even a tiny product shot is easy to recognise.",
+    "use": "Sample the strongest colour on the object. Echo it in one useful control and keep the remaining text in ink.",
+    "palette": [
+      "#ffcf31",
+      "#201e1e",
+      "#f8f6f0"
+    ],
+    "cover": "/covers/17.jpg",
+    "credit": "Site artwork"
+  },
+  {
+    "id": "r18",
+    "name": "Poolsuite",
+    "url": "https://poolsuite.net/",
+    "group": "Websites",
+    "topic": "Colour",
+    "idea": "Discovery",
+    "also": "Interaction",
+    "method": "A desktop on holiday",
+    "why": "Pastel windows and pixel borders turn the familiar desktop into a beach radio. Each little window feels like something to open.",
+    "use": "Use a small, consistent family of window controls. Let each tool have its own pastel surface and keep audio opt-in.",
+    "palette": [
+      "#fad4d2",
+      "#fff7db",
+      "#292225"
+    ],
+    "cover": "/covers/18.jpg",
+    "credit": "Site artwork"
+  },
+  {
+    "id": "r19",
+    "name": "Stripe Press",
+    "url": "https://stripe.press/",
+    "group": "Websites",
+    "topic": "Space",
+    "idea": "Authority",
+    "also": "Depth",
+    "method": "A shelf for a catalogue",
+    "why": "The spines hold a collection in a single frame. Turning one book towards the reader gives it just enough space to become the focus.",
+    "use": "Size each title like a physical volume. Keep neighbouring spines visible as a reader inspects one cover.",
+    "palette": [
+      "#3c443e",
+      "#f2f0e6",
+      "#c49d57"
+    ],
+    "cover": "/covers/19.jpg",
+    "credit": "Site artwork"
+  },
+  {
+    "id": "r20",
+    "name": "OFF+BRAND",
+    "url": "https://www.itsoffbrand.com/",
+    "group": "Websites",
+    "topic": "Space",
+    "idea": "Energy",
+    "also": "Motion",
+    "method": "An open centre",
+    "why": "Dense crops frame an empty band of type. The eye can find the studio name even when every image has a different palette.",
+    "use": "Arrange the work around the outside of the frame. Leave a quiet opening just large enough for the name.",
+    "palette": [
+      "#1c1b19",
+      "#d1f763",
+      "#ff693c"
+    ],
+    "cover": "/covers/20.jpg",
+    "credit": "Site artwork"
+  },
+  {
+    "id": "r21",
+    "name": "Armadillo",
+    "url": "https://labs.griflan.com/projects/armadillo",
+    "group": "Websites",
+    "topic": "Interaction",
+    "idea": "Clarity",
+    "also": "Motion",
+    "method": "A floating annotation",
+    "why": "The note appears beside the point of interest. Its slight delay separates it from the work without breaking the connection to the image.",
+    "use": "Expand a small label into a solid reading surface. Ease it towards the pointer, keep it inside the viewport and let it settle when the reader reaches it.",
+    "palette": [
+      "#fed73c",
+      "#fc632f",
+      "#24212a"
+    ],
+    "cover": "/covers/21.jpg",
+    "credit": "Site artwork"
+  },
+  {
+    "id": "r22",
+    "name": "Bruno Simon",
+    "url": "https://bruno-simon.com/",
+    "group": "Websites",
+    "topic": "Interaction",
+    "idea": "Discovery",
+    "also": "Depth",
+    "method": "Drive to explore",
+    "why": "Steering a little car makes the portfolio memorable. Distances and landmarks take on the job of a menu.",
+    "use": "Give the visitor a clear first destination and one simple control. Keep a direct route to the list of work available.",
+    "palette": [
+      "#ef7649",
+      "#4e2454",
+      "#f3bd6f"
+    ],
+    "cover": "/covers/22.jpg",
+    "credit": "Site artwork"
+  },
+  {
+    "id": "r23",
+    "name": "Igloo Inc.",
+    "url": "https://www.igloo.inc/",
+    "group": "Websites",
+    "topic": "Depth",
+    "idea": "Calm",
+    "also": "Motion",
+    "method": "Atmospheric distance",
+    "why": "The foreground keeps crisp edges while the mountains disappear into the snow. The change in contrast makes a small scene feel vast.",
+    "use": "Choose three distances. Keep the nearest object sharp and progressively match the others to the sky as the camera moves.",
+    "palette": [
+      "#dce1eb",
+      "#909db2",
+      "#343e53"
+    ],
+    "cover": "/covers/23.jpg",
+    "credit": "Awwwards cover",
+    "source": "https://www.awwwards.com/sites/igloo-inc"
+  },
+  {
+    "id": "r24",
+    "name": "Teenage Engineering",
+    "url": "https://teenage.engineering/",
+    "group": "Websites",
+    "topic": "Depth",
+    "idea": "Warmth",
+    "also": "Space",
+    "method": "Light on hardware",
+    "why": "A sliver of light along the edge of a dial tells you how to hold it. The housing and controls read clearly even in shadow.",
+    "use": "Shoot the product against a solid field. Use one low light to describe the parts that turn, press or slide.",
+    "palette": [
+      "#0c0c0e",
+      "#e4e1dd",
+      "#e45433"
+    ],
+    "cover": "/covers/24.jpg",
+    "credit": "Site artwork"
+  },
+  {
+    "id": "r25",
+    "name": "Monet 100",
+    "url": "https://100yearsmonet.com/",
+    "group": "Websites",
+    "topic": "Depth",
+    "idea": "Calm",
+    "also": "Motion",
+    "method": "A room of reflections",
+    "why": "The painting continues below the horizon. A rippled reflection makes the room feel deeper than the frame.",
+    "use": "Keep the horizon steady and let movement soften the reflection as the viewer approaches.",
+    "palette": [
+      "#0c1223",
+      "#e5dbc2",
+      "#768da3"
+    ],
+    "cover": "/covers/25.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/monet-100"
+  },
+  {
+    "id": "r26",
+    "name": "Monument",
+    "url": "https://monument.tv/",
+    "group": "Websites",
+    "topic": "Typography",
+    "idea": "Energy",
+    "also": "Motion",
+    "method": "A headline in two colours",
+    "why": "The letters take their colour from the split behind them. The name holds together across a moving film still.",
+    "use": "Set one headline across two planes. Switch its ink at the boundary and keep the baseline intact.",
+    "palette": [
+      "#fe5527",
+      "#f7e7d4",
+      "#241812"
+    ],
+    "cover": "/covers/26.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/monument"
+  },
+  {
+    "id": "r27",
+    "name": "Sweet Tape",
+    "url": "https://sweet-tape.com/",
+    "group": "Websites",
+    "topic": "Colour",
+    "idea": "Energy",
+    "also": "Interaction",
+    "method": "A roll of colour",
+    "why": "Acid green holds the shop together while each roll of tape introduces a surprising pattern.",
+    "use": "Choose one background that can carry every product. Let the products supply the secondary colours.",
+    "palette": [
+      "#c2ff00",
+      "#0f4012",
+      "#ff7445"
+    ],
+    "cover": "/covers/27.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/sweet-tape"
+  },
+  {
+    "id": "r28",
+    "name": "Garcy Studio",
+    "url": "https://www.garcy.studio/",
+    "group": "Websites",
+    "topic": "Interaction",
+    "idea": "Discovery",
+    "also": "Space",
+    "method": "Work on a pinboard",
+    "why": "Prints, sketches and photographs overlap in a loose arrangement. An exposed edge gives you a reason to look beneath the top sheet.",
+    "use": "Leave a recognisable part of each print uncovered. Bring the one under the pointer to the front.",
+    "palette": [
+      "#191816",
+      "#c7bda0",
+      "#e89632"
+    ],
+    "cover": "/covers/28.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/garcy-studio"
+  },
+  {
+    "id": "r29",
+    "name": "Casa Momo",
+    "url": "https://www.casamomo.at/",
+    "group": "Websites",
+    "topic": "Space",
+    "idea": "Warmth",
+    "also": "Typography",
+    "method": "A window into a room",
+    "why": "A pair of words in opposite corners leaves the view through the apartment wide open.",
+    "use": "Anchor the first and last words to opposite edges of a photograph. Reserve the centre for a person or a view.",
+    "palette": [
+      "#362918",
+      "#ffecc4",
+      "#a87747"
+    ],
+    "cover": "/covers/29.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/casa-momo"
+  },
+  {
+    "id": "r30",
+    "name": "Arc’s Portfolio",
+    "url": "https://www.arcmarumo.com/",
+    "group": "Websites",
+    "topic": "Interaction",
+    "idea": "Discovery",
+    "also": "Depth",
+    "method": "The tape catalogue",
+    "why": "A monitor and a row of cassettes give the portfolio a physical vocabulary. Picking a film feels familiar.",
+    "use": "Pair each medium with a recognisable action, and display the chosen title next to its play control.",
+    "palette": [
+      "#141312",
+      "#c1bcb5",
+      "#a41f35"
+    ],
+    "cover": "/covers/30.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/arcs-portfolio"
+  },
+  {
+    "id": "r31",
+    "name": "Continuance",
+    "url": "https://continuance.ai/",
+    "group": "Websites",
+    "topic": "Motion",
+    "idea": "Discovery",
+    "also": "Depth",
+    "method": "A changing likeness",
+    "why": "A face takes shape from scattered fragments. Tiny shifts in alignment change a portrait into an unsettled character.",
+    "use": "Start with a steady silhouette. Vary the density of particles at the edges before bringing the features into focus.",
+    "palette": [
+      "#0b0717",
+      "#d9d4ee",
+      "#6860ce"
+    ],
+    "cover": "/covers/31.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/continuance"
+  },
+  {
+    "id": "r32",
+    "name": "Fine Acts",
+    "url": "https://fineacts.co/",
+    "group": "Websites",
+    "topic": "Colour",
+    "idea": "Warmth",
+    "also": "Typography",
+    "method": "An illustrated index",
+    "why": "Solid bands of colour act as dividers. The direct, black lettering leaves room for the studio’s varied illustration styles.",
+    "use": "Assign a colour to each section. Repeat it on the relevant links and use a single ink for all labels.",
+    "palette": [
+      "#fb9dea",
+      "#fdf854",
+      "#2456c5"
+    ],
+    "cover": "/covers/32.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/fine-acts"
+  },
+  {
+    "id": "r33",
+    "name": "PDA Architecture",
+    "url": "https://pda.archi/en",
+    "group": "Websites",
+    "topic": "Space",
+    "idea": "Clarity",
+    "also": "Typography",
+    "method": "Captions at the threshold",
+    "why": "A compact band of information sits along the edge of the building. Its alignment picks up the lines of the architecture.",
+    "use": "Find one strong horizontal in the photo and align the project caption to it.",
+    "palette": [
+      "#e9e6df",
+      "#23251f",
+      "#965b32"
+    ],
+    "cover": "/covers/33.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/pda-architecture"
+  },
+  {
+    "id": "r34",
+    "name": "Daddy Yankee",
+    "url": "https://daddyyankee.com/",
+    "group": "Websites",
+    "topic": "Typography",
+    "idea": "Authority",
+    "also": "Colour",
+    "method": "Years as landmarks",
+    "why": "Large blue dates punctuate a long discography. You can locate an era before reading any of its titles.",
+    "use": "Make the year the most legible object on the timeline and keep song titles at a consistent size.",
+    "palette": [
+      "#16418b",
+      "#f4f0e5",
+      "#f2e65d"
+    ],
+    "cover": "/covers/34.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/daddy-yankee"
+  },
+  {
+    "id": "r35",
+    "name": "Two26 Studio",
+    "url": "https://two26.studio/",
+    "group": "Websites",
+    "topic": "Colour",
+    "idea": "Warmth",
+    "also": "Motion",
+    "method": "A line that travels",
+    "why": "A single orange stroke holds the same character across illustrations, words and navigation.",
+    "use": "Draw one continuous path through a sequence of images. Use its endpoints to lead into the next action.",
+    "palette": [
+      "#ff5106",
+      "#fce6df",
+      "#1c1819"
+    ],
+    "cover": "/covers/35.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/two26-studio"
+  },
+  {
+    "id": "r36",
+    "name": "Where Opportunity Takes Root",
+    "url": "https://opportunity.waltonfamilyfoundation.org/",
+    "group": "Websites",
+    "topic": "Typography",
+    "idea": "Discovery",
+    "also": "Space",
+    "method": "Type threaded through pictures",
+    "why": "Photographs interrupt the title at different depths. Long words create room for faces and small glimpses of place.",
+    "use": "Plan the line breaks around the faces in the image. At narrower widths, let the words and pictures take turns.",
+    "palette": [
+      "#fcf7ee",
+      "#152316",
+      "#749248"
+    ],
+    "cover": "/covers/36.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/where-opportunity-takes-root"
+  },
+  {
+    "id": "r37",
+    "name": "Prägen Hätlen",
+    "url": "https://www.pragenhatlen.com/",
+    "group": "Websites",
+    "topic": "Depth",
+    "idea": "Authority",
+    "also": "Space",
+    "method": "An instrument in close-up",
+    "why": "A macro view of the movement sets up the scale of the watch. The complete object then reads as a collection of small decisions.",
+    "use": "Pair a detailed material shot with a straight-on view at the same angle. Let light guide the eye between them.",
+    "palette": [
+      "#182032",
+      "#d3d5d8",
+      "#817a69"
+    ],
+    "cover": "/covers/37.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/pragen-hatlen"
+  },
+  {
+    "id": "r38",
+    "name": "Huxley Saga",
+    "url": "https://www.huxleysaga.com/",
+    "group": "Websites",
+    "topic": "Depth",
+    "idea": "Discovery",
+    "also": "Motion",
+    "method": "Light in the distance",
+    "why": "Red pinpoints give a sense of scale to the dark, layered landscape. The title shares the same light.",
+    "use": "Build the foreground in silhouette. Pick out a distant landmark in the colour used for the chapter title.",
+    "palette": [
+      "#0a0e17",
+      "#ed170d",
+      "#415368"
+    ],
+    "cover": "/covers/38.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/huxley-saga"
+  },
+  {
+    "id": "r39",
+    "name": "Polpharma Biologics",
+    "url": "https://www.polpharmabiologics.com/",
+    "group": "Websites",
+    "topic": "Motion",
+    "idea": "Clarity",
+    "also": "Depth",
+    "method": "Geometry as explanation",
+    "why": "Overlapping circles make a comparison visible. A gradual change of shape connects a clinical product to an abstract idea.",
+    "use": "Start with two matching shapes and change a single property to illustrate the distinction you want to explain.",
+    "palette": [
+      "#004742",
+      "#5ec6c6",
+      "#f2f8f7"
+    ],
+    "cover": "/covers/39.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/polpharma-biologics"
+  },
+  {
+    "id": "r40",
+    "name": "La boîte à slides",
+    "url": "https://laboiteaslides.fr/",
+    "group": "Websites",
+    "topic": "Motion",
+    "idea": "Energy",
+    "also": "Colour",
+    "method": "A folding surface",
+    "why": "Raised diagonal lines turn a flat purple field into a pattern of opening panels. They echo the structure of a slide deck.",
+    "use": "Use a fold as the transition between sections. Repeat its angle in the surrounding graphic details.",
+    "palette": [
+      "#6428ed",
+      "#f6f5fe",
+      "#cfb9fc"
+    ],
+    "cover": "/covers/40.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/la-boite-a-slide"
+  },
+  {
+    "id": "r41",
+    "name": "Artemii Lebedev",
+    "url": "https://artemiilebedev.com/",
+    "group": "Websites",
+    "topic": "Space",
+    "idea": "Calm",
+    "also": "Interaction",
+    "method": "Screens in a studio",
+    "why": "A small group of screens sits in a much larger space. Darkness around each display makes it easy to follow the work.",
+    "use": "Separate the projects with generous margins, and repeat the same scale for their captions.",
+    "palette": [
+      "#161718",
+      "#d5cdbe",
+      "#777b81"
+    ],
+    "cover": "/covers/41.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/artemii-lebedev-1"
+  },
+  {
+    "id": "r42",
+    "name": "Carter Ogunsola",
+    "url": "https://carterogunsola.com/",
+    "group": "Websites",
+    "topic": "Interaction",
+    "idea": "Warmth",
+    "also": "Motion",
+    "method": "A working print shop",
+    "why": "A press and printed samples make the act of browsing feel hands-on. The designer’s portrait puts a person behind the mechanism.",
+    "use": "Map one mechanical movement to one change of project. Keep the title readable while the mechanism turns.",
+    "palette": [
+      "#212224",
+      "#f3efe6",
+      "#e6ca3a"
+    ],
+    "cover": "/covers/42.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/carter-ogunsola"
+  },
+  {
+    "id": "r43",
+    "name": "PSP Production",
+    "url": "https://productionportugal.com/",
+    "group": "Websites",
+    "topic": "Motion",
+    "idea": "Authority",
+    "also": "Space",
+    "method": "A title over film",
+    "why": "White lettering holds still over a range of film shots. The contrast lets a viewer follow the story and remember the production name.",
+    "use": "Test the title against the brightest and darkest frames and reserve a quiet strip for the controls.",
+    "palette": [
+      "#25141a",
+      "#e9e5de",
+      "#b91d48"
+    ],
+    "cover": "/covers/43.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/psp-production"
+  },
+  {
+    "id": "r44",
+    "name": "Kiss Branding",
+    "url": "https://kissbranding.co.uk/",
+    "group": "Websites",
+    "topic": "Colour",
+    "idea": "Energy",
+    "also": "Typography",
+    "method": "An ink-red wipe",
+    "why": "The same red moves between a solid title field, a tinted photograph and the edge of a page. It ties unlike images together.",
+    "use": "Carry one colour across a cut by sampling it from the outgoing photograph and using it as the next background.",
+    "palette": [
+      "#df0707",
+      "#191111",
+      "#f5f2e9"
+    ],
+    "cover": "/covers/44.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/kiss-branding"
+  },
+  {
+    "id": "r45",
+    "name": "Bulletproof",
+    "url": "https://www.wearebulletproof.com/",
+    "group": "Websites",
+    "topic": "Typography",
+    "idea": "Energy",
+    "also": "Depth",
+    "method": "Words behind the subject",
+    "why": "A figure interrupts oversized lettering. Enough of the letterforms remain visible to read the phrase in one pass.",
+    "use": "Place a subject across the middle of one word. Keep its first and last letters clear.",
+    "palette": [
+      "#082b37",
+      "#28bcd3",
+      "#ff7643"
+    ],
+    "cover": "/covers/45.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/bulletproof"
+  },
+  {
+    "id": "r46",
+    "name": "SANTAL",
+    "url": "https://santalarch.com/",
+    "group": "Websites",
+    "topic": "Space",
+    "idea": "Calm",
+    "also": "Typography",
+    "method": "A quiet facade",
+    "why": "An architectural wordmark and widely spaced captions turn the page into an elevation. A single photo changes the balance of the whole surface.",
+    "use": "Use the same margins for a wall of type and for a room photograph. Keep one edge aligned across the transition.",
+    "palette": [
+      "#efefef",
+      "#141414",
+      "#c3c2bf"
+    ],
+    "cover": "/covers/46.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/santal"
+  },
+  {
+    "id": "r47",
+    "name": "Preymaker",
+    "url": "https://preymaker.com/",
+    "group": "Websites",
+    "topic": "Depth",
+    "idea": "Authority",
+    "also": "Interaction",
+    "method": "A floating screen",
+    "why": "A thin illuminated edge separates the display from the room. The work becomes the brightest object in the scene.",
+    "use": "Model the thickness of the frame with a narrow highlight. Keep the surround dark enough that it recedes.",
+    "palette": [
+      "#18191c",
+      "#d4dcdd",
+      "#6e838d"
+    ],
+    "cover": "/covers/47.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/preymaker"
+  },
+  {
+    "id": "r48",
+    "name": "Delta Cafés",
+    "url": "https://deltacafes.com/en",
+    "group": "Websites",
+    "topic": "Interaction",
+    "idea": "Warmth",
+    "also": "Typography",
+    "method": "A history in pictures",
+    "why": "A trail of small photographs surrounds the timeline. Each image gives a visitor a concrete moment to investigate.",
+    "use": "Let a photo lead to a short story, then offer a clear way back to the same year.",
+    "palette": [
+      "#301911",
+      "#f9e8c7",
+      "#b0281d"
+    ],
+    "cover": "/covers/48.jpg",
+    "credit": "Awwwards SOTD",
+    "source": "https://www.awwwards.com/sites/delta-cafes"
+  }
+]

@@ -1,0 +1,16 @@
+[
+"Teardown",
+"A product photograph doubles as an exploded parts index. Move the inspection line to a component or pull the image closer.",
+"vertical",
+5,
+"Drag up or down to inspect each part.",
+"Zoomed inspection. Drag through the layers.",
+"#ffffff",
+"#171716",
+"#ffc300",
+["Use the stacked casing, battery and circuit board from detail 2 as real sections.","Let the packaging code become a moving alignment ruler."],
+[
+["b",550,320,1100,640,"#fff",0],
+["g","365:345:269 q 55 * -","313 q 43 * +",[["f",0,0,520,533,"17-1.jpg"],["b",0,"v 96 * 191 -",550,2,"#ff3908",0],["o",277,"v 96 * 191 -",5,5,"#ff3908"]],{"z":"1.08:1:.71 q .27 * +","r":"-6:0:0"}],
+["g","715:686:561",0,[["t",0,67,"PD—01","Mono",18,"#151515",0,"start"],["t",-5,185,"Parts","Tight",119,"#111",-8,"start"],["t",-5,278,"Index","Tight",119,"#111",-8,"start"],["g",0,"351 i 42 * +",[["b",163,-9,330,40,"#ffca26",0,{"a":"f"}],["b",163,11,330,1,"#151515",0],["t",7,0,["01","02","03","04","05"],"Mono",15,"#141414",0,"start"],["t",65,0,["Rear enclosure","Battery","Logic board","Display","Front enclosure"],"Tight",24,"#151515",-0.5,"start"]],{"n":5}],["b","i 5 * 2 +",577,"i 13 * 3 % 1 +","32:47:58","#141414",0,{"n":65}]],{"z":".91:1:1.04"}]
+]]

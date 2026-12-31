@@ -1,0 +1,14 @@
+[
+"Hot Off Press",
+"Newsstand",
+"A book jacket unrolls into a newspaper press. Wind the rollers and pull the type apart to read five sections.",
+[["gate"], ["split"], ["shutter"]],
+"vertical",
+5,
+"Drag to run the press",
+"Drag to change the masthead",
+[
+["b",550,320,1100,640,"#161313",0],
+["g","i 2 - 0:0:205 * 550 +","i 2 - 127:124:0 * 321 + p i 60 * + sin 11:6:45 * +",[["b",0,0,"1024:980:492","122:119:193",["|#7f1a05 #ff4d06 #ff7839 #ff4d06 #9a1a03","|#887e6c #f2e5c8 #fff8de #e0d3b8 #776a56"],"12:14:2"],["t",0,"46:46:25",["BREAKING NEWS","FINAL EDITION","THE DAILY PRESS","HOT OFF PRESS","MORNING PAPER"],"Tall","145:131:71 b 180 * 180 - 2 * sin abs 18 * -","#171313",-2,"middle"],["o","-497:-459:-212",0,11,11,"#151213"],["o","497:459:212",0,11,11,"#151213"]],{"n":5,"r":"-5:-1:-90 f q * 9 * +","z":"1 f q * .17 * +","lift":true}]
+]
+]

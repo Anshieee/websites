@@ -1,0 +1,14 @@
+[
+"Zeitler Design",
+"vertical",
+4,
+"Drag through the portfolio",
+"Drag to turn the contact sheet",
+[
+["b",550,320,1100,640,"#39271e",0],
+["f",550,320,1100,640,["2-2.jpg","2-1.jpg","2.jpg","2-0.jpg"],{"by":"u"}],
+["b",1100,320,"953:612:48",640,"#394451",0],
+["g","681:823:1180",105,[["t",0,"i 65 *",["HOME","BY SEA","BY LAND","PROJECTS","OUR STORY","PORTFOLIO","CONTACT"],"Fine",64,"#f0e3ce",-1,"start",{"n":7}],["t",324,489,"Z","Italic",93,"#dac3aa",0,"middle"]]],
+["g","311:489:550",332,[["f",0,0,290,359,["2-1.jpg","2.jpg","2-2.jpg","2-0.jpg"],{"by":"u"}],["b",0,0,290,359,"none",0,{"s":"#efdfbf","sw":9}]],{"r":"-7:8:0","z":".76:1:1.5 q .58 * +"}]
+]
+]

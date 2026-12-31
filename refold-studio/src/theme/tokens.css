@@ -1,0 +1,47 @@
+/* White on black. Print, PDF and user artwork have independent colour spaces. */
+:root {
+  color-scheme: dark;
+  --space: #080808;
+  --panel: #141414;
+  --raised: #1d1d1d;
+  --pale: #282828;
+  --line: #303030;
+  --line-strong: #505050;
+  --ink: #f6f6f6;
+  --secondary: #cacaca;
+  --muted: #a5a5a5;
+  --accent: #f4f4f4;
+  --on-accent: #101010;
+  --control-radius: 10px;
+  --field-radius: var(--control-radius);
+  --card-radius: 16px;
+  --field-bg: #101010;
+  --edge: none;
+  --ring: 0 0 0 3px #ffffff30;
+  --rf-bg: var(--panel);
+  --rf-mid: var(--muted);
+  --rf-court: var(--raised);
+  --rf-line: var(--line);
+  --rf-soft: var(--pale);
+  --rf-ink: var(--ink);
+  --rf-key: var(--accent);
+  --rf-on: var(--on-accent);
+  --rf-warn: var(--ink);
+  --products: #f4f4f4;
+  --poster: #989898;
+  --offcuts: #525252;
+}
+::selection {
+  color: var(--on-accent);
+  background: var(--accent);
+}
+@media print {
+  :root {
+    color-scheme: light;
+  }
+  body,
+  #paper {
+    color: black;
+    background: white !important;
+  }
+}

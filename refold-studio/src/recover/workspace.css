@@ -1,0 +1,1167 @@
+#rfstudio {
+  color-scheme: dark;
+  container-type: inline-size;
+  background: var(--rf-bg);
+  font: 14px/1.45 system-ui,
+    sans-serif;
+  color: var(--rf-ink);
+  border: 1px solid var(--rf-line);
+  border-radius: 20px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 1300px;
+  margin: auto;
+}
+#rfstudio *,
+#rfstudio {
+  box-sizing: border-box;
+}
+#rfstudio [hidden],
+#rfstudio :empty:is(#rf-alert, #rf-caption) {
+  display: none !important;
+}
+#rfstudio button,
+#rfstudio select,
+#rfstudio input,
+#rfstudio textarea {
+  color: var(--rf-ink);
+  font: inherit;
+  font-size: 13px;
+  border-radius: 12px;
+  background: var(--rf-bg);
+  border: 1px solid var(--rf-line);
+  max-width: 100%;
+  min-width: 0;
+  padding: 8px 11px;
+  min-height: 38px;
+}
+#rfstudio button {
+  font-weight: 500;
+  line-height: 1.2;
+  transition: background 0.15s,
+    border-color 0.15s;
+}
+#rfstudio button:disabled {
+  opacity: 0.45;
+}
+#rfstudio button:enabled:hover {
+  border-color: var(--rf-key);
+  filter: brightness(0.97);
+}
+#rfstudio button[aria-pressed='true'],
+#rfstudio .rf-main {
+  background: var(--rf-key);
+  border-color: var(--rf-key);
+  color: var(--rf-on);
+}
+#rfstudio select,
+#rfstudio input:not([type='checkbox']),
+#rfstudio textarea {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+}
+#rfstudio input[type='range'],
+#rfstudio input[type='checkbox'] {
+  accent-color: var(--rf-key);
+  min-height: 20px;
+  padding: 0;
+  margin: 0;
+}
+#rfstudio .rf-top,
+#rfstudio .rf-footer,
+#rfstudio .rf-row,
+#rfstudio .rf-acts,
+#rfstudio .rf-brand,
+#rfstudio .rf-bar,
+#rfstudio .rf-switch,
+#rfstudio .rf-steps,
+#rfstudio .rf-check {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+#rfstudio .rf-top {
+  padding: 16px 18px;
+  gap: 14px 32px;
+  justify-content: space-between;
+}
+#rfstudio .rf-brand {
+  font-size: 23px;
+  letter-spacing: -1px;
+  font-weight: 600;
+  color: var(--rf-key);
+}
+#rfstudio .rf-brand svg {
+  width: 26px;
+  height: 26px;
+}
+#rfstudio .rf-brand span {
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  background: var(--rf-soft);
+  padding: 3px 7px;
+  border-radius: 7px;
+}
+#rfstudio .rf-switch {
+  padding: 3px;
+  background: var(--rf-soft);
+  border-radius: 14px;
+  gap: 3px;
+  max-width: 100%;
+}
+#rfstudio .rf-switch button {
+  border-color: transparent;
+  background: transparent;
+  color: var(--rf-mid);
+  flex: 1 0 auto;
+  min-height: 34px;
+  padding: 6px 10px;
+}
+#rfstudio .rf-switch [aria-pressed='true'] {
+  background: var(--rf-bg);
+  color: var(--rf-key);
+  box-shadow: 0 1px 3px #00000019;
+}
+#rfstudio .rf-steps {
+  flex-wrap: nowrap;
+  border-top: 1px solid var(--rf-line);
+  border-bottom: 1px solid var(--rf-line);
+  padding: 0 10px;
+  gap: 0;
+}
+#rfstudio .rf-steps button {
+  border: none;
+  border-bottom: 2px solid transparent;
+  min-height: 46px;
+  flex: 1;
+  border-radius: 0;
+  padding: 6px 2px;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  color: var(--rf-mid);
+  background: transparent;
+}
+#rfstudio .rf-steps button[aria-pressed='true'] {
+  color: var(--rf-key);
+  border-color: currentColor;
+}
+#rfstudio .rf-steps b {
+  display: inline-grid;
+  place-items: center;
+  min-width: 21px;
+  height: 21px;
+  font-size: 12px;
+  border-radius: 50%;
+  background: var(--rf-soft);
+}
+#rfstudio .rf-steps [aria-pressed='true'] b {
+  color: var(--rf-on);
+  background: var(--rf-key);
+}
+#rfstudio .rf-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(245px, 29cqw, 326px);
+}
+#rfstudio .rf-stage,
+#rfstudio .rf-controls {
+  min-width: 0;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+#rfstudio .rf-stage {
+  background: var(--rf-soft);
+  border-right: 1px solid var(--rf-line);
+}
+#rfstudio .rf-board {
+  background-color: var(--rf-court);
+  background-image: radial-gradient(
+    circle at 1px 1px,
+    color-mix(in srgb, var(--rf-mid) 16%, transparent) 0.8px,
+    transparent 0.9px
+  );
+  background-size: 16px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: auto;
+  min-height: 225px;
+  overflow: hidden;
+  border-radius: 14px;
+  padding: 8px;
+  position: relative;
+}
+#rfstudio canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  border-radius: 8px;
+  touch-action: none;
+  user-select: none;
+}
+#rfstudio .rf-bar {
+  justify-content: center;
+}
+#rfstudio .rf-bar:empty {
+  display: none;
+}
+#rfstudio #rf-caption,
+#rfstudio #rf-panel,
+#rfstudio .rf-stack {
+  display: grid;
+  gap: 11px;
+  min-width: 0;
+}
+#rfstudio #rf-caption {
+  gap: 5px;
+  text-align: center;
+  color: var(--rf-mid);
+  font-size: 13px;
+}
+#rfstudio #rf-caption strong {
+  font-size: 14px;
+  color: var(--rf-ink);
+  font-weight: 500;
+}
+#rfstudio .rf-controls {
+  justify-content: space-between;
+}
+#rfstudio .rf-acts button:last-child {
+  flex: 1;
+  min-height: 42px;
+}
+#rfstudio label,
+#rfstudio p,
+#rfstudio summary,
+#rfstudio #rf-alert {
+  display: block;
+  font-size: 13px;
+  min-width: 0;
+  margin: 0;
+  color: var(--rf-mid);
+  overflow-wrap: anywhere;
+}
+#rfstudio summary {
+  display: list-item;
+}
+#rfstudio .rf-check {
+  flex-wrap: nowrap;
+}
+#rfstudio h2 {
+  font: 600 18px/1.25 system-ui,
+    sans-serif;
+  letter-spacing: -0.4px;
+  color: var(--rf-ink);
+  margin: 0;
+}
+#rfstudio .rf-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+#rfstudio .rf-row > * {
+  flex: 1 1 auto;
+}
+#rfstudio .rf-row > label {
+  flex: 1 1 70px;
+}
+#rfstudio #rf-alert,
+#rfstudio .rf-warn {
+  color: var(--rf-warn);
+}
+#rfstudio #rf-alert {
+  margin-top: auto;
+}
+#rfstudio .rf-footer {
+  border-top: 1px solid var(--rf-line);
+  padding: 9px 14px;
+  gap: 1px;
+}
+#rfstudio .rf-footer span {
+  font-size: 12px;
+  color: var(--rf-mid);
+  flex: auto;
+  padding: 4px;
+}
+#rfstudio .rf-footer button {
+  border: none;
+  background: none;
+  color: var(--rf-key);
+  padding: 5px 8px;
+  font-size: 12px;
+}
+#rfstudio #rf-output {
+  padding: 15px;
+  border-top: 1px solid var(--rf-line);
+  overflow-wrap: anywhere;
+}
+#rfstudio #rf-output button {
+  margin-left: 12px;
+}
+#rfstudio .rf-row .rf-dot {
+  flex: none;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  outline: 1px solid var(--accent);
+}
+#rfstudio .rf-row .rf-time {
+  flex: 1 1 95px;
+  min-width: 80px;
+}
+#rfstudio .rf-legend {
+  display: flex;
+  gap: 6px 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: 12px;
+  justify-content: center;
+}
+#rfstudio .rf-stats {
+  font-size: 13px;
+  background: var(--rf-soft);
+  padding: 10px 12px;
+  border-radius: 13px;
+  color: var(--rf-mid);
+}
+#rfstudio .rf-stats b {
+  display: block;
+  font-size: 15px;
+  color: var(--rf-key);
+}
+#rfstudio details[open] summary {
+  margin-bottom: 8px;
+}
+@container (max-width:680px) {
+  #rfstudio .rf-body {
+    grid-template-columns: 1fr;
+  }
+  #rfstudio .rf-stage {
+    border: 0;
+    border-bottom: 1px solid var(--rf-line);
+    padding: 11px;
+  }
+  #rfstudio .rf-controls {
+    padding: 14px;
+  }
+  #rfstudio .rf-board {
+    min-height: 0;
+  }
+  #rfstudio .rf-top {
+    padding: 12px;
+    gap: 8px;
+  }
+  #rfstudio .rf-steps {
+    padding: 0 5px;
+  }
+}
+@container (max-width:430px) {
+  #rfstudio .rf-steps b {
+    display: none;
+  }
+  #rfstudio .rf-switch {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  #rfstudio .rf-switch button {
+    padding: 6px 3px;
+    font-size: 12px;
+  }
+  #rfstudio .rf-top {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  #rfstudio .rf-footer span {
+    flex-basis: 100%;
+  }
+  #rfstudio .rf-bar button {
+    padding: 7px 8px;
+    font-size: 12px;
+  }
+}
+@media (pointer: coarse) {
+  #rfstudio button,
+  #rfstudio input:not([type='checkbox']),
+  #rfstudio select,
+  #rfstudio .rf-switch button {
+    min-height: 44px;
+  }
+  #rfstudio input,
+  #rfstudio select {
+    font-size: 16px;
+  }
+}
+#rfstudio #rf-bar label:has(#rf-speed) {
+  flex: 0 0 75px;
+}
+#rfstudio #rf-bar #rf-speed {
+  margin: 0;
+}
+#rfstudio :focus-visible {
+  outline-offset: 2px;
+}
+#rfstudio textarea {
+  font: 12px/1.35 monospace;
+  overflow-wrap: anywhere;
+}
+
+#rfstudio {
+  border: 0;
+  border-radius: 0;
+  max-width: none;
+  font-family: Inter, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 15px;
+  min-height: 100dvh;
+}
+#rfstudio button {
+  font-family: inherit;
+  font-weight: 500;
+  font-size: 14px;
+  white-space: normal;
+  line-height: 1.3;
+}
+#rfstudio button svg {
+  flex-shrink: 0;
+}
+#rfstudio .rf-top {
+  padding: 13px 26px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 14px;
+}
+#rfstudio .rf-switch {
+  padding: 4px;
+}
+#rfstudio .rf-switch button {
+  padding: 8px 16px;
+  font-weight: 500;
+  font-size: 14px;
+}
+#rfstudio .rf-project {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+#rfstudio .rf-project button {
+  height: 40px;
+  padding-inline: 16px;
+  border-radius: 14px;
+}
+#rfstudio .rf-brand {
+  font-size: 25px;
+  color: var(--rf-ink);
+  font-weight: 600;
+  gap: 9px;
+}
+#rfstudio .rf-brand svg {
+  width: 34px;
+  height: 34px;
+}
+#rfstudio .rf-brand span {
+  color: var(--rf-key);
+  font-size: 12px;
+}
+#rfstudio .rf-steps {
+  padding: 0 max(12px, 12%);
+  min-height: 52px;
+  justify-content: space-between;
+}
+#rfstudio .rf-steps button {
+  gap: 9px;
+  min-height: 52px;
+  font-weight: 500;
+}
+#rfstudio .rf-steps button:disabled {
+  opacity: 0.68;
+}
+#rfstudio .rf-steps b {
+  width: 23px;
+  height: 23px;
+  font-weight: 500;
+}
+#rfstudio .rf-body {
+  grid-template-columns: minmax(0, 1fr) clamp(304px, 25cqw, 372px);
+  min-height: calc(100dvh - 124px);
+}
+#rfstudio .rf-controls {
+  padding: 26px;
+  gap: 18px;
+  background: var(--rf-bg);
+  justify-content: flex-start;
+}
+#rfstudio .rf-controls .rf-acts {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--rf-line);
+}
+#rfstudio .rf-acts button {
+  min-height: 46px !important;
+  font-size: 15px;
+  font-weight: 500;
+}
+#rfstudio h2 {
+  font: 600 22px/1.24 Inter,
+    Arial,
+    sans-serif;
+  letter-spacing: -0.68px;
+}
+#rfstudio h3 {
+  font-size: 15px;
+  margin: 9px 0 -3px;
+  color: var(--rf-ink);
+  font-weight: 600;
+}
+#rfstudio #rf-panel {
+  gap: 14px;
+}
+#rfstudio p,
+#rfstudio label,
+#rfstudio summary,
+#rfstudio #rf-alert {
+  font-size: 14px;
+  color: var(--rf-mid);
+  line-height: 1.45;
+}
+#rfstudio #rf-alert,
+#rfstudio .rf-warn {
+  color: var(--rf-warn);
+}
+#rfstudio summary {
+  padding: 10px 0;
+  font-weight: 500;
+  color: var(--rf-ink);
+  cursor: pointer;
+}
+#rfstudio details {
+  border-top: 1px solid var(--rf-line);
+}
+#rfstudio input:not([type='checkbox']):not([type='range']),
+#rfstudio select {
+  font-size: 14px;
+  background: var(--panel);
+  min-height: 43px;
+}
+#rfstudio select {
+  padding-right: 20px;
+}
+#rfstudio #rf-upload {
+  min-height: 62px;
+  border: 1px dashed var(--rf-key);
+  font-weight: 600;
+  background: var(--raised);
+  color: var(--rf-key);
+  border-radius: 16px;
+}
+#rfstudio .rf-hint {
+  font-size: 12px;
+  text-align: center;
+  margin-top: -6px;
+}
+#rfstudio .rf-stage {
+  padding: 16px 24px;
+  gap: 12px;
+  min-width: 0;
+  background: radial-gradient(color-mix(in srgb, var(--rf-mid) 15%, transparent) 0.8px, transparent 1px)
+      center/18px 18px,
+    var(--rf-court);
+}
+#rfstudio .rf-stagebar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 35px;
+}
+#rfstudio .rf-stagebar button {
+  font-size: 13px;
+  padding: 6px 10px;
+  min-height: 34px;
+  border-radius: 11px;
+}
+#rfstudio #rf-status {
+  font-size: 14px;
+  font-weight: 500;
+  flex: auto;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+#rfstudio .rf-board {
+  padding: 0;
+  background: none;
+  min-height: 230px;
+  flex: 1;
+  overflow: visible;
+  border-radius: 0;
+}
+#rfstudio #rf-view {
+  border-radius: 4px;
+  box-shadow: 0 16px 26px -12px #00000038,
+    0 1px 3px #0000001a;
+  cursor: crosshair;
+}
+#rfstudio[data-step='2'] #rf-view {
+  cursor: move;
+}
+#rfstudio .rf-bar {
+  gap: 7px;
+}
+#rfstudio .rf-bar button {
+  font-size: 13px;
+  padding: 8px 14px;
+  border-radius: 13px;
+}
+#rfstudio #rf-caption {
+  gap: 1px;
+  font-size: 13px;
+  line-height: 1.55;
+  max-width: 720px;
+  align-self: center;
+}
+#rfstudio #rf-caption strong {
+  font-weight: 500;
+  font-size: 14px;
+}
+#rfstudio .rf-legend {
+  font-size: 13px;
+  gap: 16px;
+}
+#rfstudio .rf-stats {
+  color: var(--rf-mid);
+  font-size: 14px;
+  line-height: 1.48;
+  padding: 12px 14px;
+}
+#rfstudio .rf-stats b {
+  margin-bottom: 3px;
+  font-size: 16px;
+}
+#rfstudio #rf-strip {
+  display: flex;
+  overflow: auto;
+  gap: 9px;
+  scrollbar-width: thin;
+  max-width: 100%;
+  padding: 3px 1px 6px;
+  scroll-snap-type: x proximity;
+}
+#rfstudio #rf-strip button {
+  flex: 1 0 122px;
+  max-width: 170px;
+  display: grid;
+  gap: 5px;
+  padding: 6px 9px 9px;
+  border-radius: 14px;
+  text-align: left;
+  font-size: 12px;
+  scroll-snap-align: start;
+  background: var(--rf-bg);
+  color: var(--rf-ink);
+  justify-content: stretch;
+}
+#rfstudio #rf-strip button[aria-pressed='true'] {
+  box-shadow: 0 0 0 1px var(--rf-key);
+  color: var(--rf-key);
+}
+#rfstudio .rf-thumb canvas {
+  pointer-events: none;
+  border-radius: 8px;
+  width: 100%;
+  background: var(--rf-soft);
+  height: 72px;
+  object-fit: contain;
+}
+#rfstudio #rf-model {
+  position: relative;
+  cursor: grab;
+  width: 100%;
+  max-width: 980px;
+  z-index: 1;
+}
+#rfstudio #rf-under {
+  position: absolute;
+  width: 100%;
+  max-width: 980px;
+  z-index: 0;
+}
+#rfstudio #rf-chapters {
+  display: grid;
+  gap: 3px;
+}
+#rfstudio #rf-chapters button {
+  justify-content: flex-start;
+  border-color: transparent;
+  padding: 8px;
+  font-size: 14px;
+}
+#rfstudio #rf-chapters button span {
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--rf-mid);
+  background: var(--rf-soft);
+  font-size: 12px;
+}
+#rfstudio #rf-chapters button[aria-pressed='true'] {
+  background: var(--rf-soft);
+  color: var(--rf-key);
+  font-weight: 600;
+}
+#rfstudio #rf-chapters button[aria-pressed='true'] span {
+  color: var(--rf-on);
+  background: var(--rf-key);
+}
+#rfstudio #rf-lens {
+  position: absolute;
+  bottom: 2%;
+  right: 0;
+  z-index: 2;
+  width: clamp(158px, 20%, 240px);
+  background: var(--panel);
+  color: var(--ink);
+  border-radius: 16px;
+  padding: 10px;
+  box-shadow: 0 6px 20px #00000020;
+  font-size: 12px;
+  pointer-events: none;
+}
+#rfstudio #rf-lens div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+}
+#rfstudio #rf-lens svg {
+  width: 100%;
+  display: block;
+}
+#rfstudio .rf-transport {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--rf-bg);
+  border-radius: 18px;
+  padding: 6px 10px;
+  width: 100%;
+  max-width: 760px;
+}
+#rfstudio #rf-bar #rf-speed {
+  width: 80px;
+  flex: none;
+  padding: 6px 8px;
+  font-size: 13px;
+  min-height: 36px;
+}
+#rfstudio #rf-play {
+  background: var(--rf-key);
+  color: var(--rf-on);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  flex: none;
+}
+#rfstudio #rf-seconds {
+  font-size: 13px;
+  white-space: nowrap;
+  color: var(--rf-mid);
+  min-width: 43px;
+  font-variant-numeric: tabular-nums;
+}
+#rfstudio #rf-drop {
+  position: absolute;
+  inset: 0;
+  background: #000000cf;
+  display: grid;
+  place-content: center;
+  z-index: 2;
+  color: var(--on-accent);
+  font-size: 22px;
+  border-radius: 14px;
+  pointer-events: none;
+}
+#rfstudio #rf-output {
+  margin: 0 auto;
+  max-width: 880px;
+}
+#rfstudio #rf-testprint {
+  color: var(--rf-key);
+}
+#rfstudio .rf-board.folding {
+  overflow: visible;
+  flex-wrap: wrap;
+  align-content: center;
+}
+#returnToScan {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: -0.1px;
+  background: var(--pale);
+  color: var(--accent);
+  margin-left: 5px;
+}
+#designStudio[hidden] {
+  display: none;
+}
+@media (max-width: 1060px) {
+  #returnToScan {
+    max-width: 85px;
+    line-height: 1.18;
+    font-size: 12px;
+    white-space: normal;
+  }
+  header {
+    padding: 0 12px;
+    gap: 10px;
+  }
+}
+@media (max-width: 910px) {
+  #scanDesign {
+    padding-inline: 10px;
+    font-size: 12px;
+  }
+  #compare {
+    font-size: 12px;
+  }
+}
+@media (max-width: 780px) {
+  #returnToScan {
+    font-size: 12px;
+    max-width: none;
+    padding: 8px;
+  }
+  #top {
+    flex-wrap: wrap;
+  }
+  #scanDesign {
+    font-size: 12px;
+  }
+  #top > .row {
+    flex-wrap: wrap;
+  }
+  #designStudio main {
+    min-width: 0;
+  }
+}
+@media (max-width: 480px) {
+  #returnToScan {
+    max-width: 66px;
+    padding: 4px 5px;
+    font-size: 11px;
+  }
+  #designStudio .brand {
+    gap: 3px;
+  }
+  #designStudio header .actions {
+    gap: 2px;
+  }
+  #designStudio #export {
+    padding: 7px 10px;
+    margin-left: 0;
+  }
+}
+@media (max-width: 405px) {
+  #designStudio #guide {
+    display: none;
+  }
+  #designStudio #export .ico {
+    display: none;
+  }
+  #designStudio .brand svg {
+    display: none;
+  }
+  #designStudio #top {
+    gap: 4px;
+  }
+}
+@container (max-width:950px) {
+  #rfstudio .rf-top {
+    padding: 12px 15px;
+    gap: 10px;
+  }
+  #rfstudio .rf-switch button {
+    padding: 8px 10px;
+  }
+  #rfstudio .rf-controls {
+    padding: 18px;
+  }
+  #rfstudio .rf-stage {
+    padding: 16px;
+  }
+  #rfstudio .rf-body {
+    grid-template-columns: minmax(0, 1fr) 280px;
+  }
+  #rfstudio #rf-lens {
+    position: relative;
+    bottom: auto;
+    right: auto;
+    width: 180px;
+    margin-top: 5px;
+  }
+  #rfstudio #rf-under {
+    top: 0;
+  }
+  #rfstudio .rf-board.folding {
+    align-content: flex-start;
+    min-height: 0;
+  }
+  #rfstudio .rf-brand {
+    font-size: 22px;
+  }
+  #rfstudio .rf-project button {
+    padding: 7px 11px;
+    font-size: 13px;
+  }
+}
+@container (max-width:760px) {
+  #rfstudio .rf-top {
+    grid-template-columns: auto 1fr;
+    gap: 10px;
+    padding: 12px 16px;
+  }
+  #rfstudio .rf-top .rf-switch {
+    grid-column: 1/-1;
+    grid-row: 2;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  #rfstudio .rf-body {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+  #rfstudio .rf-steps {
+    padding: 0 4px;
+    min-height: 43px;
+  }
+  #rfstudio .rf-steps button {
+    font-size: 13px;
+    min-height: 43px;
+  }
+  #rfstudio .rf-stage {
+    padding: 10px 14px 14px;
+    border-right: none;
+    gap: 10px;
+  }
+  #rfstudio .rf-board {
+    min-height: 0;
+  }
+  #rfstudio .rf-bar button {
+    padding: 7px 10px;
+  }
+  #rfstudio .rf-controls {
+    padding: 16px 20px;
+    gap: 12px;
+  }
+  #rfstudio #rf-panel {
+    gap: 11px;
+  }
+  #rfstudio .rf-legend {
+    gap: 10px;
+  }
+  #rfstudio #rf-chapters {
+    grid-template-columns: 1fr 1fr;
+  }
+  #rfstudio .rf-controls .rf-acts {
+    padding-top: 8px;
+  }
+  #rfstudio #rf-steps b {
+    display: inline-grid;
+  }
+  #rfstudio .rf-controls h2 {
+    font-size: 19px;
+  }
+  #rfstudio .rf-brand svg {
+    width: 28px;
+    height: 28px;
+  }
+  #rfstudio .rf-switch button {
+    font-size: 13px;
+  }
+  #rfstudio .rf-bar .rf-row {
+    gap: 4px;
+  }
+  #rfstudio .rf-bar .rf-row button {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+  #rfstudio .rf-transport {
+    gap: 7px;
+    padding: 6px;
+  }
+  #rfstudio .rf-stagebar {
+    gap: 3px;
+  }
+  #rfstudio .rf-stagebar button {
+    padding: 5px 9px;
+  }
+  #rfstudio #rf-status {
+    font-size: 13px;
+  }
+  #rfstudio #rf-caption {
+    line-height: 1.4;
+  }
+  #rfstudio input:not([type='checkbox']):not([type='range']),
+  #rfstudio select {
+    font-size: 16px;
+  }
+}
+@container (max-width:430px) {
+  #rfstudio #rf-steps b {
+    display: none;
+  }
+  #rfstudio .rf-brand {
+    font-size: 20px;
+    gap: 4px;
+  }
+  #rfstudio .rf-top {
+    padding: 10px;
+  }
+  #rfstudio .rf-project {
+    gap: 4px;
+  }
+  #rfstudio .rf-project button {
+    font-size: 12px;
+    padding: 6px 9px;
+  }
+  #rfstudio .rf-switch button {
+    padding: 6px 3px;
+  }
+  #rfstudio .rf-bar button {
+    font-size: 12px;
+  }
+  #rfstudio .rf-legend {
+    font-size: 12px;
+  }
+  #rfstudio #rf-chapters button {
+    font-size: 12px;
+  }
+}
+@media print {
+  #rfstudio {
+    display: none !important;
+  }
+}
+
+@media (min-width: 761px) {
+  #rfstudio #rf-view {
+    width: min(100%, calc(max(252px, 100dvh - 363px) * var(--ir)));
+  }
+  #rfstudio[data-step='2'] #rf-view {
+    width: min(100%, calc(max(230px, 100dvh - 494px) * var(--ir)));
+  }
+  #rfstudio #rf-model,
+  #rfstudio #rf-under {
+    width: min(100%, calc(max(265px, 100dvh - 420px) * 1.63));
+  }
+  #rfstudio #rf-chapters button {
+    min-height: 34px;
+    padding: 5px 8px;
+  }
+  #rfstudio[data-step='3'] #rf-panel {
+    gap: 10px;
+  }
+  #rfstudio[data-step='3'] .rf-controls {
+    padding-top: 19px;
+    padding-bottom: 18px;
+  }
+  #rfstudio .rf-controls {
+    position: sticky;
+    top: 0;
+    align-self: start;
+    min-height: calc(100dvh - 124px);
+  }
+  #rfstudio .rf-stage {
+    position: sticky;
+    top: 0;
+    align-self: start;
+    min-height: calc(100dvh - 124px);
+  }
+}
+#rfstudio #rf-extra {
+  border: 1px solid var(--rf-line);
+  color: var(--rf-key);
+  font-weight: 500;
+}
+#rfstudio[data-step='2'] #rf-panel {
+  gap: 11px;
+}
+#extras {
+  display: grid;
+  gap: 8px;
+  margin: 14px 0;
+}
+#extras button,
+#extras button span {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+#extras button {
+  border: 1px solid var(--line);
+  padding: 15px;
+  justify-content: space-between;
+  font-size: 14px;
+}
+#extras button:hover {
+  background: var(--pale);
+}
+#extras button span:last-child {
+  color: var(--accent);
+}
+@media (max-width: 430px) {
+  #extras button {
+    padding: 9px;
+    flex-wrap: wrap;
+    font-size: 13px;
+  }
+}
+@container (min-width:676px) and (max-width:760px) {
+  #rfstudio .rf-body {
+    grid-template-columns: minmax(0, 1fr) 259px;
+  }
+  #rfstudio .rf-stage {
+    padding: 12px;
+    align-self: stretch;
+    border-right: 1px solid var(--rf-line);
+  }
+  #rfstudio .rf-controls {
+    padding: 14px;
+  }
+  #rfstudio .rf-top {
+    grid-template-columns: 1fr auto 1fr;
+    padding: 10px 12px;
+  }
+  #rfstudio .rf-top .rf-switch {
+    grid-column: auto;
+    grid-row: auto;
+  }
+  #rfstudio .rf-project button {
+    font-size: 12px;
+    padding-inline: 9px;
+  }
+  #rfstudio input:not([type='checkbox']):not([type='range']),
+  #rfstudio select {
+    font-size: 14px;
+  }
+  #rfstudio #rf-chapters {
+    grid-template-columns: 1fr;
+  }
+  #rfstudio .rf-legend {
+    gap: 9px;
+  }
+  #rfstudio #rf-status {
+    font-size: 12px;
+  }
+  #rfstudio .rf-bar button {
+    font-size: 12px;
+    padding: 7px 9px;
+  }
+}

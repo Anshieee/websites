@@ -1,0 +1,147 @@
+[
+  {
+    "id": "play+press",
+    "title": "Pocket Editions",
+    "sources": [
+      "press",
+      "play"
+    ]
+  },
+  {
+    "id": "press+watch",
+    "title": "Hours in Print",
+    "sources": [
+      "press",
+      "watch"
+    ]
+  },
+  {
+    "id": "play+press+watch",
+    "title": "Clockwork Press",
+    "sources": [
+      "press",
+      "watch",
+      "play"
+    ]
+  },
+  {
+    "id": "play+watch",
+    "title": "Exploded Time",
+    "sources": [
+      "play",
+      "watch"
+    ]
+  },
+  {
+    "id": "lusion+play",
+    "title": "Gyroscope",
+    "sources": [
+      "lusion",
+      "play"
+    ]
+  },
+  {
+    "id": "lusion+press",
+    "title": "The Slipcase",
+    "sources": [
+      "press",
+      "lusion"
+    ]
+  },
+  {
+    "id": "lusion+zeitler",
+    "title": "Folded Light",
+    "sources": [
+      "zeitler",
+      "lusion"
+    ]
+  },
+  {
+    "id": "press+zeitler",
+    "title": "Books in Residence",
+    "sources": [
+      "zeitler",
+      "press"
+    ]
+  },
+  {
+    "id": "grids+press",
+    "title": "Library Plan",
+    "sources": [
+      "grids",
+      "press"
+    ]
+  },
+  {
+    "id": "press+silencio",
+    "title": "Endpapers",
+    "sources": [
+      "silencio",
+      "press"
+    ]
+  },
+  {
+    "id": "play+silencio",
+    "title": "Tape Loop",
+    "sources": [
+      "silencio",
+      "play"
+    ]
+  },
+  {
+    "id": "grids+play",
+    "title": "Block Shift",
+    "sources": [
+      "grids",
+      "play"
+    ]
+  },
+  {
+    "id": "play+zeitler",
+    "title": "Letterpress",
+    "sources": [
+      "zeitler",
+      "play"
+    ]
+  },
+  {
+    "id": "grids+zeitler",
+    "title": "Margin Studies",
+    "sources": [
+      "zeitler",
+      "grids"
+    ]
+  },
+  {
+    "id": "silencio+zeitler",
+    "title": "Carbon Copies",
+    "sources": [
+      "zeitler",
+      "silencio"
+    ]
+  },
+  {
+    "id": "grids+lusion",
+    "title": "Axis Study",
+    "sources": [
+      "grids",
+      "lusion"
+    ]
+  },
+  {
+    "id": "lusion+silencio",
+    "title": "Paper Tunnel",
+    "sources": [
+      "silencio",
+      "lusion"
+    ]
+  },
+  {
+    "id": "grids+silencio",
+    "title": "Proof of Purchase",
+    "sources": [
+      "grids",
+      "silencio"
+    ]
+  }
+]

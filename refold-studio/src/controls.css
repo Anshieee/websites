@@ -1,0 +1,409 @@
+/* Keep the same type family across ordinary controls, units and file choices. */
+button {
+  border-radius: var(--control-radius);
+  font-weight: 500;
+  letter-spacing: 0;
+}
+button.primary {
+  padding: 11px 18px;
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  box-shadow: inset 0 1px 0 #00000020,
+    0 2px 3px #00000012;
+  font-weight: 500;
+}
+#export,
+#next {
+  gap: 9px;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0.005em;
+}
+#export .ico,
+#next .ico {
+  width: 17px;
+  height: 17px;
+  stroke-width: 1.7;
+}
+nav {
+  border-radius: 16px;
+}
+nav button {
+  border-radius: 11px;
+}
+button.square {
+  border-radius: 12px;
+}
+#export {
+  border-radius: 22px;
+  padding-inline: 18px;
+}
+#next {
+  border-radius: 15px;
+  min-width: 134px;
+}
+button:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.unitField,
+label > input:not([type='checkbox']):not([type='range']):not([type='color']),
+select {
+  border-radius: var(--control-radius);
+  border: 1px solid var(--line);
+  background-color: var(--field-bg);
+  font-size: 14px;
+  font-weight: 400;
+  padding: 10px 12px;
+  min-height: 42px;
+  transition: border-color 0.14s,
+    box-shadow 0.14s;
+}
+.unitField {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 6px;
+  min-width: 0;
+  padding: 0 12px;
+}
+.unitField input {
+  font-size: 15px;
+  line-height: 22px;
+  flex: 1 1 auto;
+  width: 100%;
+  min-width: 0;
+  height: 40px;
+  padding: 0;
+  background: none;
+  border: 0;
+  outline: none;
+  appearance: textfield;
+  font-variant-numeric: tabular-nums;
+}
+.unitField input::-webkit-inner-spin-button,
+.unitField input::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}
+.unitField > span {
+  color: var(--muted);
+  font-size: 13px;
+  flex: none;
+  pointer-events: none;
+}
+.unitField:focus-within,
+label > input:not([type='checkbox']):not([type='range']):not([type='color']):focus,
+select:focus {
+  background-color: var(--panel);
+  border-color: var(--accent);
+  box-shadow: var(--ring);
+  outline: none;
+}
+.unitField:has(input:invalid) {
+  border-color: var(--accent);
+}
+select,
+#speed {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='m3 6 5 5 5-5' stroke='%23bdbdbd' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-position: right 12px center;
+  background-repeat: no-repeat;
+  padding-right: 32px;
+}
+#speed {
+  min-height: 36px;
+  padding: 7px 26px 7px 9px;
+  background-position: right 8px center;
+}
+.counter {
+  border: 1px solid var(--line);
+  padding: 2px;
+  gap: 1px;
+  background: var(--raised);
+  border-radius: 19px;
+}
+.counter b {
+  min-width: 21px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.counter button {
+  border-radius: 50%;
+  background: var(--panel);
+  box-shadow: 0 1px 3px #00000012;
+  color: var(--accent);
+  padding: 6px;
+}
+.counter button:enabled:hover {
+  background: var(--pale);
+}
+.piece {
+  border-radius: 15px;
+}
+.thumb {
+  border-radius: 12px 12px 6px 6px;
+}
+.caption {
+  font-weight: 500;
+}
+#summary {
+  font-weight: 400;
+  gap: 7px;
+}
+#summary b {
+  font-weight: 500;
+}
+#gallery > .between {
+  flex-wrap: wrap;
+  row-gap: 2px;
+}
+dialog {
+  border-radius: 23px;
+  padding: 26px;
+}
+dialog h2 {
+  font-size: 21px;
+}
+dialog .download {
+  border-radius: 15px;
+  background: var(--panel);
+  padding: 14px;
+  gap: 12px;
+  line-height: 1.4;
+  font-size: 15px;
+  font-weight: 500;
+}
+dialog .download:hover {
+  background: var(--panel);
+  border-color: var(--line-strong);
+}
+.download .fileIcon {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  background: var(--raised);
+  color: var(--accent);
+}
+.download small {
+  font-size: 13px;
+  color: var(--muted);
+}
+.svgBadge {
+  margin-left: auto;
+  border-radius: 7px;
+  padding: 4px 7px;
+  flex: none;
+  background: var(--raised);
+  color: var(--secondary);
+  font-size: 12px;
+  font-weight: 500;
+}
+#camera,
+.zoom {
+  border-radius: 15px;
+}
+#camera button,
+.zoom button {
+  border-radius: 11px;
+}
+#transport {
+  border-radius: 21px;
+}
+#joinLens {
+  position: absolute;
+  left: clamp(12px, 2.2vw, 28px);
+  bottom: 14px;
+  pointer-events: none;
+  width: clamp(175px, 20%, 248px);
+  border-radius: 17px;
+  border: 1px solid var(--line);
+  padding: 12px;
+  background: var(--panel);
+  box-shadow: 0 4px 18px #00000012;
+}
+#joinLens .between {
+  font-size: 13px;
+  line-height: 18px;
+  gap: 4px;
+  font-variant-numeric: tabular-nums;
+}
+#joinLens .between span {
+  color: var(--ink);
+  font-size: 12px;
+}
+#joinLens svg {
+  display: block;
+  width: 100%;
+  margin: 6px 0;
+  overflow: hidden;
+  background: var(--raised);
+  border-radius: 8px;
+}
+.lensKey {
+  display: flex;
+  gap: 14px;
+  color: var(--secondary);
+  font-size: 12px;
+}
+.lensKey span {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+.lensKey span:before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #898989;
+}
+.lensKey span + span:before {
+  background: var(--accent);
+}
+@media (max-width: 1050px) {
+  #joinLens {
+    left: 10px;
+    width: 157px;
+    padding: 9px;
+  }
+  #joinLens .between b {
+    font-size: 12px;
+  }
+  #joinLens .between span {
+    font-size: 11px;
+  }
+  .lensKey {
+    gap: 9px;
+  }
+  #next {
+    min-width: 0;
+    padding-inline: 12px;
+  }
+  #export {
+    padding-inline: 14px;
+  }
+}
+@media (max-width: 890px) {
+  #camera {
+    top: 8px;
+    left: 10px;
+  }
+  #speed {
+    padding-left: 5px;
+    padding-right: 20px;
+    background-position: right 4px center;
+  }
+  #joinLens {
+    width: 144px;
+    bottom: 8px;
+    padding: 7px;
+  }
+  .lensKey {
+    font-size: 11px;
+  }
+}
+@media (max-width: 780px) {
+  #camera {
+    top: -37px;
+    left: auto;
+    right: 55px;
+  }
+  #summary {
+    gap: 4px;
+  }
+  #export,
+  #next {
+    font-size: 13px;
+    padding: 9px 12px;
+  }
+  .unitField input,
+  label > input:not([type='checkbox']):not([type='range']):not([type='color']),
+  select {
+    font-size: 16px;
+  }
+  #joinLens {
+    width: 151px;
+  }
+  .pad {
+    padding-block: 17px;
+  }
+}
+@media (max-width: 500px) {
+  #camera {
+    right: 54px;
+    gap: 0;
+  }
+  #camera button {
+    padding-inline: 6px;
+  }
+  #openTools {
+    padding-inline: 8px;
+  }
+  #joinLens {
+    bottom: 4px;
+    left: 6px;
+    width: 137px;
+    padding: 6px;
+    border-radius: 12px;
+  }
+  #joinLens svg {
+    margin: 3px 0;
+  }
+  #joinLens .between {
+    line-height: 15px;
+  }
+  #joinLens .between b {
+    font-size: 11px;
+  }
+  #joinLens .between span {
+    font-size: 10px;
+  }
+  #joinLens .lensKey {
+    display: none;
+  }
+  #gallery > .between {
+    align-items: start;
+  }
+  #summary {
+    font-size: 12px;
+  }
+  #speed {
+    font-size: 12px;
+  }
+  dialog {
+    padding: 17px;
+  }
+  .svgBadge {
+    display: none;
+  }
+  .download .fileIcon {
+    width: 32px;
+    height: 32px;
+  }
+}
+@media (max-width: 380px) {
+  #camera button {
+    padding: 6px 4px;
+    font-size: 11px;
+  }
+  #export,
+  #next {
+    font-size: 13px;
+    padding: 8px 10px;
+    gap: 5px;
+  }
+  #export .ico {
+    display: none;
+  }
+  #openTools {
+    font-size: 12px;
+  }
+  #speed {
+    padding-right: 16px;
+  }
+}

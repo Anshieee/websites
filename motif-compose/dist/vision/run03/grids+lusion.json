@@ -1,0 +1,24 @@
+[
+"Fault Line",
+"Wireframe",
+"The gaps in a timetable become a topographic map. Tilt the terrain and peel it apart into contour lines.",
+[
+["rake"],
+["cut"],
+["shutter"]
+],
+"vertical",
+12,
+"Drag vertically to fold the terrain",
+"Move the pointer to raise the ridge",
+[
+["b",550,320,1100,640,"#090910",0],
+["b",550,320,1100,640,"#193fff",0,{"a":"0:0:1"}],
+["t","29:29:45","240:168:106","FAULT LINE","Block","206:214:103","#eeeff9",-6,"start"],
+["g","556:551:754","379:450:320",[["c",0,"i 5.9 * 140 -",110,"t 1210 * 605 -","h 1.4 * i 2 * + p + time + sin h 90 - sin 1 + * 72 * h 2.3 * i 2 * - y 60 * + sin 24 * +","none",{"n":48,"s":["#b6dfff","#a2bbff","#6273ff","#fff"],"sw":"1.8:2:1.5 q .9 * +"}]],{"r":"31:-8:65 p sin 9 * + x 8 * +","z":"1.1:1:.7 q .46 * +"}],
+["g","-456:-456:48",268,[["t",0,0,"01    Latitude","Mono",22,"#fff",0,"start"],["t",0,54,"02    Longitude","Mono",22,"#fff",0,"start"],["t",0,108,"03    Altitude","Mono",22,"#fff",0,"start"],["b",117,"v 3 % 54 * 11 +",234,3,"#bdff42",0]],{"z":1}],
+["t",36,607,"FIG. 08      /      SURFACE STUDIES","Mono",17,"#eee",1,"start"],
+["o",991,71,46,46,"#caff37"],
+["p",991,71,"M-22 0 H22 M0 -22 V22","none",{"s":"#111","sw":5,"r":"p"}]
+]
+]

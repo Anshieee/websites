@@ -1,0 +1,221 @@
+<!doctype html><html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#121315">
+<title>split. — Speedcubing analytics</title>
+
+<meta name="description" content="Import csTimer solves, track personal bests, compare sessions and practice with a built-in speedcubing timer. Your times stay in your browser.">
+
+<link rel="icon" type="image/svg+xml" href="./mark.svg">
+<link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./studio.css"></head>
+<body>
+<header>
+<div class="nav-inner"><a href="#home" class="logo" aria-label="split home"><img src="./mark.svg" width="33" height="35" alt=""><span>split<span class="brandmark">.</span></span></a>
+<nav class="nav" aria-label="Main navigation">
+<button data-tab="overview" class="active"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Overview</span></button>
+<button data-tab="solves"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5h13M8 12h13M8 19h13M3 5h.2M3 12h.2M3 19h.2"/></svg><span>Solves</span></button>
+<button data-tab="sessions"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg><span>Sessions</span></button>
+<button data-tab="timer"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="14" r="8"/><path d="M10 2h4m-2 0v4m6 2 2-2m-8 8 3-4"/></svg><span>Timer</span></button></nav><div class="homeActions"><button id="theme" aria-label="Switch theme"></button><button id="resume" data-go="overview">Open dashboard</button></div>
+<div class="right"><span class="privacy"><i class="dot"></i> Saved locally</span>
+<button id="exportBtn" aria-label="Export" class="subtle"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg><span>Export</span></button>
+<button class="primary" id="importBtn" aria-label="Import"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V3M7 8l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg><span>Import</span></button></div></div></header>
+
+<main class="wrap">
+<section id="welcome" hidden>
+<div class="intro">
+<h1>Speedcubing<br><em>analytics</em></h1>
+<p>Track personal bests, compare sessions and follow your rolling averages.</p>
+<div class="choices"><button id="pick">Import solves</button><button id="typeTimes">Paste times</button></div>
+<div class="formats">Supports csTimer backups, CSV, JSON, TSV and TXT.</div>
+<button id="practice" data-go="timer">Open timer</button>
+</div>
+<div id="art"></div>
+<footer>Saved in this browser only. No account needed.</footer>
+</section><div id="workspace">
+<div class="heading">
+<div>
+<div class="titleline">
+<h1 id="pageTitle">Solve overview</h1>
+</div>
+
+<p id="pageSub"></p></div>
+<div class="filters" id="filters">
+<select id="eventFilter" aria-label="Puzzle"></select>
+<select id="sessionFilter" aria-label="Session"></select>
+<select id="dateFilter" aria-label="Date range"><option value="all">All time</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last year</option></select></div></div>
+<div class="storeWarn" id="storeWarn" role="alert" hidden>Browser storage is full or unavailable. Export your solves before leaving this page.</div>
+
+<section class="tab active" id="view-overview">
+<div class="hero"><div class="metrics" id="metrics"></div><div class="sculpture"><canvas id="model" aria-label="Rotating puzzle. Drag to turn." ></canvas><button id="motion" aria-label="Pause cube"></button></div></div>
+<div class="main-grid">
+<article class="panel">
+<div class="panelhead">
+<div>
+<h2>Solve progression</h2>
+<p>Solve time in seconds</p></div>
+<div class="toggle" id="trendToggle">
+<button data-trend="5" class="active">ao5</button>
+<button data-trend="12">ao12</button>
+<button data-trend="50">ao50</button>
+<button data-trend="100">ao100</button></div></div>
+<div class="chart" id="trendChart"></div>
+<div class="legend"><span><i style="background:#9cb4c0"></i>Single</span><span><i style="background:var(--green)"></i><span id="trendLegend">Rolling ao5</span></span><span><i style="background:var(--orange)"></i>Personal best</span></div></article>
+<article class="panel">
+<div class="panelhead">
+<div>
+<h2>Time distribution</h2>
+<p>Completed solves by time range</p></div></div>
+<div class="chart" id="histChart"></div>
+<div id="histFoot" class="muted" ></div></article></div>
+
+<div class="secondary-grid">
+<article class="panel">
+<div class="panelhead">
+<div>
+<h2>Personal records</h2>
+<p>Best times for the selected solves</p></div><span class="pill good">Best</span></div>
+<div id="records"></div></article>
+<article class="panel">
+<div class="panelhead">
+<div>
+<h2>Target pace</h2>
+<p>Track solves under your goal</p></div></div>
+<div class="goalrow">
+<label for="goalInput">Sub</label><input id="goalInput" type="number" step="0.1" min="0.1" max="3600" value="20" aria-label="Target in seconds">
+<label>seconds</label></div>
+<div id="goalStats"></div>
+<div class="bars" id="goalBars"></div></article>
+<article class="panel">
+<div class="panelhead">
+<div>
+<h2>Practice calendar</h2>
+<p>Activity over the past 8 weeks</p></div></div>
+<div class="heatwrap">
+<div class="heatmap" id="heatmap"></div>
+<div class="heatlegend">Less <i style="background:#25292b"></i><i style="background:#303963"></i><i style="background:#465eb9"></i><i style="background:#627de1"></i><i style="background:#95acff"></i> More</div></div>
+<div id="rhythmStats" class="muted" style="font-size:.8125rem;margin-top:14px"></div></article></div>
+
+<div class="main-grid">
+<article class="panel">
+<div class="panelhead">
+<div>
+<h2>Consistency breakdown</h2>
+<p>Percentiles of your completed solves</p></div></div>
+<div id="percentiles"></div></article>
+<article class="panel">
+<div class="panelhead">
+<div>
+<h2>Latest solves</h2>
+<p>Your most recent attempts</p></div>
+<button class="smallbutton" data-go="solves">View all</button></div>
+<div id="latest"></div></article></div></section>
+
+<section class="tab" id="view-solves">
+<article class="panel">
+<div class="panelhead">
+<div>
+<h2>Solve history</h2>
+<p id="solveCount">0 solves</p></div>
+<div class="flex"><input id="searchSolves" placeholder="Search session, scramble, note…" aria-label="Search solves">
+<select id="sortSolves" aria-label="Sort solves"><option value="recent">Newest</option><option value="fastest">Fastest</option><option value="slowest">Slowest</option><option value="oldest">Oldest</option></select>
+<button id="addManual" class="primary">Add solve</button></div></div>
+<div class="tablewrap">
+<table><thead><tr><th>#</th><th>Time</th><th>Result</th><th>Puzzle</th><th>Session</th><th>Date</th><th>Scramble / note</th><th></th></tr></thead><tbody id="solveTable"></tbody></table></div>
+<div class="pagination"><span id="pageInfo"></span>
+<div class="flex">
+<button id="prevPage">Previous</button>
+<button id="nextPage">Next</button></div></div></article></section>
+
+<section class="tab" id="view-sessions">
+<div class="main-grid">
+<article class="panel">
+<div class="panelhead">
+<div>
+<h2>Session performance</h2>
+<p>Compare means across selected puzzle and date range</p></div></div>
+<div class="chart" id="sessionChart"></div></article>
+<article class="panel comparison">
+<div class="panelhead">
+<div>
+<h2>Compare sessions</h2>
+<p>Compare any two practice sessions</p></div></div>
+<label for="compareA">Session A</label>
+<select id="compareA"></select>
+<label for="compareB">Session B</label>
+<select id="compareB"></select>
+<div id="compareStats"></div></article></div>
+<div class="sessiongrid" id="sessionCards"></div></section>
+
+<section class="tab" id="view-timer">
+<article class="panel">
+<div class="panelhead">
+<div>
+<h2>Practice timer</h2>
+<p>Spacebar or tap to start and stop. Times save automatically.</p></div>
+<div class="flex">
+<select id="timerEvent" aria-label="Timer puzzle"><option>3x3</option><option>2x2</option><option>4x4</option><option>5x5</option><option>OH</option></select><input id="timerSession" maxlength="100" value="Practice" placeholder="Session name" aria-label="Timer session"></div></div>
+<div class="timerbox">
+<div class="scramble" id="scramble"></div>
+<button class="subtle smallbutton" id="newScramble">New scramble</button>
+<div class="timerface" id="timerFace">0.00</div>
+<p id="timerState">Ready to solve</p>
+<button class="primary" id="timerStart">Start timer</button>
+<p class="muted" style="font-size:.8125rem">Random-move scrambles for practice. Competition scrambles may differ.</p></div></article>
+<div class="splitrow" style="margin-top:15px">
+<article class="panel">
+<h2>Latest result</h2>
+<div id="timerLast" class="empty">Start a solve to see your time.</div></article>
+<article class="panel">
+<h2>Manual entry</h2>
+<p>Already timed it elsewhere? Add a result with a time, penalty, and note.</p>
+<button id="timerManual" style="margin-top:10px">Add solve</button></article></div></section>
+
+<div class="foot"><span>Solve data stays in this browser. Export a backup before clearing site data.</span>
+<div class="flex">
+
+<button id="clearData" class="smallbutton subtle danger">Clear saved data</button></div></div></div></main>
+
+<div class="modal" id="importModal" role="dialog" aria-modal="true" aria-labelledby="importTitle">
+<div class="dialog">
+<div class="dialoghead"><h2 id="importTitle">Import solves</h2><button class="subtle close" aria-label="Close import">×</button></div>
+<div class="scrollPane">
+<div class="modes"><button id="viaFile">Upload file</button><button id="viaPaste">Paste times</button></div>
+<input type="file" id="fileInput" accept=".json,.txt,.csv,.tsv" hidden>
+<div class="drop" id="drop" role="button" tabindex="0">
+<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V3m-5 5 5-5 5 5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/></svg>
+<strong id="fileName">Choose a file or drop it here</strong>
+<span>csTimer, JSON, CSV, TSV or TXT · Up to 30 MB</span></div>
+<div id="pastePane"><textarea id="paste" aria-label="Paste times" placeholder="Enter one time per line"></textarea><p>Enter one solve per line. For a +2, paste the final time followed by +. Use DNF for an unfinished solve.</p></div>
+<div class="message" id="importMessage" role="status"></div>
+<div class="fieldrow">
+<label>Default puzzle
+<select id="importEvent"><option>3x3</option><option>2x2</option><option>4x4</option><option>5x5</option><option>6x6</option><option>7x7</option><option>OH</option><option>Pyraminx</option><option>Skewb</option><option>Megaminx</option><option>Square-1</option><option>Clock</option><option>Other</option></select></label>
+<label>Default session<input id="importSession" value="Imported"></label>
+</div><p>These defaults apply when puzzle or session details are missing.</p>
+<details id="advanced"><summary>Import settings</summary><div class="fieldrow"><label>Numeric times
+<select id="importUnit"><option value="auto">Automatic</option><option value="s">Seconds</option><option value="ms">Milliseconds</option></select></label>
+<label>Import mode
+<select id="importMode"><option value="append">Append</option><option value="replace">Replace all</option></select></label></div>
+</details></div>
+<div class="drawerBottom"><p>Solves stay in this browser.</p><button class="subtle close">Cancel</button>
+<button class="primary" id="commitImport">Import solves</button></div></div></div>
+
+<div class="modal" id="manualModal" role="dialog" aria-modal="true" aria-labelledby="manualTitle">
+<div class="dialog">
+<div class="dialoghead">
+<h2 id="manualTitle">Add a solve</h2>
+<button class="subtle close" aria-label="Close add solve">✕</button></div>
+<div class="fieldrow">
+<label>Time (seconds or m:ss.ss)<input id="manualTime" autocomplete="off" placeholder="12.34"></label>
+<label>Penalty
+<select id="manualPenalty"><option value="0">None</option><option value="2">+2 seconds</option><option value="-1">DNF</option></select></label>
+<label>Puzzle<input id="manualEvent" value="3x3"></label>
+<label>Session<input id="manualSession" value="Practice"></label></div>
+<label for="manualNote">Scramble / note (optional)</label>
+<textarea id="manualNote" placeholder="R U R' U' …"></textarea>
+<div class="message" id="manualMessage" role="status"></div>
+<button class="primary" id="commitManual">Save solve</button></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="./app.js"></script><script src="./studio.js"></script></body></html>

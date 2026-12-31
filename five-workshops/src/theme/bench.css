@@ -1,0 +1,965 @@
+/* Workshop. Keep the actual printed banner and its selected object together. */
+#production {
+  --space: #f3f6f3;
+  --line: #dbe5df;
+  --edge: 0 1px 2px #0d372507, 0 6px 16px -10px #1f453c17;
+  --gap: clamp(14px, 1.35vw, 22px);
+  --inset: clamp(15px, 1.35vw, 21px);
+}
+#production .v-header {
+  gap: clamp(18px, 3.9vw, 60px);
+}
+#production .site-actions {
+  gap: 5px;
+}
+#production #v-help,
+#production #v-recover {
+  font-size: 0.875rem;
+  color: #35534a;
+  min-height: 40px;
+  padding: 8px 11px;
+}
+#production #v-present {
+  margin-left: 6px;
+  border-radius: 13px;
+  font-size: 0.875rem;
+}
+#production .v-title h1 {
+  letter-spacing: -0.046em;
+}
+#production .v-title .v-actions button {
+  border-radius: 13px;
+}
+#production .workbench {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(346px, 29.6vw, 410px);
+  gap: var(--gap);
+  align-items: start;
+}
+#production :is(.bench-left, .bench-right) {
+  display: grid;
+  gap: var(--gap);
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+#production .workbench .map-head {
+  padding: 10px 15px;
+  gap: 7px;
+}
+#production .workbench .map-head .v-switch button {
+  font-size: 0.875rem;
+  min-height: 33px;
+}
+#production .workbench .map-head .v-switch {
+  width: auto;
+}
+#production .bench-board .v-mapbox {
+  padding: clamp(19px, 2.6vh, 29px) 4%;
+  min-height: clamp(234px, 35vh, 446px);
+  background:
+    radial-gradient(#8ca89862 0.8px, transparent 0.9px) center/16px 16px,
+    linear-gradient(115deg, #eef3ef, #e9efec);
+}
+.map-frame {
+  position: relative;
+  width: min(100%, calc(var(--aspect) * clamp(282px, 100dvh - 552px, 470px)));
+  aspect-ratio: var(--aspect);
+}
+#production .workbench #v-map {
+  width: 100%;
+  height: 100%;
+  border-radius: 3px;
+  box-shadow:
+    0 10px 17px -5px #1d453837,
+    0 1px 4px #032d2530;
+}
+.map-trace,
+.map-snapshot {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.map-trace polygon {
+  fill: #c6ff7635;
+  stroke: #d5ff7a;
+  stroke-width: 2.4px;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 1px 1px #012e32);
+}
+.map-label {
+  position: absolute;
+  z-index: 1;
+  background: #0b3f35;
+  color: white;
+  box-shadow: 0 4px 12px #062a2533;
+  border: 1px solid #ffffff42;
+  border-radius: 10px;
+  padding: 6px 11px;
+  font-size: 0.8125rem;
+  font-weight: 580;
+  white-space: nowrap;
+  pointer-events: none;
+  max-width: 100%;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+#production .bench-board .v-legend {
+  padding: 7px 16px;
+  min-height: 49px;
+  font-size: 0.875rem;
+  gap: 6px;
+}
+#production .bench-board #v-key {
+  display: block;
+}
+#production .bench-board #v-layout {
+  font-size: 0.875rem;
+}
+#production .workbench .v-pickhead {
+  margin: 0 0 9px;
+  min-height: 28px;
+  gap: 10px;
+}
+#production .pick-help {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #526b62;
+  font-size: 0.875rem;
+}
+#production .product-group {
+  min-width: 0;
+}
+#production .workbench #v-pieces {
+  position: relative;
+  display: grid;
+  grid-auto-columns: calc((100% - 50px) / 6);
+  gap: 10px;
+  overflow-y: hidden;
+  scroll-behavior: auto;
+  grid-auto-flow: column;
+  grid-template-columns: none;
+  grid-template-rows: 1fr;
+  padding: 2px 0 6px;
+  scroll-padding-inline: 2px;
+  scrollbar-width: thin;
+}
+#production .workbench #v-pieces button {
+  min-width: 0;
+  min-height: 136px;
+  padding: 12px 3px 11px;
+  gap: 2px;
+  border-radius: 16px;
+  box-shadow: var(--edge);
+}
+#production .workbench #v-pieces button canvas {
+  width: min(94%, 114px);
+  height: 70px;
+  filter: drop-shadow(0 4px 3px #13332a22);
+}
+#production .workbench #v-pieces button:is(:hover, .linked) {
+  border-color: #61ad92;
+  background: #fafffc;
+}
+#production .workbench #v-pieces button:is(:hover, .linked) canvas {
+  transform: translateY(-4px) scale(1.065);
+}
+#production .workbench #v-pieces button[aria-pressed='true'] {
+  background: #e6f6ee;
+  border-color: #007254;
+  box-shadow: inset 0 0 0 1px #007254;
+}
+#production .workbench #v-pieces button[aria-pressed='true'] i {
+  color: #153b2e;
+  background: #cbf571;
+  box-shadow: 0 0 0 1px #b3df61;
+}
+#production .workbench #v-pieces i {
+  z-index: 1;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  top: 7px;
+  left: 7px;
+  font-weight: 660;
+}
+#production .workbench #v-pieces button span {
+  font-size: 0.75rem;
+}
+#production .workbench #v-pieces button b {
+  font-size: 0.875rem;
+}
+#production :is(.product-showcase, .reuse-panel) {
+  padding: var(--inset);
+}
+#production .product-showcase .v-proof {
+  padding: 0;
+  background: none;
+  border: none;
+}
+#production .piece-heading {
+  margin-bottom: 12px;
+}
+#production .product-name {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+#production .product-name h2 {
+  font-size: 1.31rem;
+  letter-spacing: -0.04em;
+}
+#production .product-name > span {
+  display: grid;
+  place-items: center;
+  background: var(--lime);
+  color: #19432e;
+  border: 1px solid #b8e564;
+  border-radius: 50%;
+  font-size: 0.875rem;
+  min-width: 26px;
+  height: 26px;
+  font-weight: 660;
+}
+#production .product-size {
+  font-size: 0.84375rem;
+  line-height: 1.3;
+  color: var(--muted);
+  margin-top: 5px;
+  display: flex;
+  gap: 7px;
+}
+#production .piece-heading .pick-steps button {
+  width: 35px;
+  height: 35px;
+  border-radius: 11px;
+}
+#production .model-stage {
+  height: clamp(150px, 100dvh - 668px, 232px);
+  min-width: 0;
+  position: relative;
+  background: radial-gradient(ellipse at 55% 42%, #fbfcf9 5%, #edf3ef 84%);
+  overflow: hidden;
+  border-radius: 14px;
+  isolation: isolate;
+}
+#production .model-stage #v-product {
+  width: 100%;
+  height: 100%;
+  padding: 4px 0 22px;
+  display: block;
+  background: none;
+  max-width: none;
+  object-fit: contain;
+  touch-action: none;
+  cursor: grab;
+  filter: drop-shadow(0 2px 1px #163b2924) drop-shadow(3px 9px 6px #25372836);
+}
+#production .model-stage #v-product:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: -3px;
+}
+#production .model-stage #v-product.turning {
+  cursor: grabbing;
+}
+#production .model-stage #v-resetView {
+  position: absolute;
+  top: 9px;
+  right: 9px;
+  background: #ffffffd6;
+  min-height: 32px;
+  padding: 7px;
+  line-height: 1;
+  border-radius: 10px;
+  color: #406458;
+  box-shadow: 0 1px 3px #10382914;
+}
+#production .model-stage #v-resetView:hover {
+  background: #fff;
+  color: #00634e;
+}
+.rotate-note {
+  position: absolute;
+  bottom: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  color: #506d62;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  pointer-events: none;
+  font-size: 0.75rem;
+  font-weight: 520;
+  transition: opacity 0.2s;
+}
+.turning ~ .rotate-note {
+  opacity: 0;
+}
+#production :is(.model-actions, .reuse-actions) {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  margin-top: 12px;
+}
+#production .workbench :is(.model-actions, .reuse-actions) button {
+  flex: 1;
+  padding: 9px 10px;
+  min-height: 41px;
+  margin: 0;
+  border-radius: 12px;
+  font-size: 0.875rem;
+  font-weight: 595;
+  gap: 7px;
+  white-space: nowrap;
+}
+#production .workbench .model-actions #v-fold {
+  color: white;
+  background: #006d54;
+  margin: 0;
+  min-height: 41px;
+  border-radius: 12px;
+  font-size: 0.875rem;
+  flex: 1.12;
+}
+#production .workbench .model-actions #v-fold:hover {
+  background: #005541;
+}
+#production .workbench :is(#v-try, #v-weigh) {
+  border: 1px solid #d4e0d9;
+  color: #24473c;
+  background: white;
+}
+#production .workbench :is(#v-try, #v-weigh):is(:hover, [aria-expanded='true']) {
+  background: #edf7f1;
+  border-color: #a6cdbd;
+  color: var(--green);
+}
+#production .empty-selection {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 10px;
+  padding-block: 26px;
+}
+#production .empty-selection p {
+  margin: 0 0 5px;
+}
+#production .reuse-panel > .v-line {
+  margin-bottom: 12px;
+  gap: 4px;
+}
+#production .reuse-panel #v-tally {
+  font-size: 0.875rem;
+  gap: 5px;
+  font-weight: 580;
+  min-height: 28px;
+  padding: 4px 6px;
+  margin-right: 0;
+  text-decoration: none;
+}
+#production .reuse-panel .recover-grid {
+  margin: 0 0 13px;
+  grid-template-columns: minmax(104px, 38%) 1fr;
+  gap: 6%;
+}
+#production .reuse-panel .recover-ring {
+  max-width: 140px;
+  justify-self: center;
+}
+#production .reuse-panel .recover-ring strong {
+  font-size: 20cqw;
+}
+#production .reuse-panel .recover-ring span {
+  font-size: 0.75rem;
+  line-height: 1.1;
+}
+#production .reuse-panel .recover-key {
+  gap: 9px;
+}
+#production .reuse-panel .recover-key > div {
+  font-size: 0.875rem;
+  column-gap: 7px;
+  line-height: 1.25;
+}
+#production .reuse-panel .recover-key small {
+  font-size: 0.75rem;
+}
+#production .reuse-panel .paper-note {
+  padding: 9px 11px;
+  font-size: 0.84375rem;
+  color: #245445;
+  gap: 8px;
+  background: #f0f6f2;
+}
+#production .reuse-panel .paper-note b {
+  white-space: nowrap;
+}
+#production .reuse-actions #v-opt {
+  width: auto;
+  margin: 0;
+  min-height: 41px;
+  font-size: 0.875rem;
+  flex: 1 0 auto;
+  background: #e2f4ea;
+  color: #005c45;
+  border: 1px solid #ccead9;
+  gap: 7px;
+}
+#production .reuse-actions #v-opt:enabled:hover {
+  background: #cbefd9;
+}
+#production .reuse-panel .material-entry {
+  margin-top: 14px;
+  padding-top: 13px;
+}
+#production .reuse-panel .r-undo {
+  display: flex;
+  width: 100%;
+  margin: 8px 0 0;
+}
+#production .reuse-panel :is(.r-weight label, .r-hint) {
+  font-size: 0.875rem;
+}
+#production .workbench #v-trial .v-fields {
+  margin: 12px 0 3px;
+}
+#production .workbench #v-trial .v-fields input {
+  min-width: 0;
+}
+#production .workbench #v-trial #v-pattern {
+  width: 100%;
+  margin-top: 4px;
+}
+#production .workbench #v-trial .v-line {
+  flex-wrap: wrap;
+}
+#production .workbench #v-trial h3 {
+  font-size: 1rem;
+}
+#modal .howto {
+  display: grid;
+  gap: 16px;
+  margin-top: 18px;
+}
+#modal .how-art {
+  height: clamp(135px, 25vh, 242px);
+  display: grid;
+  place-items: center;
+  position: relative;
+  background: #edf4ef;
+  border-radius: 15px;
+  overflow: hidden;
+}
+#modal .how-art canvas {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  min-height: 0;
+  min-width: 0;
+  padding: 14px;
+  position: absolute;
+  filter: drop-shadow(0 5px 6px #15383122);
+}
+#modal .how-copy h3 {
+  font-size: 1.19rem;
+  margin: 0 0 7px;
+  letter-spacing: -0.035em;
+}
+#modal .how-copy p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #405951;
+}
+#modal .how-actions,
+#modal .how-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+#modal .how-nav {
+  justify-content: space-between;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+#modal .how-nav span {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+#modal .how-nav button {
+  min-width: 86px;
+}
+@media (max-height: 830px) and (min-width: 961px) {
+  #production .workbench {
+    --gap: 14px;
+    --inset: 15px;
+  }
+  #production .workbench .map-frame {
+    width: min(100%, calc(var(--aspect) * clamp(260px, 100dvh - 477px, 375px)));
+  }
+  #production .workbench .map-head {
+    padding-block: 8px;
+  }
+  #production .workbench .bench-board .v-mapbox {
+    padding-block: 16px;
+  }
+  #production .workbench .bench-board .v-legend {
+    padding-block: 5px;
+    min-height: 44px;
+  }
+  #production .workbench #v-pieces button {
+    min-height: 123px;
+    padding-block: 8px 10px;
+  }
+  #production .workbench #v-pieces button canvas {
+    height: 61px;
+  }
+  #production .workbench .model-stage {
+    height: clamp(127px, 100dvh - 635px, 169px);
+  }
+  #production .workbench .piece-heading {
+    margin-bottom: 10px;
+  }
+  #production .reuse-panel .recover-grid {
+    grid-template-columns: 36% 1fr;
+    margin-bottom: 10px;
+  }
+  #production .reuse-panel .recover-key {
+    gap: 7px;
+  }
+  #production .reuse-panel > .v-line {
+    margin-bottom: 9px;
+  }
+  #production .reuse-panel .paper-note {
+    padding-block: 8px;
+  }
+  #production .workbench :is(.model-actions, .reuse-actions) {
+    margin-top: 10px;
+  }
+}
+@media (max-width: 1130px) {
+  #production .workbench #v-pieces {
+    grid-auto-columns: calc((100% - 40px) / 5);
+  }
+  #production #v-help span {
+    display: none;
+  }
+  #production .workbench .map-head .v-switch button {
+    padding-inline: 9px;
+  }
+  #production .workbench .map-head {
+    padding-inline: 12px;
+  }
+  #production .v-header {
+    gap: 23px;
+  }
+}
+@media (max-width: 1020px) {
+  #production .workbench .map-head button svg {
+    display: none;
+  }
+  #production .workbench #v-inspect svg,
+  #production .workbench #v-checks svg {
+    display: block;
+  }
+  #production .workbench #v-pieces {
+    grid-auto-columns: calc((100% - 30px) / 4);
+  }
+  #production .v-header {
+    gap: 14px;
+  }
+}
+@media (max-width: 960px) {
+  #production .workbench {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 16px;
+  }
+  #production :is(.bench-left, .bench-right) {
+    display: contents;
+  }
+  #production .workbench .bench-board {
+    grid-column: 1/-1;
+    grid-row: 1;
+  }
+  #production .workbench .product-group {
+    grid-column: 1/-1;
+    grid-row: 2;
+  }
+  #production .workbench .product-showcase {
+    grid-column: 1;
+    grid-row: 3;
+  }
+  #production .workbench .reuse-panel {
+    grid-column: 2;
+    grid-row: 3;
+  }
+  #production .workbench #v-pieces {
+    grid-auto-columns: calc((100% - 50px) / 6);
+  }
+  #production .workbench .map-frame {
+    width: min(100%, calc(var(--aspect) * 380px));
+  }
+  #production .bench-board .v-mapbox {
+    min-height: 120px;
+  }
+  #production .workbench .map-head button svg {
+    display: inline;
+  }
+  #production .workbench .model-stage {
+    height: 153px;
+  }
+  #production .workbench #v-pieces button {
+    min-height: 123px;
+    padding-block: 10px;
+  }
+  #production .workbench #v-pieces button canvas {
+    height: 60px;
+  }
+  #production .v-header {
+    gap: 10px;
+  }
+  #production #v-recover,
+  #production #v-help {
+    padding: 7px;
+  }
+}
+@media (max-width: 805px) {
+  #production .workbench #v-pieces {
+    grid-auto-columns: calc((100% - 40px) / 5);
+  }
+  #production .v-header .site-actions {
+    gap: 3px;
+  }
+  #production .v-header #v-present {
+    padding-inline: 10px;
+    margin-left: 1px;
+  }
+  #production .workbench .reuse-panel h2 {
+    font-size: 1.125rem;
+  }
+  #production .workbench #v-tally {
+    font-size: 0.8125rem;
+  }
+}
+@media (max-width: 710px) {
+  #production .workbench {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  #production .workbench .product-showcase {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  #production .workbench .product-group {
+    grid-row: 3;
+  }
+  #production .workbench .reuse-panel {
+    grid-column: 1;
+    grid-row: 4;
+  }
+  #production .workbench .model-stage {
+    height: 151px;
+  }
+  #production .workbench #v-pieces {
+    grid-auto-columns: calc((100% - 30px) / 4);
+  }
+  #production .workbench .map-head .v-switch button > svg,
+  #production .workbench #v-checks span {
+    display: none;
+  }
+  #production .workbench .map-head .v-switch button {
+    font-size: 0.8125rem;
+    padding-inline: 8px;
+  }
+  #production .workbench .map-head {
+    padding: 8px;
+    gap: 2px;
+  }
+  #production .workbench .map-head .v-switch {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+  #production .workbench .map-head .v-switch button {
+    flex: 1 1 auto;
+    width: auto;
+    min-width: 0;
+  }
+  #production .workbench .map-head .map-actions {
+    flex: none;
+  }
+  #production .workbench #v-checks {
+    padding: 4px;
+  }
+  #production .workbench .v-legend {
+    font-size: 0.8125rem;
+    padding: 6px 11px;
+    min-height: 42px;
+  }
+  #production .workbench #v-layout {
+    font-size: 0.8125rem;
+    padding: 6px 9px;
+  }
+  #production .pick-help {
+    font-size: 0.8125rem;
+  }
+  #production .workbench .map-frame {
+    width: min(100%, calc(var(--aspect) * 317px));
+  }
+  #production .workbench .v-mapbox {
+    padding: 15px 3%;
+  }
+  #production .workbench .v-pickhead {
+    margin-bottom: 6px;
+  }
+  #production .workbench .map-actions {
+    gap: 2px;
+  }
+  #production .workbench .recover-grid {
+    grid-template-columns: minmax(93px, 38%) 1fr;
+  }
+}
+@media (max-width: 530px) {
+  #production .workbench #v-pieces {
+    grid-auto-columns: calc((100% - 20px) / 3);
+  }
+  #production .workbench .v-pickhead .pick-help {
+    font-size: 0;
+    gap: 0;
+  }
+  #production .workbench .v-pickhead .pick-help svg {
+    display: none;
+  }
+  #production .workbench .v-pickhead .pick-help::after {
+    content: 'Tap a piece to preview';
+    font-size: 0.8125rem;
+  }
+  #production .v-header #v-recover b {
+    display: none;
+  }
+  #production .v-header #v-recover {
+    background: #ecf4ee;
+    border-radius: 10px;
+    width: 35px;
+    min-height: 35px;
+  }
+  #production .v-header #v-help {
+    min-height: 35px;
+  }
+  #production .v-header #v-recover svg {
+    width: 18px;
+  }
+  #production .workbench .guide-key {
+    gap: 8px;
+  }
+  #production .workbench .guide-key span:before {
+    width: 11px;
+  }
+  #production .workbench .v-legend {
+    font-size: 0.75rem;
+  }
+  #production .workbench .bench-board #v-layout svg {
+    display: none;
+  }
+  #production .workbench .v-legend #v-key {
+    white-space: normal;
+  }
+  #production .v-title {
+    gap: 12px;
+  }
+}
+@media (max-width: 390px) {
+  #production .v-header {
+    column-gap: 4px;
+  }
+  #production .v-header #v-present {
+    font-size: 0.8125rem;
+    gap: 4px;
+    padding: 7px;
+  }
+  #production .v-header #v-help {
+    padding-inline: 4px;
+  }
+  #production .workbench .map-head .v-switch button {
+    padding-inline: 6px;
+  }
+  #production .workbench .map-head {
+    padding: 6px;
+  }
+  #production .workbench .v-legend {
+    padding-inline: 8px;
+  }
+  #production .workbench #v-pieces button b {
+    font-size: 0.8125rem;
+  }
+  #production .workbench .recover-key > div {
+    font-size: 0.8125rem;
+  }
+  #production .workbench :is(.model-actions, .reuse-actions) button {
+    padding-inline: 7px;
+    font-size: 0.8125rem;
+  }
+  #production .workbench .product-size {
+    font-size: 0.8125rem;
+  }
+  #production .workbench .recover-ring span {
+    font-size: 0.6875rem;
+  }
+}
+@media (max-width: 360px) {
+  #production .workbench .map-head .v-switch button {
+    padding-inline: 4px;
+    font-size: 0.75rem;
+  }
+  #production .workbench .map-head .v-switch {
+    gap: 0;
+    padding: 2px;
+  }
+  #production .workbench .map-head #v-inspect {
+    width: 28px;
+    height: 31px;
+  }
+  #production .workbench .map-head #v-checks {
+    padding-inline: 3px;
+  }
+  #production .workbench .map-head #v-checks svg {
+    width: 16px;
+  }
+  #production .workbench .guide-key {
+    gap: 5px;
+  }
+  #production .workbench .guide-key span {
+    gap: 3px;
+  }
+  #production .workbench .guide-key span:before {
+    width: 8px;
+  }
+  #production .workbench .product-name h2 {
+    font-size: 1.13rem;
+  }
+  #production .workbench .product-size {
+    font-size: 0.75rem;
+    gap: 4px;
+  }
+  #production .workbench .piece-heading .pick-steps button {
+    width: 31px;
+    height: 33px;
+  }
+  #production .workbench #v-pieces {
+    grid-auto-columns: calc((100% - 12px) / 2);
+    gap: 12px;
+  }
+  #production .workbench #v-tally svg {
+    display: none;
+  }
+  #production .workbench .reuse-panel .recover-key {
+    column-gap: 4px;
+  }
+  #production .workbench .reuse-panel .recover-ring span {
+    max-width: 52px;
+    margin: auto;
+  }
+  #production .workbench .model-actions #v-fold {
+    font-size: 0.8125rem;
+  }
+  #production .workbench .reuse-actions #v-opt {
+    font-size: 0.8125rem;
+  }
+  #modal .how-actions button {
+    padding: 8px;
+  }
+}
+
+.compare-sheet {
+  position: relative;
+  width: min(100%, calc(var(--aspect) * 410px));
+}
+#production .r-opt .compare-sheet #v-map {
+  width: 100%;
+}
+
+#modal .size-decision {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+#modal .size-decision button {
+  flex: 1;
+}
+#production .workbench .map-frame {
+  min-width: 0;
+  min-height: 0;
+}
+#production .workbench #v-pieces button {
+  scroll-snap-align: start;
+}
+@media (min-width: 961px) {
+  #production .v-content:has(.workbench) {
+    padding-bottom: 10px;
+  }
+  #production .workbench .bench-left {
+    position: sticky;
+    top: 10px;
+  }
+  #production .workbench .bench-right {
+    align-self: stretch;
+    grid-template-rows: auto minmax(min-content, 1fr);
+  }
+  #production .workbench .reuse-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+}
+@media (max-width: 960px) {
+  #production .workbench .v-pickhead {
+    margin-top: 0;
+  }
+  #production .workbench .bench-left,
+  #production .workbench .bench-right {
+    position: static;
+  }
+}
+@media (max-width: 530px) {
+  #production .workbench .model-stage {
+    height: clamp(116px, 16dvh, 158px);
+  }
+  #production .workbench .piece-heading {
+    margin-bottom: 9px;
+  }
+  #production .workbench .model-actions {
+    margin-top: 9px;
+  }
+  #production .workbench .product-showcase {
+    padding: 13px;
+  }
+}
+
+#toast {
+  width: max-content;
+  max-width: min(91%, 480px);
+  text-align: center;
+}
+#production .workbench #v-weigh {
+  padding-inline: 10px;
+}
+@media (max-width: 385px) {
+  #production .workbench #v-weigh .ico {
+    display: none;
+  }
+  #production .workbench #v-weigh {
+    padding-inline: 8px;
+  }
+  #production .workbench .reuse-actions #v-opt {
+    font-size: 0.8125rem;
+  }
+}
+@media (max-width: 340px) {
+  #production .workbench #v-opt .ico {
+    display: none;
+  }
+}

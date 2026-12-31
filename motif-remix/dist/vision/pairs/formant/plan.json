@@ -1,0 +1,1347 @@
+{
+  "name": "Formant",
+  "continuity": "Keep one four-part instrument, its selected track, active layers and musical phase. Each part is a voice. The same digital label becomes a physical control.",
+  "observations": [
+    {
+      "id": "lusion",
+      "signature": "Cross-drilled Y fittings on the cover and detail 3. Four registration crosses frame the wordmark.",
+      "interaction": "Detail 1 shows a wave control. Use the natural bores as switches for different sound layers.",
+      "composition": "Frame-filling pile at the cover, then a single object emerging from deep space in detail 2.",
+      "personality": "Playful, tactile, immersive.",
+      "typography": "White uppercase grotesk tracking across the centre.",
+      "imagery": "Rubber fasteners, a prism tunnel and a floating astronaut.",
+      "materials": "Cobalt, midnight and milky white under specular studio lights.",
+      "motion": "Propose inertia and orbital separation based on the weightless stills.",
+      "density": "Macro edge crops alternate with complete isolation.",
+      "navigation": "Detail 3 holds a wordmark at upper left and compact controls at upper right."
+    },
+    {
+      "id": "silencio",
+      "signature": "A silver cylinder with reversed microprint hangs at an angle behind a stacked headline.",
+      "interaction": "The cover suggests a store. Give the edge barcode a real seeking function.",
+      "composition": "Deep central stack. Centre the object under the two lines, separate small edge marks.",
+      "personality": "Clinical industrial precision with a little irreverence.",
+      "typography": "Hairline grotesk caps at display size and tightly packed small capitals.",
+      "imagery": "Pack shot, security label and barcode.",
+      "materials": "Pearlescent white to stone gradient, silver and black.",
+      "motion": "Only a still is available. Propose a settling turn as the package is assembled.",
+      "density": "Large negative margins, concentrated detail on the object.",
+      "navigation": "Top centre studio stamp, vertical edge labels and bottom centre statement."
+    }
+  ],
+  "editions": [
+    {
+      "id": "speaker",
+      "name": "Speaker",
+      "idea": "Build a portable speaker. Tap the floating parts to add or remove individual instruments.",
+      "arc": [
+        "Cropped pile of connectors",
+        "Point-source in orbit",
+        "Cobalt acoustics poster",
+        "A room of sound waves",
+        "Exploded speaker over the wordmark",
+        "Assembled player with a mixing desk",
+        "Four-channel parts shelf",
+        "Oversized package and record index",
+        "Silencio stacked type"
+      ],
+      "poses": [
+        {
+          "step": 1,
+          "layout": "Scatter speaker parts into a cropped field of blue, black and white crosses. Put the play control under a centred name.",
+          "mobile": "Crop the pile to two columns. Keep centre word and play control clear.",
+          "gesture": "Start the track from the central disc.",
+          "transition": "Take the nearest blue joint from the source and give it independent depth.",
+          "left": "Macro composition and registration crosses.",
+          "right": "First appearance of a printed canister.",
+          "type": "116px white Tight uppercase.",
+          "surface": "Deep blue studio",
+          "colors": [
+            "#101425",
+            "#ffffff",
+            "#143dff"
+          ],
+          "params": {
+            "wide": [
+              [
+                190,
+                445,
+                830,
+                -19
+              ],
+              [
+                870,
+                505,
+                730,
+                27
+              ],
+              [
+                936,
+                63,
+                680,
+                -28
+              ],
+              [
+                310,
+                95,
+                860,
+                15
+              ]
+            ],
+            "phone": [
+              [
+                77,
+                530,
+                465,
+                -28
+              ],
+              [
+                343,
+                536,
+                384,
+                25
+              ],
+              [
+                288,
+                92,
+                480,
+                -25
+              ],
+              [
+                67,
+                177,
+                506,
+                15
+              ]
+            ]
+          }
+        },
+        {
+          "step": 2,
+          "layout": "Collapse into a weightless instrument in the centre of a black room, surrounded by orbital notation.",
+          "mobile": "Concentrate tilted assembly at mid-height with track information at its feet.",
+          "gesture": "Tap the orbiting components to switch their sound layers on and off.",
+          "transition": "Empty the corners. The cross rises to the top of the stack.",
+          "left": "Isolation of the astronaut and its helmet reflection.",
+          "right": "Canted packaging axis.",
+          "type": "40px tracked all caps and 14px Mono.",
+          "surface": "Black, chrome and cold light",
+          "colors": [
+            "#06070c",
+            "#ffffff",
+            "#859dff"
+          ],
+          "params": {
+            "wide": [
+              [
+                659,
+                385,
+                417,
+                25
+              ],
+              [
+                612,
+                295,
+                417,
+                25
+              ],
+              [
+                576,
+                219,
+                417,
+                25
+              ],
+              [
+                527,
+                125,
+                262,
+                25
+              ]
+            ],
+            "phone": [
+              [
+                235,
+                380,
+                329,
+                25
+              ],
+              [
+                199,
+                313,
+                329,
+                25
+              ],
+              [
+                167,
+                260,
+                329,
+                25
+              ],
+              [
+                135,
+                180,
+                205,
+                25
+              ]
+            ]
+          }
+        },
+        {
+          "step": 3,
+          "layout": "Big stacked track title on the left. Cascade four independent components down a cobalt diagonal on the right.",
+          "mobile": "Headline fills two upper lines. Break the stack into a descending zigzag below.",
+          "gesture": "Select the next title and watch its waveform change.",
+          "transition": "Unzip the diagonal and move away from the centre to free title space.",
+          "left": "Saturated product colour takes over the backdrop.",
+          "right": "Industrial type and small metadata.",
+          "type": "144px Tight with negative tracking.",
+          "surface": "Solid cobalt overlaid with ivory",
+          "colors": [
+            "#143aff",
+            "#ffffff",
+            "#0c153b"
+          ],
+          "params": {
+            "wide": [
+              [
+                954,
+                406,
+                486,
+                -24
+              ],
+              [
+                759,
+                343,
+                394,
+                -15
+              ],
+              [
+                995,
+                182,
+                438,
+                20
+              ],
+              [
+                728,
+                142,
+                404,
+                -22
+              ]
+            ],
+            "phone": [
+              [
+                286,
+                445,
+                306,
+                -23
+              ],
+              [
+                117,
+                431,
+                298,
+                -16
+              ],
+              [
+                274,
+                290,
+                288,
+                15
+              ],
+              [
+                83,
+                304,
+                274,
+                -20
+              ]
+            ]
+          }
+        },
+        {
+          "step": 4,
+          "layout": "Run a luminous wave across the entire midnight room. Set an off-axis constellation of audio parts with a bright control in its centre.",
+          "mobile": "Surround the play disc with the four components, cropped gently at the sides.",
+          "gesture": "Start playback in the middle to animate the waveform. Switch off a component to thin the arrangement.",
+          "transition": "Pull every component onto its own antinode around a central void.",
+          "left": "Immersive refraction and weightlessness.",
+          "right": "Precise isolated silhouettes.",
+          "type": "60px title centred, compact stem list.",
+          "surface": "Midnight with projected cobalt lines",
+          "colors": [
+            "#060919",
+            "#ffffff",
+            "#265aff"
+          ],
+          "params": {
+            "wide": [
+              [
+                279,
+                379,
+                514,
+                24
+              ],
+              [
+                881,
+                179,
+                462,
+                -23
+              ],
+              [
+                902,
+                418,
+                444,
+                -20
+              ],
+              [
+                303,
+                140,
+                405,
+                15
+              ]
+            ],
+            "phone": [
+              [
+                80,
+                438,
+                298,
+                24
+              ],
+              [
+                306,
+                188,
+                292,
+                -23
+              ],
+              [
+                298,
+                460,
+                292,
+                -20
+              ],
+              [
+                84,
+                175,
+                266,
+                15
+              ]
+            ]
+          }
+        },
+        {
+          "step": 5,
+          "layout": "A diagonal exploded speaker breaks through an oversized black Formant wordmark. Bottom left holds track and transport. Keep room on the right for a seek bar.",
+          "mobile": "Put the wordmark above an exploded central axis. Place the transport, then a full-width waveform at the bottom.",
+          "gesture": "Touch the blue fitting, driver, ribbed ring or metal chamber to change a stem.",
+          "transition": "Collect the four points onto a common eighteen-degree axis with visible intervals.",
+          "left": "The blue connector becomes a playable high voice.",
+          "right": "The printed canister is now the bass resonator.",
+          "type": "Inter Tight 310px, tracking −0.045em. DM Mono for time.",
+          "surface": "Cool grey seamless cyclorama with an indigo rubber cap and polished metal",
+          "colors": [
+            "#e3e6f0",
+            "#10121a",
+            "#163eff"
+          ],
+          "params": {
+            "wide": [
+              [
+                552,
+                418,
+                367,
+                17
+              ],
+              [
+                594,
+                293,
+                367,
+                17
+              ],
+              [
+                625,
+                201,
+                367,
+                17
+              ],
+              [
+                659,
+                93,
+                248,
+                17
+              ]
+            ],
+            "phone": [
+              [
+                155,
+                438,
+                281,
+                15
+              ],
+              [
+                182,
+                354,
+                281,
+                15
+              ],
+              [
+                204,
+                279,
+                281,
+                15
+              ],
+              [
+                228,
+                206,
+                175,
+                15
+              ]
+            ]
+          }
+        },
+        {
+          "step": 6,
+          "layout": "Build an upright speaker on the left, set a two-line track title above four mix switches on the right.",
+          "mobile": "Park the player above a two-line title, followed by four switches and transport.",
+          "gesture": "Use a named switch to remove a layer while keeping the beat.",
+          "transition": "Close the gaps and put the joined cabinet down on its base.",
+          "left": "Ribbed saturated ring and tactile controls.",
+          "right": "Brushed aluminium and a quiet, precise grid.",
+          "type": "105px title with 16px controls.",
+          "surface": "Bone-white studio and glossy lacquer",
+          "colors": [
+            "#eeede9",
+            "#131316",
+            "#173dff"
+          ],
+          "params": {
+            "wide": [
+              [
+                320,
+                382,
+                552,
+                0
+              ],
+              [
+                320,
+                274,
+                552,
+                0
+              ],
+              [
+                320,
+                212,
+                552,
+                0
+              ],
+              [
+                320,
+                121,
+                267,
+                0
+              ]
+            ],
+            "phone": [
+              [
+                195,
+                254,
+                337,
+                0
+              ],
+              [
+                195,
+                188,
+                337,
+                0
+              ],
+              [
+                195,
+                150,
+                337,
+                0
+              ],
+              [
+                195,
+                94,
+                164,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "step": 7,
+          "layout": "Display each voice as a separate component on a four-column shelf. Put its labelled on/off control immediately below it.",
+          "mobile": "Reflow the four-part horizontal inventory into a two-by-two tactile switchboard.",
+          "gesture": "Toggle a channel directly on its component or caption.",
+          "transition": "Unpack the top first and walk each item right to its column.",
+          "left": "Independently interactive shapes.",
+          "right": "Spares catalogue structure and restrained strokes.",
+          "type": "Tight title above a Mono channel legend.",
+          "surface": "White paper, black stamps and a cobalt selection mark",
+          "colors": [
+            "#f8f8f6",
+            "#090a0b",
+            "#102bff"
+          ],
+          "params": {
+            "wide": [
+              [
+                166,
+                336,
+                396,
+                -6
+              ],
+              [
+                455,
+                334,
+                393,
+                18
+              ],
+              [
+                746,
+                331,
+                395,
+                -15
+              ],
+              [
+                1031,
+                331,
+                409,
+                12
+              ]
+            ],
+            "phone": [
+              [
+                102,
+                226,
+                234,
+                -6
+              ],
+              [
+                288,
+                226,
+                233,
+                18
+              ],
+              [
+                102,
+                421,
+                235,
+                -15
+              ],
+              [
+                288,
+                421,
+                246,
+                12
+              ]
+            ]
+          }
+        },
+        {
+          "step": 8,
+          "layout": "Run a ruled three-track index down the left alongside a huge cropped close-up of the instrument label.",
+          "mobile": "Crop across the top third with a label close-up and move the tracklist below it.",
+          "gesture": "Tap a ruled row to load that track.",
+          "transition": "The chamber rushes forward. The other layers rejoin it outside the frame.",
+          "left": "Overscale product close-up.",
+          "right": "Barcode and type become the subject.",
+          "type": "84px heading with 32px catalogue entries.",
+          "surface": "Warm neutral stock with a metallic crop",
+          "colors": [
+            "#e3e1df",
+            "#101010",
+            "#153afa"
+          ],
+          "params": {
+            "wide": [
+              [
+                954,
+                348,
+                1211,
+                14
+              ],
+              [
+                1008,
+                120,
+                1211,
+                14
+              ],
+              [
+                1047,
+                -18,
+                1211,
+                14
+              ],
+              [
+                1090,
+                -218,
+                588,
+                14
+              ]
+            ],
+            "phone": [
+              [
+                245,
+                138,
+                567,
+                12
+              ],
+              [
+                268,
+                29,
+                567,
+                12
+              ],
+              [
+                281,
+                -35,
+                567,
+                12
+              ],
+              [
+                300,
+                -128,
+                272,
+                12
+              ]
+            ]
+          }
+        },
+        {
+          "step": 9,
+          "layout": "Set a thin two-line uppercase title over a softly lit inclined silver package. Vertical edge marks frame it.",
+          "mobile": "Reduce the object until the central two-line caption fits, move the barcode below.",
+          "gesture": "Use the barcode as a seek surface and the small play button below the title for listening.",
+          "transition": "Shrink and incline the package behind the typography to line up with the captured cylinder.",
+          "left": "A sliver of blue and the last joint.",
+          "right": "Large black headline over silver, vertical shop mark and striped edge.",
+          "type": "Tight 116px uppercase with tight leading.",
+          "surface": "White to pearl gradient, subdued reflective packaging",
+          "colors": [
+            "#f7f7f7",
+            "#040404",
+            "#173aff"
+          ],
+          "params": {
+            "wide": [
+              [
+                590,
+                380,
+                371,
+                8
+              ],
+              [
+                600,
+                308,
+                371,
+                8
+              ],
+              [
+                606,
+                266,
+                371,
+                8
+              ],
+              [
+                615,
+                204,
+                179,
+                8
+              ]
+            ],
+            "phone": [
+              [
+                186,
+                359,
+                319,
+                8
+              ],
+              [
+                195,
+                297,
+                319,
+                8
+              ],
+              [
+                200,
+                261,
+                319,
+                8
+              ],
+              [
+                208,
+                207,
+                152,
+                8
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "vinyl",
+      "name": "Turntable",
+      "idea": "Cue a record. Drag across the grooves to find a beat and release it to keep playing.",
+      "arc": [
+        "Records in free fall",
+        "Lone vinyl eclipse",
+        "Staggered sleeves",
+        "Floating staircase of discs",
+        "Cutaway record deck",
+        "Listening booth with a tonearm",
+        "Three-record shop",
+        "Close-up label selector",
+        "Circular sound imprint"
+      ],
+      "poses": [
+        {
+          "step": 1,
+          "layout": "Records and fittings drift past a central play button in a dark studio.",
+          "mobile": "Crop platters against opposite corners. Keep the middle clear.",
+          "gesture": "Drop the needle from the centre.",
+          "transition": "The hub of the nearest cross becomes a record spindle.",
+          "left": "Overlapping objects in macro.",
+          "right": "Disc label typography.",
+          "type": "Tight white 110px.",
+          "surface": "Ink room",
+          "colors": [
+            "#111321",
+            "#ffffff",
+            "#254bff"
+          ],
+          "params": {
+            "wide": [
+              [
+                228,
+                39,
+                768,
+                -35
+              ],
+              [
+                976,
+                472,
+                650,
+                -29
+              ],
+              [
+                199,
+                522,
+                733,
+                23
+              ],
+              [
+                976,
+                66,
+                900,
+                33
+              ]
+            ],
+            "phone": [
+              [
+                46,
+                68,
+                449,
+                -15
+              ],
+              [
+                363,
+                484,
+                396,
+                -36
+              ],
+              [
+                29,
+                536,
+                398,
+                18
+              ],
+              [
+                328,
+                129,
+                553,
+                34
+              ]
+            ]
+          }
+        },
+        {
+          "step": 2,
+          "layout": "A single dark vinyl eclipse with a lit periphery hovers over a low caption.",
+          "mobile": "Expand the disc slightly beyond the left and right edges like a planet.",
+          "gesture": "Cue the track by moving across the disc.",
+          "transition": "Converge on the spindle, leave only the illuminated rim.",
+          "left": "Astronaut lighting.",
+          "right": "Rigorous stacked centre.",
+          "type": "38px Tight uppercase.",
+          "surface": "Gloss against black",
+          "colors": [
+            "#03040a",
+            "#ffffff",
+            "#325bff"
+          ],
+          "params": {
+            "wide": [
+              [
+                600,
+                296,
+                570,
+                -12
+              ],
+              [
+                600,
+                282,
+                570,
+                -12
+              ],
+              [
+                600,
+                269,
+                570,
+                -12
+              ],
+              [
+                600,
+                242,
+                570,
+                -12
+              ]
+            ],
+            "phone": [
+              [
+                195,
+                288,
+                493,
+                -12
+              ],
+              [
+                195,
+                274,
+                493,
+                -12
+              ],
+              [
+                195,
+                262,
+                493,
+                -12
+              ],
+              [
+                195,
+                239,
+                493,
+                -12
+              ]
+            ]
+          }
+        },
+        {
+          "step": 3,
+          "layout": "A stack of staggered cobalt record sleeves at left and the track name on the right.",
+          "mobile": "Lift the sleeve and stack the track title underneath.",
+          "gesture": "Choose a new sleeve with the adjacent track control.",
+          "transition": "Slide the discs apart to expose each rim.",
+          "left": "Saturated blue panels with parallax.",
+          "right": "Small black record stamps.",
+          "type": "128px black title.",
+          "surface": "Lavender with blue card stock",
+          "colors": [
+            "#dce0ff",
+            "#080823",
+            "#1741ff"
+          ],
+          "params": {
+            "wide": [
+              [
+                240,
+                352,
+                453,
+                -23
+              ],
+              [
+                321,
+                308,
+                463,
+                -6
+              ],
+              [
+                407,
+                266,
+                471,
+                16
+              ],
+              [
+                412,
+                242,
+                471,
+                16
+              ]
+            ],
+            "phone": [
+              [
+                129,
+                256,
+                283,
+                -23
+              ],
+              [
+                183,
+                222,
+                298,
+                -6
+              ],
+              [
+                246,
+                191,
+                326,
+                16
+              ],
+              [
+                250,
+                175,
+                326,
+                16
+              ]
+            ]
+          }
+        },
+        {
+          "step": 4,
+          "layout": "Float the metal base, slipmat and vinyl like a descending staircase against a cobalt stage. Place the song at upper left.",
+          "mobile": "Let the record descend diagonally across the phone below the title.",
+          "gesture": "Scrub the forward record.",
+          "transition": "Tilt the stack into receding steps from top right to lower left.",
+          "left": "Room-scale objects without gravity.",
+          "right": "Repeated regular spacing.",
+          "type": "98px tight white letters.",
+          "surface": "Lapis and nickel",
+          "colors": [
+            "#1436fa",
+            "#ffffff",
+            "#92b3ff"
+          ],
+          "params": {
+            "wide": [
+              [
+                944,
+                221,
+                415,
+                11
+              ],
+              [
+                710,
+                299,
+                457,
+                11
+              ],
+              [
+                476,
+                370,
+                471,
+                11
+              ],
+              [
+                482,
+                347,
+                471,
+                11
+              ]
+            ],
+            "phone": [
+              [
+                290,
+                232,
+                237,
+                11
+              ],
+              [
+                202,
+                316,
+                277,
+                11
+              ],
+              [
+                130,
+                423,
+                311,
+                11
+              ],
+              [
+                133,
+                407,
+                311,
+                11
+              ]
+            ]
+          }
+        },
+        {
+          "step": 5,
+          "layout": "Suspend an exploded turntable to the right of the active sleeve title. A fine radial timing scale rises behind it.",
+          "mobile": "Put the title above a split deck, maintain full clearance around the hub.",
+          "gesture": "Drag across the grooves to set the beat. Release to return to normal time.",
+          "transition": "Draw each platter into a tilted spindle with a red pickup.",
+          "left": "Floating layers and visually exaggerated scale.",
+          "right": "A light industrial drawing around a central cylinder.",
+          "type": "Tight 141px song title, fine Mono cue sheet.",
+          "surface": "Cobalt vinyl and signal orange over cool blue",
+          "colors": [
+            "#cbd5fc",
+            "#080f25",
+            "#123bfa"
+          ],
+          "params": {
+            "wide": [
+              [
+                883,
+                380,
+                440,
+                -19
+              ],
+              [
+                845,
+                303,
+                440,
+                -19
+              ],
+              [
+                807,
+                211,
+                440,
+                -19
+              ],
+              [
+                769,
+                100,
+                440,
+                -19
+              ]
+            ],
+            "phone": [
+              [
+                232,
+                416,
+                310,
+                -19
+              ],
+              [
+                205,
+                357,
+                310,
+                -19
+              ],
+              [
+                184,
+                298,
+                310,
+                -19
+              ],
+              [
+                155,
+                216,
+                310,
+                -19
+              ]
+            ]
+          }
+        },
+        {
+          "step": 6,
+          "layout": "Combine the platter on the left with a chrome tonearm, put a black-on-white cue sheet at the right.",
+          "mobile": "Turn the deck into a top panel above the title and controls.",
+          "gesture": "Drag the record and follow the moving needle.",
+          "transition": "Lower the cue arm as the platter finds its bearing.",
+          "left": "Tangible moving objects.",
+          "right": "Fine chrome detail and compact aligned text.",
+          "type": "96px Tight, 18px functional keys.",
+          "surface": "Cream lacquer",
+          "colors": [
+            "#f1eee7",
+            "#181716",
+            "#1b39ea"
+          ],
+          "params": {
+            "wide": [
+              [
+                344,
+                300,
+                666,
+                0
+              ],
+              [
+                344,
+                247,
+                666,
+                0
+              ],
+              [
+                344,
+                234,
+                666,
+                0
+              ],
+              [
+                344,
+                206,
+                666,
+                0
+              ]
+            ],
+            "phone": [
+              [
+                177,
+                223,
+                363,
+                0
+              ],
+              [
+                177,
+                192,
+                363,
+                0
+              ],
+              [
+                177,
+                185,
+                363,
+                0
+              ],
+              [
+                177,
+                169,
+                363,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "step": 7,
+          "layout": "Show three releases with a playable deck centred on the selected sleeve.",
+          "mobile": "Keep the selected sleeve in the centre. Fan the other two to the edges.",
+          "gesture": "Choose a record by pressing its sleeve or title.",
+          "transition": "Move the playing record onto the selected sleeve.",
+          "left": "Rhythm of repeated 3D objects.",
+          "right": "Quiet product gallery.",
+          "type": "52px Inter Tight headline and 30px sleeve titles in landscape. Use 42px and 22px on phones.",
+          "surface": "White and solid-colour card",
+          "colors": [
+            "#fbfbfa",
+            "#101016",
+            "#1934fc"
+          ],
+          "params": {
+            "wide": [
+              [
+                600,
+                382,
+                295,
+                0
+              ],
+              [
+                600,
+                359,
+                295,
+                0
+              ],
+              [
+                600,
+                355,
+                295,
+                0
+              ],
+              [
+                600,
+                343,
+                295,
+                0
+              ]
+            ],
+            "phone": [
+              [
+                195,
+                370,
+                285,
+                0
+              ],
+              [
+                195,
+                347,
+                285,
+                0
+              ],
+              [
+                195,
+                343,
+                285,
+                0
+              ],
+              [
+                195,
+                331,
+                285,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "step": 8,
+          "layout": "A black vinyl macro occupies the left. Place a three-line index on the right like the back of a sleeve.",
+          "mobile": "Crop the vinyl at the top of the poster, ending above y 265. Keep the Tracks heading at y 315 and start the three rows at y 366.",
+          "gesture": "Press a track listing to cue its opening bar.",
+          "transition": "Raise the label to reveal the detail in the grooves.",
+          "left": "Close-up object framing.",
+          "right": "Ruled index with aligned timecodes.",
+          "type": "80px heading and 33px list.",
+          "surface": "Frosted sheet, glossy black polyvinyl",
+          "colors": [
+            "#e2e5e8",
+            "#101015",
+            "#163eff"
+          ],
+          "params": {
+            "wide": [
+              [
+                127,
+                428,
+                1210,
+                -17
+              ],
+              [
+                102,
+                333,
+                1210,
+                -17
+              ],
+              [
+                95,
+                311,
+                1210,
+                -17
+              ],
+              [
+                79,
+                256,
+                1210,
+                -17
+              ]
+            ],
+            "phone": [
+              [
+                160,
+                67,
+                556,
+                -17
+              ],
+              [
+                142,
+                16,
+                556,
+                -17
+              ],
+              [
+                137,
+                4,
+                556,
+                -17
+              ],
+              [
+                128,
+                -25,
+                556,
+                -17
+              ]
+            ]
+          }
+        },
+        {
+          "step": 9,
+          "layout": "Suspend the record behind a stacked imprint with a barcode scrubber at the edge.",
+          "mobile": "Place the imprint across a pearl-grey disc with a horizontal barcode.",
+          "gesture": "Seek from the stripes or the record.",
+          "transition": "Rotate the label to match the tilt of Silencio’s canister.",
+          "left": "Isolated drifting record.",
+          "right": "Poster hierarchy, central stamp and subtle shadow.",
+          "type": "110px uppercase lettering.",
+          "surface": "Pearl white and black type",
+          "colors": [
+            "#f7f7f7",
+            "#080808",
+            "#1035ef"
+          ],
+          "params": {
+            "wide": [
+              [
+                599,
+                360,
+                545,
+                8
+              ],
+              [
+                604,
+                317,
+                545,
+                8
+              ],
+              [
+                605,
+                307,
+                545,
+                8
+              ],
+              [
+                609,
+                283,
+                545,
+                8
+              ]
+            ],
+            "phone": [
+              [
+                193,
+                332,
+                406,
+                8
+              ],
+              [
+                197,
+                300,
+                406,
+                8
+              ],
+              [
+                198,
+                293,
+                406,
+                8
+              ],
+              [
+                201,
+                275,
+                406,
+                8
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "revision": "motif.interactive/1",
+  "digest": "8ad45a42f51b43ab77f036d04cb1a71913a11d98127a7c0d37c14603905bbd80",
+  "sources": [
+    {
+      "id": "lusion",
+      "name": "Lusion",
+      "url": "https://lusion.co/",
+      "img": "./evidence/15.jpg"
+    },
+    {
+      "id": "silencio",
+      "name": "Silencio",
+      "url": "https://silencio.es/",
+      "img": "./evidence/12.jpg"
+    }
+  ],
+  "brief": "Let visitors play, arrange and explore three original tracks on a modular sound system."
+}

@@ -1,0 +1,147 @@
+.edRoot{
+ --ed-film:520ms cubic-bezier(.22,.78,.2,1);
+ position:fixed;inset:0;z-index:13;background:#f8f8f5;color:#181814;outline:none;
+ display:grid;grid-template-rows:auto minmax(0,1fr);font-family:DM,Arial,sans-serif
+}
+.edTop,.edHome,.edActions,.edChannels,.edChannels>div,.edLine,.edHome b,.edEditions,.edPicker label,.edFooter,.edRunning{display:flex;align-items:center}
+.edTop{padding:14px clamp(20px,3vw,56px);background:#fff;border-bottom:1px solid #dededa;justify-content:space-between;gap:clamp(20px,3vw,60px)}
+.edHome,.edActions{flex:none;gap:4px}
+.edRoot button{min-width:0;letter-spacing:-.025em}
+.edHome button,.edActions button,.edLine button{height:39px;min-width:36px;border-radius:22px}
+.edHome button:hover,.edActions button:not(.edDownload):hover,.edLine button:hover,.edResults button:hover,.edEditions button:hover{background:#efefeb}
+.edTop svg,.edPicker svg{width:18px;height:18px;flex:none;stroke-width:1.65}
+.edHome b{font:640 25px/1 InterTight;letter-spacing:-.05em;gap:6px;padding:0 10px 0 16px;border-left:1px solid #dadad6;margin-left:6px}
+.edHome b svg{color:#ef511f;width:25px;height:25px;stroke-width:2}
+.edHome .edCompose{padding:0 14px;color:#555651;border:1px solid #dfdfdb;font-size:14px;height:34px}
+.edActions .edDownload{background:#181814;color:white;padding:0 19px;margin-left:8px;font-size:14px}
+.edDownload:hover{background:#333}
+.edChannels{flex:1;gap:clamp(28px,4vw,70px);max-width:760px}
+.edChannels>div{flex:1;min-width:0;flex-wrap:wrap;justify-content:space-between}
+.edChannels button{height:36px;max-width:calc(100% - 47px)}
+.edChannels button span,.edResults span,.edLine h2,.edLine button:first-child,.edFooter>span,.edRunning>span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.edChannels img,.edChannels button>i,.edResults img,.edResults button>i{height:24px;width:31px;object-fit:cover;flex:none;border-radius:4px}
+.edChannels button svg{width:15px}
+.edChannels output,.edPicker output{font:14px Mono,monospace}
+.edChannels input{cursor:pointer;appearance:none;display:block;width:100%;height:23px;background:linear-gradient(90deg,#161615 var(--fill),#dfdfdb var(--fill)) center / 100% 4px no-repeat}
+.edChannels input::-webkit-slider-thumb{appearance:none;width:19px;height:19px;border:2px solid #fff;background:#ec521f;border-radius:50%}
+.edChannels input::-moz-range-thumb{width:15px;height:15px;border:2px solid white;background:#ec521f;border-radius:50%}
+.edRoot iframe{display:block;border:0;width:100%;height:100%}
+.edRoot :focus-visible{outline:2px solid #eb521b;outline-offset:2px}
+.edRoot .edError{place-self:center}
+.edError button{text-decoration:underline}
+.edPicker{position:fixed;margin:auto;width:min(516px,94vw);max-height:92dvh;background:#fff;color:#181814;border:0;padding:0;border-radius:18px;box-shadow:0 12px 90px #19191520}
+.edPicker[open]:modal::backdrop{background:#211f1940}
+.edPicker>div{padding:20px;display:flex;flex-direction:column;max-height:90dvh}
+.edLine{gap:5px}
+.edLine h2{flex:1;font-size:22px}
+.edLine button[aria-pressed]{font-size:14px;max-width:59%;padding:0 12px}
+.edLine button[aria-pressed=true]{background:#ecece7}
+.edLine button:last-child{margin-left:auto;flex:none}
+.edEditions{gap:8px;margin:13px 0 17px;padding-bottom:20px;border-bottom:1px solid #e0e0dc}
+.edEditions button{min-height:48px;flex:1;border-radius:8px;padding:7px 10px;line-height:1.15;font-size:15px;border:1px solid #ddd;text-align:left;justify-content:flex-start}
+.edEditions button span{font:12px Mono;color:#e95724}
+.edEditions button[aria-pressed=true]{background:#181814;color:#fff;border-color:#181814}
+.edEditions button svg,.edResults svg{margin-left:auto}
+.edPicker label{background:#f6f6f3;border-radius:8px;padding:0 12px;gap:9px;margin:11px 0}
+.edPicker input{width:100%;min-width:0;height:44px;font-size:16px}
+.edResults{overflow:auto;height:min(400px,48dvh);overscroll-behavior:contain}
+.edResults button{display:flex;width:100%;text-align:left;justify-content:flex-start;padding:9px 7px;border-radius:8px;gap:12px;line-height:1.25}
+.edResults img,.edResults button>i{width:52px;height:40px}
+.edResults img+img,.edResults i+img{margin-left:-21px;box-shadow:0 0 0 2px white;transform:translateY(3px)}
+.edResults small{display:block;font-size:13px;color:#686862;margin-top:3px}
+.edResults .edMore{background:#f3f3f0;justify-content:center}
+.edViewer{min-width:0;min-height:0;padding:18px;overflow:hidden}
+.edMeasure{position:relative;height:100%;width:100%}
+.edArt{position:absolute;left:50%;top:50%;border-radius:6px;isolation:isolate;overflow:hidden;box-shadow:0 0 0 1px #1515190d,0 7px 24px #15151905;transition:background-color var(--ed-film),color var(--ed-film);user-select:none}
+.edArt img{-webkit-user-drag:none}
+.edInk,.edOriginal{position:absolute;inset:0}
+.edOriginal{z-index:4;display:grid;place-items:center;opacity:0;visibility:hidden;pointer-events:none;background:#f4f4f1;transition:opacity .37s,visibility 0s .37s}
+.edOriginal.active{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .43s .02s}
+.edOriginal img{width:100%;height:100%;min-height:0;min-width:0;object-fit:contain}
+.edRunning,.edFooter{position:absolute;left:3.6%;right:3.6%;line-height:1;z-index:3}
+.edRunning{top:0;height:55px;justify-content:space-between;font-size:18px;letter-spacing:-.04em}
+.edRunning>span{max-width:43%}
+.edRunning i{position:absolute;left:50%;transform:translateX(-50%);font:13px Mono;letter-spacing:.025em}
+.edInk h1,.edObject,.edContents{position:absolute;transition:left var(--ed-film),top var(--ed-film),width var(--ed-film),height var(--ed-film),font-size var(--ed-film)}
+.edInk h1{display:flex;flex-direction:column;justify-content:center;white-space:nowrap;pointer-events:none;font-kerning:normal;margin:0}
+.edArt .edObject{display:block;cursor:grab;touch-action:none;overflow:hidden;transition:left var(--ed-film),top var(--ed-film),width var(--ed-film),height var(--ed-film)}
+.edObject:active{cursor:grabbing}
+.edObject>svg{display:block;width:100%;height:100%;pointer-events:none}
+.edContents{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px}
+.edContents button{display:block;text-align:left;padding:7px 0;border-bottom:1px solid color-mix(in srgb,currentColor 25%,transparent);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.edContents button[aria-pressed=true],.edContents button:hover{border-color:currentColor}
+.edFooter{bottom:0;height:64px;font-size:17px;gap:6px}
+.edFooter:before{content:'';position:absolute;left:0;right:0;top:0;height:1px;background:currentColor;opacity:.28}
+.edFooter>span{max-width:34%}
+.edFooter>span:nth-of-type(2){font:13px Mono;margin-left:auto;margin-right:12px}
+.edFooter>div{display:flex;position:absolute;left:50%;transform:translateX(-50%)}
+.edFooter>button{width:42px;height:40px;border-radius:50%;border:1px solid currentColor}
+.edFooter button:hover{opacity:.68}
+.edFooter>div button{width:35px;height:40px;padding:0 2px}
+.edFooter i{background:currentColor;width:100%;height:3px;opacity:.28;transition:opacity .2s}
+.edFooter [aria-pressed=true] i{opacity:1}
+.edArt.isPhone .edFooter{height:92px;align-items:flex-end;padding-bottom:13px}
+.edArt.isPhone .edFooter>span:first-child{display:none}
+.edArt.isPhone .edFooter>span:nth-of-type(2){margin:0 auto 0 0;max-width:70%;height:40px;display:flex;align-items:center;font-size:12px}
+.edArt.isPhone .edFooter>div{top:0}
+.edArt.isPhone .edRunning{font-size:15px}
+.edArt.isPhone .edRunning>span{max-width:39%}
+@media(max-width:1040px){
+ .edActions .edDownload span{display:none}
+ .edActions .edDownload{padding:0;width:40px}
+ .edTop{gap:15px;padding:10px 15px}
+ .edActions,.edHome{gap:0}
+ .edHome b{padding:0 8px;margin-left:0}
+ .edHome .edCompose{padding:0 10px}
+ .edChannels{gap:20px}
+}
+@media(max-width:810px){
+ .edTop{flex-wrap:wrap;padding:6px 12px 9px;gap:5px 0}
+ .edChannels{order:3;flex:0 0 100%;max-width:none}
+ .edActions .edDownload{margin-left:2px}
+ .edHome b{font-size:20px;gap:3px}
+ .edHome b svg{width:19px}
+ .edActions button,.edHome button{min-width:32px}
+ .edChannels button{gap:5px;font-size:14px;max-width:calc(100% - 34px)}
+ .edChannels img{width:24px;height:21px}
+ .edChannels output{font-size:12px}
+ .edViewer{padding:8px}
+ .edPicker>div{padding:14px}
+}
+@media(max-width:370px){.edHome b{display:none}.edChannels button>img{display:none}}
+@media(max-height:510px) and (orientation:landscape){.edTop{flex-wrap:nowrap}.edHome b,.edChannels img,.edActions button:nth-child(2){display:none}.edChannels{flex:1;order:0;margin:0 10px}.edViewer{padding:5px}}
+@media(prefers-reduced-motion:reduce){.edRoot *{transition:none!important;animation:none!important}}
+
+
+.edMarks button{position:relative}
+.edMarks b{font:14px Mono}
+.edArt:is([data-index=chapters],[data-index=keys],[data-index=stamps]) .edMarks i{display:none}
+.edArt[data-index=chapters] .edMarks button{font:16px Instrument;opacity:.53}
+.edArt[data-index=chapters] .edMarks button[aria-pressed=true]{opacity:1;border-bottom:1px solid}
+.edArt[data-index=chapters] .edRunning{font:24px Instrument}
+.edArt[data-index=keys] .edMarks,.edArt[data-index=stamps] .edMarks{gap:4px}
+.edArt[data-index=keys] .edMarks button,.edArt[data-index=stamps] .edMarks button{border:1px solid;border-radius:5px;width:34px;height:32px}
+.edArt[data-index=stamps] .edMarks button{border:dashed 1px;border-radius:0}
+.edArt[data-index=stamps] .edMarks button[aria-pressed=true]{transform:rotate(-12deg) translateY(-3px)}
+.edArt:is([data-index=stamps],[data-index=keys]) .edMarks button[aria-pressed=true]{background:var(--ed-text);color:var(--ed-page);border-color:var(--ed-text)}
+.edArt[data-index=ruler] .edMarks i{height:12px;opacity:.52;background:repeating-linear-gradient(90deg,currentColor 0 1px,transparent 1px 7px)}
+.edArt[data-index=ruler] .edMarks [aria-pressed=true] i{opacity:1;height:24px;background:repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 7px)}
+.edArt[data-index=ruler] .edRunning,.edArt[data-index=keys] .edRunning{font:15px Mono;letter-spacing:.015em;text-transform:uppercase}
+.edArt[data-index=dots] .edMarks i,.edArt[data-index=petals] .edMarks i{border-radius:50%;opacity:1;width:13px;height:13px;background:transparent;border:1px solid}
+.edArt[data-index=petals] .edMarks i{border-radius:90% 0;width:14px;height:20px}
+.edArt:is([data-index=petals],[data-index=dots]) .edMarks [aria-pressed=true] i{background:currentColor;transform:scale(1.23)}
+.edArt[data-index=ribbons] .edMarks i{height:19px;transform:skewX(-32deg);background:repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 4px)}
+.edArt:is([data-art=terrain],[data-art=city],[data-art=maze],[data-art=tiles],[data-art=stack]) .edInk:before{content:'';position:absolute;inset:0;pointer-events:none;opacity:.061;background-image:linear-gradient(currentColor 1px,transparent 1px),linear-gradient(90deg,currentColor 1px,transparent 1px);background-size:32px 32px;mask-image:radial-gradient(closest-side,#000 45%,transparent)}
+.edArt:is([data-art=maze],[data-art=tiles]) .edInk:before{background-image:radial-gradient(currentColor 1px,transparent 1.6px);background-size:13px 13px;opacity:.18}
+.edArt:is([data-art=flower],[data-art=press],[data-art=page],[data-art=book],[data-art=holiday],[data-art=clock]) .edInk:before{content:'';position:absolute;inset:0;pointer-events:none;opacity:.13;background-image:url(/editions/press/grain.svg);mix-blend-mode:multiply}
+.edArt:is([data-art=flower],[data-art=clock],[data-art=book],[data-art=holiday]) .edRunning{font:italic 25px Corm}
+.edArt:is([data-art=eclipse],[data-art=tunnel],[data-art=orbit]) .edInk:before{content:'';position:absolute;inset:0;background:radial-gradient(1px 1px at 10% 70%,currentColor,transparent),radial-gradient(1.4px 1.4px at 75% 43%,currentColor,transparent),radial-gradient(1.75px 1.75px at 46% 13%,currentColor,transparent);background-size:113px 127px,197px 133px,205px 187px;opacity:.55;pointer-events:none}
+.edArt[data-art=press] .edRunning{border-bottom:3px double currentColor;font:23px Instrument}
+.edArt[data-art=press] .edFooter:before{border-top:3px double;height:0;opacity:1}
+.edArt[data-art=flower] .edFooter>span:first-child,.edArt[data-art=silk] .edFooter>span:first-child{font:italic 31px Corm}
+.edArt.isPhone .edRunning i{font:12px DM;width:30%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center;text-transform:none}
+.edArt.isPhone .edRunning>span{font-size:14px;max-width:32%}
+.edArt.isPhone:is([data-index=stamps],[data-index=keys]) .edMarks{top:6px}
+.edArt.isPhone .edContents{display:none}
+.edArt.isPhone[data-index=ruler] .edRunning,.edArt.isPhone[data-index=keys] .edRunning{font:14px DM;text-transform:none}
+

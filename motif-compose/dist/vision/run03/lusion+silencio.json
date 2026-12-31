@@ -1,0 +1,23 @@
+[
+"Alloy",
+"Melt test",
+"A product label melts into a chain of liquid silver. Pull the links out into a print of the object’s surface.",
+[
+["rake"],
+["tide"],
+["shutter"]
+],
+"vertical",
+12,
+"Drag to stretch the metal",
+"Drag to turn the reflection",
+[
+["b",550,320,1100,640,"#d3fc22",0],
+["t",550,531,"ALLOY","Block",574,"#161616",-24,"middle",{"a":"1:1:0"}],
+["g",550,320,[["o","i 13 * p + sin 272:285:0 * i 25 * sin q * 117 * +","i 20 * p + cos 133:143:0 * i 17.4 * 307 - 0:0:1 * +","i 19 * sin 26 * 110:89:640 +","i 9 * cos 34 * 103:83:47 +",">#141321 #777 #fff #929292 #15151b #060607 #f9fbff #7e8185 #c9d7e0 #111",{"n":37,"r":"i 13 * p + 1:1:.024 * y 22 * +","s":"#222","sw":1}]],{"r":"-55:-24:0 x 11 * +","z":"1.3:1:1.17 q .3 * +"}],
+["g",550,320,[["b",0,0,326,326,"#d3fc22",0],["t",0,-52,"Ag","Tight",125,"#111",-9,"middle"],["t",0,118,"107.87","Mono",57,"#111",-2,"middle"],["b","i 6 * 131 -",16,"i 13 * 5 % 1 +",63,"#111",0,{"n":45}]],{"z":"0:0:1"}],
+["b",550,26,1100,52,"#19191d",0],
+["t",24,35,"SILENCIO    /    MATERIAL SAMPLES","Mono",20,"#d3fc22",1,"start"],
+["t",1076,35,"47    Ag","Mono",20,"#d3fc22",1,"end"]
+]
+]

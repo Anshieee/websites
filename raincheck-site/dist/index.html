@@ -1,0 +1,653 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="after-hours-base" content="v1.22"><title>After Hours Night Mart Threshold</title>
+<link rel="stylesheet" href="./assets/raincheck-bootstrap-r3.css">
+<style>
+*{box-sizing:border-box;touch-action:none}body{margin:0;background:#101622;color:#fff5df;font:14px system-ui;overflow:hidden;user-select:none}canvas{width:100%;height:100%;position:absolute;inset:0;cursor:grab}canvas:active{cursor:grabbing}button,#hint,#note{background:#10141edd;border:1px solid #ffeaca38;color:inherit;font:500 13px system-ui;padding:11px 16px;border-radius:26px;cursor:pointer}button:hover{background:#494140}header,footer{position:absolute;left:3%;right:3%;display:flex;gap:7px;align-items:center;pointer-events:none}button{pointer-events:auto}header{top:4%}footer{bottom:4%;justify-content:flex-end}#place{margin-right:auto}#loading{position:absolute;inset:0;text-align:center;padding-top:39vh;background:#111522;font:italic 42px Georgia;z-index:3}small{display:block;font:12px system-ui;color:#eebc8a;margin:14px 0;letter-spacing:.08em}
+#action,#note,#hint{position:absolute;left:50%;transform:translateX(-50%);text-align:center;max-width:90%;width:max-content}#action{bottom:10%;background:#ffe1ac;color:#261914}#note{top:17%;pointer-events:none}#hint{bottom:12%;pointer-events:none}#note:empty,#action:empty{display:none}#list button:disabled{opacity:.53;cursor:default}#action:disabled{cursor:wait}
+dialog{max-height:88vh;width:min(420px,93%);border:1px solid #ffeaca3b;background:#151a22f7;color:inherit;border-radius:22px;padding:23px;overflow:auto;touch-action:pan-y}dialog *{touch-action:pan-y}dialog::backdrop{background:#06091588}h1{font:italic 34px Georgia;margin:3px 0}#quit{float:right}#list button{display:block;background:none;border:0;text-align:left;padding:7px 0;color:#f5d7ba}#list button:hover{color:white}p,pre{font:13px/1.5 system-ui;color:#b4b9c5;white-space:pre-wrap;overflow-wrap:anywhere}#stick{position:absolute;left:6%;bottom:7%;width:104px;height:104px;border-radius:100%;border:1px solid #fff7;background:#18223250;display:none}#knob{position:absolute;inset:30px;border-radius:100%;background:#fff9}
+@media(pointer:coarse),(max-width:800px){#stick{display:block}#hint{bottom:29%;font-size:0}#hint:after{content:'Left stick to walk  ·  Drag to look';font-size:12px}button{padding:10px 12px}#action{bottom:24%}footer{bottom:6%}}@media(max-height:500px){#action{bottom:6%}#hint{bottom:22%}}
+#shots button{font-size:12px;margin:6px 3px 0 0;padding:7px 10px}summary{cursor:pointer}</style>
+<body class=inMenu>
+<section id="raincheckBoot" aria-labelledby="raincheckBootTitle">
+<div id="raincheckBootPanel">
+<h1 id="raincheckBootTitle">After <em>Hours</em></h1>
+<div id="raincheckBootTrack" aria-hidden="true"></div>
+<div role="status" aria-live="polite" aria-atomic="true">
+<p id="raincheckBootStatus">Getting Raincheck ready</p>
+<p id="raincheckBootDetail">Loading the game files.</p>
+</div>
+<p id="raincheckBootSlow">This is taking longer than usual. You can retry.</p>
+<button type="button" id="raincheckBootRetry" hidden>Retry loading</button>
+<a id="raincheckBootReload" href="">Reload page</a>
+<noscript><p>Enable JavaScript to run Raincheck.</p></noscript>
+</div>
+</section><style>
+:root{--cream:#fff1d9;--gold:#ffb976}
+#shell{position:fixed;inset:0;background:linear-gradient(90deg,#090e17f7,#111522bb 32%,transparent 78%),linear-gradient(0deg,#080e1b77,transparent 25%);display:flex;flex-direction:column;justify-content:center;padding:6vw;z-index:2;touch-action:pan-y}
+#shell[hidden],body.inMenu header,body.inMenu footer,body.inMenu #stick,body.inMenu #dot,body.inMenu #action,body.inMenu #hint,body.inMenu #note,#hint[hidden],#shell [hidden],#lamp,#journal,#perf{display:none!important}
+#shell h2{font:normal clamp(72px,9.8vw,148px)/.87 Georgia,serif;letter-spacing:-.065em;margin:0 0 5vh;color:var(--cream)}
+#shell em{font-weight:normal;color:var(--gold)}
+#shell nav{display:flex;flex-direction:column;align-items:start;gap:3px}
+#shell button{border:0;background:none;color:#f9ecda;text-align:left;font:normal 17px system-ui;border-radius:2px;padding:10px 0;transition:color .2s,transform .2s}
+#shell button:hover,#shell button:focus-visible{color:var(--gold);transform:translateX(6px)}
+#shell button:first-child{color:var(--gold)}
+#shell button:first-child:before{content:'›';font-size:20px;margin-right:12px}
+#shell #sub{position:absolute;bottom:5vh;color:#ebd9c5;font:13px system-ui;letter-spacing:.05em}
+#options{max-width:415px;padding:22px 26px;max-height:84vh;overflow:auto;touch-action:pan-y;background:#101620f5;border:1px solid #ffffff23;border-radius:14px}
+#options *{touch-action:pan-y}
+#options label{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid #ffffff1a}
+#options select{background:#242936;color:inherit;border:none;border-radius:5px;padding:7px}input{accent-color:var(--gold);max-width:44%}
+#dot{position:absolute;top:50%;left:50%;width:4px;height:4px;border-radius:100%;background:#fff9;box-shadow:0 0 3px #000;transform:translate(-50%,-50%);pointer-events:none}#dot.on{border:1px solid var(--cream);width:11px;height:11px;background:transparent}
+#place,#pause,#action,#note,#hint,#sit,#sprint{background:#101522bc;color:var(--cream);border:1px solid #ffffff2b;backdrop-filter:blur(9px)}
+#hint{bottom:4%;font-size:12px}#action{bottom:15%}#note{top:13%}#pause{font-size:15px}
+#stick,#sprint{display:none}#stick{width:104px;height:104px;border:1px solid #fff5;position:absolute;left:5vw;bottom:6%;border-radius:50%;background:#0b13244a}#knob{position:relative;inset:auto;width:40px;height:40px;background:#fff9;border-radius:50%;margin:32px}
+@media(pointer:coarse),(max-width:800px){#stick,#sprint{display:block}#hint{font-size:0;bottom:28%}#hint:after{content:'Stick to walk   ·   Swipe to look'}#action{bottom:21%}#shell{background:linear-gradient(90deg,#0a101de8,transparent)}}
+@media(max-height:520px){#shell h2{font-size:50px;margin:0 0 10px}#shell button{padding:6px 0}#sub{right:4%}}
+.touchGuide{display:none}
+@media(pointer:coarse){.keyGuide,label:has(#lock){display:none!important}.touchGuide{display:block}}
+
+/* Raincheck front desk: opaque controls, live room as the backdrop. */
+:root{--rc-ink:#f8ecda;--rc-muted:#c3cbd4;--rc-amber:#ffd1a0;--rc-stroke:#ffffff31;--rc-dark:#101923;color-scheme:dark}
+body.inMenu{touch-action:auto}
+#shell{isolation:isolate;overflow:auto;overscroll-behavior:contain;display:flex;justify-content:flex-start;align-items:flex-start;padding:max(26px,env(safe-area-inset-top)) max(4.5vw,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(6vw,env(safe-area-inset-left));touch-action:pan-y pinch-zoom;background:linear-gradient(90deg,#091019fa 0%,#0b131ee8 29%,#0c14204d 60%,#08111d0d 100%),linear-gradient(0deg,#070e1ba8,transparent 48%)}
+#shell *,#loading,#raincheckBoot{touch-action:pan-y pinch-zoom}
+#home,#options{margin-block:auto;flex:0 0 auto}
+#home{width:min(100%,430px);padding:14px 0;min-width:0}
+#shell #wordmark{font:normal clamp(62px,8vw,120px)/.85 Georgia,"Times New Roman",serif;letter-spacing:-.074em;margin:0;color:var(--rc-ink);text-wrap:balance;text-shadow:0 5px 36px #000b}
+#shell #wordmark em{color:var(--rc-amber)}
+#home .rc-intro{font-size:clamp(14px,1.15vw,17px);line-height:1.55;color:#e3d9ce;max-width:30ch;margin:20px 0 23px}
+#home:has(#reset:not([hidden])) .rc-intro{display:none}
+#home:has(#reset:not([hidden])) nav{margin-top:25px}
+#shell nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:min(100%,382px);margin:0}
+#shell nav button,#shell #back{display:flex;align-items:center;justify-content:flex-start;gap:12px;text-align:left;padding:11px 14px;min-height:43px;line-height:1.25;font-size:14px;font-weight:650;border:1px solid var(--rc-stroke);border-radius:10px;background:#17222ae8;color:var(--rc-ink);transition:background-color .15s ease,border-color .15s ease}
+#shell nav button:first-child::before,#shell nav button::before,#shell #back::before{content:none}
+#shell nav button:hover,#shell #back:hover{transform:none;color:var(--rc-ink);background:#22343d;border-color:#ffd1a099}
+#shell button:focus-visible,#menu button:focus-visible,#menu summary:focus-visible,#options input:focus-visible,#options select:focus-visible,#raincheckBootRetry:focus-visible{outline:2px solid #ffd1a0;outline-offset:3px;transform:none}
+#shell nav button:disabled{opacity:.56;cursor:wait}
+#shell nav #play,#shell nav #continueVisit{grid-column:1/-1;min-height:49px;border-color:#ffe2bf;background:#ffd1a0;color:#22150f;font-size:16px;font-weight:750;justify-content:space-between;box-shadow:0 8px 28px #0004}
+#shell nav #play::after,#shell nav #continueVisit::after{content:"";width:7px;height:7px;flex:0 0 auto;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg);margin-inline-end:3px}
+#shell nav #play:hover,#shell nav #continueVisit:hover{background:#ffe0bd;color:#22150f}
+#shell nav #continueVisit:not([hidden])+#play{border-color:#ffffff39;background:#17222ae8;color:var(--rc-ink);font-size:14px;font-weight:650;box-shadow:none}
+#shell nav #continueVisit:not([hidden])+#play:hover{background:#22343d;color:var(--rc-ink)}
+#shell #sub{position:static;margin-top:22px;min-height:23px;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px;max-width:382px;color:#cfdae3;font:600 12px/1.4 system-ui,sans-serif;letter-spacing:.035em;border-top:1px solid #ffffff29;padding-top:11px}
+#shell #clock{color:var(--rc-amber);font-variant-numeric:tabular-nums}
+#shell #options{width:min(100%,760px);max-width:none;max-height:none;overflow:visible;background:#0e1821f7;color:var(--rc-ink);border:1px solid #fff3;border-radius:20px;padding:clamp(13px,2.5vw,27px);box-shadow:0 22px 85px #000a;align-self:center}
+.rc-settings-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+#options h1{font:normal clamp(34px,5vw,45px)/1 Georgia,"Times New Roman",serif;letter-spacing:-.035em;margin:0;color:var(--rc-ink)}
+#options .rc-settings-description{font-size:13px;line-height:1.45;color:var(--rc-muted);margin:7px 0 0}
+#shell #back{white-space:nowrap;align-self:flex-start;background:#192631}
+.rc-settings-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:12px}
+.rc-group{min-width:0;margin:0;padding:4px 14px 9px;background:#19242dcc;border:1px solid #ffffff28;border-radius:12px}
+.rc-group legend{font-size:14px;font-weight:750;letter-spacing:.018em;padding:0 6px;color:var(--rc-amber)}
+#options .rc-group label{display:flex;min-height:43px;justify-content:space-between;align-items:center;gap:12px;padding:7px 0;color:var(--rc-ink);border-bottom:1px solid #ffffff1e;font-size:13px;line-height:1.28}
+#options .rc-group label:last-child{border-bottom:0}
+#options .rc-group select{min-height:35px;min-width:5.6rem;padding:4px 8px;border:1px solid #ffffff32;background:#101923;color:var(--rc-ink);border-radius:6px}
+#options .rc-group input{max-width:52%;accent-color:#ffd1a0}
+#options input[type="range"]{min-width:72px;inline-size:44%;height:25px}
+#options input[type="checkbox"]{width:19px;height:19px;flex:0 0 auto;margin:0 4px}
+.rc-guide{font-size:12px;line-height:1.6;color:#d1dbe4;padding:11px 14px;border:1px solid #fff2;border-radius:12px;align-self:stretch;background:#0a141c}
+.rc-guide strong{font-size:13px;color:var(--rc-amber);font-weight:750}
+.rc-guide p{margin:5px 0 0}
+.rc-guide kbd{font:600 11px system-ui,sans-serif;color:#fff0d9;padding:1px 4px;border:1px solid #fff3;border-radius:4px;white-space:nowrap;background:#1b2831}
+#loading:not([hidden]),#raincheckBoot:not([hidden]){position:fixed;inset:0;width:100%;min-height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:28px;overflow:auto;z-index:5;text-align:center;box-sizing:border-box;background:radial-gradient(ellipse at 50% 24%,#26384a 0%,#141e2b 40%,#0b121c 78%),#0b121c;color:var(--rc-ink);font:normal clamp(40px,8vw,84px)/.95 Georgia,"Times New Roman",serif;letter-spacing:-.055em;isolation:isolate;user-select:text}
+#loading[hidden],#raincheckBoot[hidden]{display:none!important}
+#loading::before,#raincheckBoot::before{content:"";width:46px;height:12px;margin-bottom:28px;opacity:.9;background:repeating-linear-gradient(115deg,transparent 0 5px,#ffd1a0 5px 7px,transparent 7px 10px);mask-image:linear-gradient(90deg,transparent,#000 20% 80%,transparent)}
+#raincheckBootTitle{margin:0;font:inherit;color:var(--rc-ink);letter-spacing:inherit}
+#loading #status,#raincheckBootStatus{max-width:min(60ch,100%);margin:22px 0 0;color:#e4d5c4;font:500 clamp(14px,2vw,16px)/1.55 system-ui,sans-serif;letter-spacing:.012em;overflow-wrap:anywhere}
+#raincheckBootRetry{margin-top:20px;padding:10px 17px;min-height:42px;border:1px solid #ffd1a0;border-radius:9px;background:#ffd1a0;color:#22150f;font:700 14px system-ui,sans-serif}
+@media(max-width:690px){
+ #shell{padding:max(18px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left));background:linear-gradient(90deg,#09111af7,#101a25d9 53%,#10203064),linear-gradient(0deg,#060e19b0,transparent 67%)}
+ #home{width:min(100%,382px);margin-inline:auto}
+ #shell #options{max-width:470px}
+ .rc-settings-grid{grid-template-columns:minmax(0,1fr)}
+ .rc-settings-top{margin-bottom:15px}
+}
+@media(max-height:480px){
+ #shell #wordmark{font-size:clamp(42px,7vw,76px)}
+ #home .rc-intro{margin:11px 0 13px}
+ #home:has(#reset:not([hidden])) nav{margin-top:17px}
+ #shell nav button{min-height:40px;padding-block:8px}
+ #shell #sub{margin-top:13px}
+}
+@media(prefers-reduced-motion:reduce){#shell button{transition:none!important}}
+</style>
+<div id=dot></div><div id=shell><section id=home aria-labelledby="wordmark"><h2 id=wordmark>After<br><em>Hours</em></h2><p class="rc-intro">Rain outside. Somewhere to come back to.</p><nav aria-label="Game menu">
+<button id=continueVisit type=button hidden></button><button id=play>Enter Raincheck</button><button id=map>Floors & memories</button><button id=settings>Settings</button><button id=reset>Return to entrance</button><button id=title>Title screen</button>
+</nav><div id=sub>47F　 /　 Tokyo　 ·　 <span id=clock aria-label="Tokyo local time"></span></div></section>
+<section id=options hidden aria-labelledby="raincheckSettingsHeading">
+<div class="rc-settings-top"><div><h1 id="raincheckSettingsHeading">Settings</h1><p class="rc-settings-description">Make the room feel right for you.</p></div><button id=back type=button>← Back</button></div>
+<div class="rc-settings-grid">
+<fieldset class="rc-group"><legend>Graphics</legend>
+<label>Quality<select id=quality><option>Ultra</option><option>Auto</option><option>Eco</option></select></label>
+<label>Field of view<select id=fov><option>72</option><option>80</option><option>87</option><option>95</option></select></label>
+<label>FPS counter<input type=checkbox id=fps></label></fieldset>
+<fieldset class="rc-group"><legend>Controls</legend>
+<label>Look sensitivity<input type=range id=sens min=10 max=200></label>
+<label>Camera motion<input type=range id=motion min=0 max=100></label>
+<label>Capture cursor<input type=checkbox id=lock></label></fieldset>
+<fieldset class="rc-group"><legend>Audio</legend>
+<label>Sound<input type=checkbox id=sound></label>
+<label>Volume<input type=range id=volume min=0 max=100></label>
+<label>Piano score<input type=checkbox id=piano></label></fieldset>
+<div class="rc-guide"><strong>How to play</strong>
+<p class=touchGuide>Use the stick to walk, swipe to look, and tap prompts to interact. Tap the floor name to open the map.</p>
+<p class=keyGuide><kbd>WASD</kbd> walk · <kbd>Shift</kbd> run<br><kbd>E</kbd> interact · <kbd>F</kbd> sit or stand<br><kbd>L</kbd> lamps · <kbd>P</kbd> cameras · <kbd>M</kbd> floors<br><kbd>R</kbd> reset · <kbd>Esc</kbd> pause</p>
+</div></div></section></div><span id=meter style="position:absolute;bottom:12px;left:16px"></span>
+<canvas id=world></canvas>
+<header><button id=place>Raincheck</button><button id=lamp aria-label="Toggle lighting">☀</button><button id=journal></button><button id=views type=button title="Camera views (P)" aria-label="Camera views">Views</button><button id=pause type=button aria-label="Pause game">Ⅱ</button></header>
+<footer><button id=sprint>Run</button><button id=sit>Sit</button><button id=audio type=button aria-pressed="false">Sound off</button><button id=perf>Ultra</button></footer>
+<div id=stick><div id=knob></div></div><div id=hint>WASD to walk　·　Shift to run　·　E to interact　·　Esc to pause　·　M for floors　·　P for camera views</div><div id=note role=status></div><button id=action></button>
+<dialog id=menu aria-label="Floors and memories"><button id=quit type=button aria-label="Close floor menu">✕</button><h1>After Hours</h1><small>Choose a floor</small><button id=go0>Raincheck</button> <button id=go1>Night Mart</button> <button id=go2>High Tide</button>
+<details id=viewPicker style="margin:16px 0"><summary>Camera views · P</summary><div id=shots></div></details><small>Memories　/　Discover by exploring</small><div id=list></div><p>Walk with WASD or the stick. Move the mouse or swipe to look. Use E or tap the prompt. Press R to reset your view. Auto adjusts resolution as you move. Adjust quality in Settings. Press P to cycle camera views, or choose Views. Press E to return to where you were.</p><details><summary>Credits and licenses</summary><pre>Poly Haven   /   CC0
+
+https://polyhaven.com/a/mid_century_lounge_chair
+https://polyhaven.com/a/modern_arm_chair_01
+https://polyhaven.com/a/potted_plant_01
+https://polyhaven.com/a/potted_plant_02
+https://polyhaven.com/a/potted_plant_04
+https://polyhaven.com/a/throw_pillows_01
+https://polyhaven.com/a/portable_cassette_player
+https://polyhaven.com/a/vintage_radio_transceiver
+https://polyhaven.com/a/desk_lamp_arm_01
+https://polyhaven.com/a/alarm_clock_01
+https://polyhaven.com/a/SchoolChair_01
+https://polyhaven.com/a/oak_veneer_01
+https://polyhaven.com/a/concrete_wall_004
+https://polyhaven.com/a/wood_floor
+https://polyhaven.com/a/brown_leather
+https://polyhaven.com/a/asphalt_02
+https://polyhaven.com/a/pavement_03
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+
+Signage uses Noto Sans CJK Bold. See the included OFL notice.
+After Hours original signs, posters and existing generated record art.
+No reference clips are included.
+
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: noto-cjk
+Upstream-Contact: https://github.com/notofonts/noto-cjk/issues
+Source: https://github.com/notofonts/noto-cjk
+Files-Excluded:
+ .gitattributes
+ .gitignore
+ Sans/Mono/NotoSansMonoCJKhk-Bold.otf
+ Sans/Mono/NotoSansMonoCJKhk-Regular.otf
+ Sans/Mono/NotoSansMonoCJKjp-Bold.otf
+ Sans/Mono/NotoSansMonoCJKjp-Regular.otf
+ Sans/Mono/NotoSansMonoCJKkr-Bold.otf
+ Sans/Mono/NotoSansMonoCJKkr-Regular.otf
+ Sans/Mono/NotoSansMonoCJKsc-Bold.otf
+ Sans/Mono/NotoSansMonoCJKsc-Regular.otf
+ Sans/Mono/NotoSansMonoCJKtc-Bold.otf
+ Sans/Mono/NotoSansMonoCJKtc-Regular.otf
+ Sans/OTF/Japanese/NotoSansCJKjp-Black.otf
+ Sans/OTF/Japanese/NotoSansCJKjp-Bold.otf
+ Sans/OTF/Japanese/NotoSansCJKjp-DemiLight.otf
+ Sans/OTF/Japanese/NotoSansCJKjp-Light.otf
+ Sans/OTF/Japanese/NotoSansCJKjp-Medium.otf
+ Sans/OTF/Japanese/NotoSansCJKjp-Regular.otf
+ Sans/OTF/Japanese/NotoSansCJKjp-Thin.otf
+ Sans/OTF/Korean/NotoSansCJKkr-Black.otf
+ Sans/OTF/Korean/NotoSansCJKkr-Bold.otf
+ Sans/OTF/Korean/NotoSansCJKkr-DemiLight.otf
+ Sans/OTF/Korean/NotoSansCJKkr-Light.otf
+ Sans/OTF/Korean/NotoSansCJKkr-Medium.otf
+ Sans/OTF/Korean/NotoSansCJKkr-Regular.otf
+ Sans/OTF/Korean/NotoSansCJKkr-Thin.otf
+ Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Black.otf
+ Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Bold.otf
+ Sans/OTF/SimplifiedChinese/NotoSansCJKsc-DemiLight.otf
+ Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Light.otf
+ Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Medium.otf
+ Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Regular.otf
+ Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Thin.otf
+ Sans/OTF/TraditionalChinese/NotoSansCJKtc-Black.otf
+ Sans/OTF/TraditionalChinese/NotoSansCJKtc-Bold.otf
+ Sans/OTF/TraditionalChinese/NotoSansCJKtc-DemiLight.otf
+ Sans/OTF/TraditionalChinese/NotoSansCJKtc-Light.otf
+ Sans/OTF/TraditionalChinese/NotoSansCJKtc-Medium.otf
+ Sans/OTF/TraditionalChinese/NotoSansCJKtc-Regular.otf
+ Sans/OTF/TraditionalChinese/NotoSansCJKtc-Thin.otf
+ Sans/OTF/TraditionalChineseHK/NotoSansCJKhk-Black.otf
+ Sans/OTF/TraditionalChineseHK/NotoSansCJKhk-Bold.otf
+ Sans/OTF/TraditionalChineseHK/NotoSansCJKhk-DemiLight.otf
+ Sans/OTF/TraditionalChineseHK/NotoSansCJKhk-Light.otf
+ Sans/OTF/TraditionalChineseHK/NotoSansCJKhk-Medium.otf
+ Sans/OTF/TraditionalChineseHK/NotoSansCJKhk-Regular.otf
+ Sans/OTF/TraditionalChineseHK/NotoSansCJKhk-Thin.otf
+ Sans/SubsetOTF/HK/NotoSansHK-Black.otf
+ Sans/SubsetOTF/HK/NotoSansHK-Bold.otf
+ Sans/SubsetOTF/HK/NotoSansHK-DemiLight.otf
+ Sans/SubsetOTF/HK/NotoSansHK-Light.otf
+ Sans/SubsetOTF/HK/NotoSansHK-Medium.otf
+ Sans/SubsetOTF/HK/NotoSansHK-Regular.otf
+ Sans/SubsetOTF/HK/NotoSansHK-Thin.otf
+ Sans/SubsetOTF/JP/NotoSansJP-Black.otf
+ Sans/SubsetOTF/JP/NotoSansJP-Bold.otf
+ Sans/SubsetOTF/JP/NotoSansJP-DemiLight.otf
+ Sans/SubsetOTF/JP/NotoSansJP-Light.otf
+ Sans/SubsetOTF/JP/NotoSansJP-Medium.otf
+ Sans/SubsetOTF/JP/NotoSansJP-Regular.otf
+ Sans/SubsetOTF/JP/NotoSansJP-Thin.otf
+ Sans/SubsetOTF/KR/NotoSansKR-Black.otf
+ Sans/SubsetOTF/KR/NotoSansKR-Bold.otf
+ Sans/SubsetOTF/KR/NotoSansKR-DemiLight.otf
+ Sans/SubsetOTF/KR/NotoSansKR-Light.otf
+ Sans/SubsetOTF/KR/NotoSansKR-Medium.otf
+ Sans/SubsetOTF/KR/NotoSansKR-Regular.otf
+ Sans/SubsetOTF/KR/NotoSansKR-Thin.otf
+ Sans/SubsetOTF/SC/NotoSansSC-Black.otf
+ Sans/SubsetOTF/SC/NotoSansSC-Bold.otf
+ Sans/SubsetOTF/SC/NotoSansSC-DemiLight.otf
+ Sans/SubsetOTF/SC/NotoSansSC-Light.otf
+ Sans/SubsetOTF/SC/NotoSansSC-Medium.otf
+ Sans/SubsetOTF/SC/NotoSansSC-Regular.otf
+ Sans/SubsetOTF/SC/NotoSansSC-Thin.otf
+ Sans/SubsetOTF/TC/NotoSansTC-Black.otf
+ Sans/SubsetOTF/TC/NotoSansTC-Bold.otf
+ Sans/SubsetOTF/TC/NotoSansTC-DemiLight.otf
+ Sans/SubsetOTF/TC/NotoSansTC-Light.otf
+ Sans/SubsetOTF/TC/NotoSansTC-Medium.otf
+ Sans/SubsetOTF/TC/NotoSansTC-Regular.otf
+ Sans/SubsetOTF/TC/NotoSansTC-Thin.otf
+ Sans/SuperOTC/NotoSansCJK.ttc.zip
+ Sans/Variable/OTC/NotoSansCJK-VF.ttf.ttc
+ Sans/Variable/OTC/NotoSansMonoCJK-VF.ttf.ttc
+ Sans/Variable/OTF/Mono/NotoSansMonoCJKhk-VF.otf
+ Sans/Variable/OTF/Mono/NotoSansMonoCJKjp-VF.otf
+ Sans/Variable/OTF/Mono/NotoSansMonoCJKkr-VF.otf
+ Sans/Variable/OTF/Mono/NotoSansMonoCJKsc-VF.otf
+ Sans/Variable/OTF/Mono/NotoSansMonoCJKtc-VF.otf
+ Sans/Variable/OTF/NotoSansCJKhk-VF.otf
+ Sans/Variable/OTF/NotoSansCJKjp-VF.otf
+ Sans/Variable/OTF/NotoSansCJKkr-VF.otf
+ Sans/Variable/OTF/NotoSansCJKsc-VF.otf
+ Sans/Variable/OTF/NotoSansCJKtc-VF.otf
+ Sans/Variable/OTF/Subset/NotoSansHK-VF.otf
+ Sans/Variable/OTF/Subset/NotoSansJP-VF.otf
+ Sans/Variable/OTF/Subset/NotoSansKR-VF.otf
+ Sans/Variable/OTF/Subset/NotoSansSC-VF.otf
+ Sans/Variable/OTF/Subset/NotoSansTC-VF.otf
+ Sans/Variable/TTF/Mono/NotoSansMonoCJKhk-VF.ttf
+ Sans/Variable/TTF/Mono/NotoSansMonoCJKjp-VF.ttf
+ Sans/Variable/TTF/Mono/NotoSansMonoCJKkr-VF.ttf
+ Sans/Variable/TTF/Mono/NotoSansMonoCJKsc-VF.ttf
+ Sans/Variable/TTF/Mono/NotoSansMonoCJKtc-VF.ttf
+ Sans/Variable/TTF/NotoSansCJKhk-VF.ttf
+ Sans/Variable/TTF/NotoSansCJKjp-VF.ttf
+ Sans/Variable/TTF/NotoSansCJKkr-VF.ttf
+ Sans/Variable/TTF/NotoSansCJKsc-VF.ttf
+ Sans/Variable/TTF/NotoSansCJKtc-VF.ttf
+ Sans/Variable/TTF/Subset/NotoSansHK-VF.ttf
+ Sans/Variable/TTF/Subset/NotoSansJP-VF.ttf
+ Sans/Variable/TTF/Subset/NotoSansKR-VF.ttf
+ Sans/Variable/TTF/Subset/NotoSansSC-VF.ttf
+ Sans/Variable/TTF/Subset/NotoSansTC-VF.ttf
+ Serif/OTF/Japanese/NotoSerifCJKjp-Black.otf
+ Serif/OTF/Japanese/NotoSerifCJKjp-Bold.otf
+ Serif/OTF/Japanese/NotoSerifCJKjp-ExtraLight.otf
+ Serif/OTF/Japanese/NotoSerifCJKjp-Light.otf
+ Serif/OTF/Japanese/NotoSerifCJKjp-Medium.otf
+ Serif/OTF/Japanese/NotoSerifCJKjp-Regular.otf
+ Serif/OTF/Japanese/NotoSerifCJKjp-SemiBold.otf
+ Serif/OTF/Korean/NotoSerifCJKkr-Black.otf
+ Serif/OTF/Korean/NotoSerifCJKkr-Bold.otf
+ Serif/OTF/Korean/NotoSerifCJKkr-ExtraLight.otf
+ Serif/OTF/Korean/NotoSerifCJKkr-Light.otf
+ Serif/OTF/Korean/NotoSerifCJKkr-Medium.otf
+ Serif/OTF/Korean/NotoSerifCJKkr-Regular.otf
+ Serif/OTF/Korean/NotoSerifCJKkr-SemiBold.otf
+ Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-Black.otf
+ Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-Bold.otf
+ Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-ExtraLight.otf
+ Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-Light.otf
+ Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-Medium.otf
+ Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-Regular.otf
+ Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-SemiBold.otf
+ Serif/OTF/TraditionalChinese/NotoSerifCJKtc-Black.otf
+ Serif/OTF/TraditionalChinese/NotoSerifCJKtc-Bold.otf
+ Serif/OTF/TraditionalChinese/NotoSerifCJKtc-ExtraLight.otf
+ Serif/OTF/TraditionalChinese/NotoSerifCJKtc-Light.otf
+ Serif/OTF/TraditionalChinese/NotoSerifCJKtc-Medium.otf
+ Serif/OTF/TraditionalChinese/NotoSerifCJKtc-Regular.otf
+ Serif/OTF/TraditionalChinese/NotoSerifCJKtc-SemiBold.otf
+ Serif/OTF/TraditionalChineseHK/NotoSerifCJKhk-Black.otf
+ Serif/OTF/TraditionalChineseHK/NotoSerifCJKhk-Bold.otf
+ Serif/OTF/TraditionalChineseHK/NotoSerifCJKhk-ExtraLight.otf
+ Serif/OTF/TraditionalChineseHK/NotoSerifCJKhk-Light.otf
+ Serif/OTF/TraditionalChineseHK/NotoSerifCJKhk-Medium.otf
+ Serif/OTF/TraditionalChineseHK/NotoSerifCJKhk-Regular.otf
+ Serif/OTF/TraditionalChineseHK/NotoSerifCJKhk-SemiBold.otf
+ Serif/SubsetOTF/HK/NotoSerifHK-Black.otf
+ Serif/SubsetOTF/HK/NotoSerifHK-Bold.otf
+ Serif/SubsetOTF/HK/NotoSerifHK-ExtraLight.otf
+ Serif/SubsetOTF/HK/NotoSerifHK-Light.otf
+ Serif/SubsetOTF/HK/NotoSerifHK-Medium.otf
+ Serif/SubsetOTF/HK/NotoSerifHK-Regular.otf
+ Serif/SubsetOTF/HK/NotoSerifHK-SemiBold.otf
+ Serif/SubsetOTF/JP/NotoSerifJP-Black.otf
+ Serif/SubsetOTF/JP/NotoSerifJP-Bold.otf
+ Serif/SubsetOTF/JP/NotoSerifJP-ExtraLight.otf
+ Serif/SubsetOTF/JP/NotoSerifJP-Light.otf
+ Serif/SubsetOTF/JP/NotoSerifJP-Medium.otf
+ Serif/SubsetOTF/JP/NotoSerifJP-Regular.otf
+ Serif/SubsetOTF/JP/NotoSerifJP-SemiBold.otf
+ Serif/SubsetOTF/KR/NotoSerifKR-Black.otf
+ Serif/SubsetOTF/KR/NotoSerifKR-Bold.otf
+ Serif/SubsetOTF/KR/NotoSerifKR-ExtraLight.otf
+ Serif/SubsetOTF/KR/NotoSerifKR-Light.otf
+ Serif/SubsetOTF/KR/NotoSerifKR-Medium.otf
+ Serif/SubsetOTF/KR/NotoSerifKR-Regular.otf
+ Serif/SubsetOTF/KR/NotoSerifKR-SemiBold.otf
+ Serif/SubsetOTF/SC/NotoSerifSC-Black.otf
+ Serif/SubsetOTF/SC/NotoSerifSC-Bold.otf
+ Serif/SubsetOTF/SC/NotoSerifSC-ExtraLight.otf
+ Serif/SubsetOTF/SC/NotoSerifSC-Light.otf
+ Serif/SubsetOTF/SC/NotoSerifSC-Medium.otf
+ Serif/SubsetOTF/SC/NotoSerifSC-Regular.otf
+ Serif/SubsetOTF/SC/NotoSerifSC-SemiBold.otf
+ Serif/SubsetOTF/TC/NotoSerifTC-Black.otf
+ Serif/SubsetOTF/TC/NotoSerifTC-Bold.otf
+ Serif/SubsetOTF/TC/NotoSerifTC-ExtraLight.otf
+ Serif/SubsetOTF/TC/NotoSerifTC-Light.otf
+ Serif/SubsetOTF/TC/NotoSerifTC-Medium.otf
+ Serif/SubsetOTF/TC/NotoSerifTC-Regular.otf
+ Serif/SubsetOTF/TC/NotoSerifTC-SemiBold.otf
+ Serif/Variable/OTC/NotoSerifCJK-VF.ttf.ttc
+ Serif/Variable/OTF/NotoSerifCJKhk-VF.otf
+ Serif/Variable/OTF/NotoSerifCJKjp-VF.otf
+ Serif/Variable/OTF/NotoSerifCJKkr-VF.otf
+ Serif/Variable/OTF/NotoSerifCJKsc-VF.otf
+ Serif/Variable/OTF/NotoSerifCJKtc-VF.otf
+ Serif/Variable/OTF/Subset/NotoSerifHK-VF.otf
+ Serif/Variable/OTF/Subset/NotoSerifJP-VF.otf
+ Serif/Variable/OTF/Subset/NotoSerifKR-VF.otf
+ Serif/Variable/OTF/Subset/NotoSerifSC-VF.otf
+ Serif/Variable/OTF/Subset/NotoSerifTC-VF.otf
+ Serif/Variable/TTF/NotoSerifCJKhk-VF.ttf
+ Serif/Variable/TTF/NotoSerifCJKjp-VF.ttf
+ Serif/Variable/TTF/NotoSerifCJKkr-VF.ttf
+ Serif/Variable/TTF/NotoSerifCJKsc-VF.ttf
+ Serif/Variable/TTF/NotoSerifCJKtc-VF.ttf
+ Serif/Variable/TTF/Subset/NotoSerifHK-VF.ttf
+ Serif/Variable/TTF/Subset/NotoSerifJP-VF.ttf
+ Serif/Variable/TTF/Subset/NotoSerifKR-VF.ttf
+ Serif/Variable/TTF/Subset/NotoSerifSC-VF.ttf
+ Serif/Variable/TTF/Subset/NotoSerifTC-VF.ttf
+
+Files: *
+Copyright: 2010-2012, Google Corporation
+License: SIL-1.1
+
+Files: debian/*
+Copyright: 2013, Vasudev Kamath &lt;kamathvasudev@gmail.com&gt;
+           2013-2015, Jonas Smedegaard &lt;dr@jones.dk&gt;
+           2015-2022, ChangZhuo Chen (陳昌倬) &lt;czchen@debian.org&gt;
+License: GPL-3+
+
+License: SIL-1.1
+ -----------------------------------------------------------
+ SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+ -----------------------------------------------------------
+ .
+ PREAMBLE
+ .
+ The goals of the Open Font License (OFL) are to stimulate worldwide
+ development of collaborative font projects, to support the font
+ creation efforts of academic and linguistic communities, and to provide
+ a free and open framework in which fonts may be shared and improved in
+ partnership with others.
+ .
+ The OFL allows the licensed fonts to be used, studied, modified and
+ redistributed freely as long as they are not sold by themselves. The
+ fonts, including any derivative works, can be bundled, embedded,
+ redistributed and/or sold with any software provided that any reserved
+ names are not used by derivative works. The fonts and derivatives,
+ however, cannot be released under any other type of license. The
+ requirement for fonts to remain under this license does not apply to
+ any document created using the fonts or their derivatives.
+ .
+ DEFINITIONS
+ .
+ &quot;Font Software&quot; refers to the set of files released by the Copyright
+ Holder(s) under this license and clearly marked as such. This may
+ include source files, build scripts and documentation.
+ .
+ &quot;Reserved Font Name&quot; refers to any names specified as such after the
+ copyright statement(s).
+ .
+ &quot;Original Version&quot; refers to the collection of Font Software components
+ as distributed by the Copyright Holder(s).
+ .
+ &quot;Modified Version&quot; refers to any derivative made by adding to,
+ deleting, or substituting -- in part or in whole -- any of the
+ components of the Original Version, by changing formats or by porting
+ the Font Software to a new environment.
+ .
+ &quot;Author&quot; refers to any designer, engineer, programmer, technical writer
+ or other person who contributed to the Font Software.
+ .
+ PERMISSION &amp; CONDITIONS
+ .
+ Permission is hereby granted, free of charge, to any person obtaining a
+ copy of the Font Software, to use, study, copy, merge, embed, modify,
+ redistribute, and sell modified and unmodified copies of the Font
+ Software, subject to the following conditions:
+ .
+ 1) Neither the Font Software nor any of its individual components, in
+ Original or Modified Versions, may be sold by itself.
+ .
+ 2) Original or Modified Versions of the Font Software may be bundled,
+ redistributed and/or sold with any software, provided that each copy
+ contains the above copyright notice and this license. These can be
+ included either as stand-alone text files, human-readable headers or
+ in the appropriate machine-readable metadata fields within text or
+ binary files as long as those fields can be easily viewed by the user.
+ .
+ 3) No Modified Version of the Font Software may use the Reserved Font
+ Name(s) unless explicit written permission is granted by the
+ corresponding Copyright Holder. This restriction only applies to the
+ primary font name as presented to the users.
+ .
+ 4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+ Software shall not be used to promote, endorse or advertise any
+ Modified Version, except to acknowledge the contribution(s) of the
+ Copyright Holder(s) and the Author(s) or with their explicit written
+ permission.
+ .
+ 5) The Font Software, modified or unmodified, in part or in whole, must
+ be distributed entirely under this license, and must not be distributed
+ under any other license. The requirement for fonts to remain under this
+ license does not apply to any document created using the Font Software.
+ .
+ TERMINATION
+ .
+ This license becomes null and void if any of the above conditions are
+ not met.
+ .
+ DISCLAIMER
+ .
+ THE FONT SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+ OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+ COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+ OTHER DEALINGS IN THE FONT SOFTWARE.
+
+License: GPL-3+
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, either version 3 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU General
+ Public License version 3 can be found in &quot;/usr/share/common-licenses/GPL-3&quot;.
+
+
+Tokyo backdrop. Kakidai, 2019 Tokyo Tower at night 01.
+https://commons.wikimedia.org/wiki/File:2019_Tokyo_Tower_at_night_01.jpg
+Resized, recompressed, cylindrical projection, extended sides and color adaptation. Adapted backdrop CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+
+carSegmentB and scooter2 from Sweet Home 3D, by Space Mushrooms &lt;info@sweethome3d.com&gt; and Scopia Visual Interfaces Systems, s.l. http://www.scopia.es
+Adapted scale, finish, lighting and geometry. CC BY 3.0
+https://creativecommons.org/licenses/by/3.0/
+https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/carSegmentB.zip
+https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/scooter2.zip
+
+CC0 fabrics by colormass and Rico Cilliers / Poly Haven
+https://polyhaven.com/a/poly_wool_herringbone
+https://polyhaven.com/a/wool_boucle
+
+
+Tabby House Cat by Mint, CC0. https://mint.gg/free-3d-models/tabby-house-cat
+Existing room asset. New coat shader and placement.
+
+Poly Haven / CC0  https://polyhaven.com/license
+
+https://polyhaven.com/a/wooden_stool_01
+Kuutti Siitonen
+
+https://polyhaven.com/a/binder_notebook
+DaDrood
+
+https://polyhaven.com/a/tea_set_01
+James Ray Cock, Rico Cilliers, Jurita Burger
+
+https://polyhaven.com/a/plastic_crate_02
+Fabi_G
+
+
+
+cat / adapted geometry, scale and finishes for After Hours
+https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/cat.zip
+This file is under the Creative Commons Attribution 3.0 Unported license:
+	
+http://creativecommons.org/licenses/by/3.0/
+	
+Your are free to:
+	
+	Share - copy and redistribute the material in any medium or format
+	
+	Adapt - remix, transform, and build upon the material
+	
+	for any purpose, even commercially.
+	
+ 	The licensor cannot revoke these freedoms as long as you follow the license terms.
+	
+Under the following terms:
+	
+	Attribution: If you want distribute this work, or
+	derivates, you must attribute it to  
+        Space Mushrooms &lt;info@sweethome3d.com&gt;  and
+        Scopia Visual Interfaces Systems, s.l. (http://www.scopia.es)
+
+
+iron-railing-separated-hooks-2 / adapted geometry, scale and finishes for After Hours
+https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/iron-railing-separated-hooks-2.zip
+This file is under the Creative Commons Attribution 3.0 Unported license:
+	
+http://creativecommons.org/licenses/by/3.0/
+	
+Your are free to:
+	
+	Share - copy and redistribute the material in any medium or format
+	
+	Adapt - remix, transform, and build upon the material
+	
+	for any purpose, even commercially.
+	
+ 	The licensor cannot revoke these freedoms as long as you follow the license terms.
+	
+Under the following terms:
+	
+	Attribution: If you want distribute this work, or
+	derivates, you must attribute it to  
+        Space Mushrooms &lt;info@sweethome3d.com&gt;  and
+        Scopia Visual Interfaces Systems, s.l. (http://www.scopia.es)
+
+
+apple_pc / adapted geometry, scale and finishes for After Hours
+https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/apple_pc.zip
+This file is under the Creative Commons 3.0 Unported 
+license:
+	
+http://creativecommons.org/licenses/by/3.0/
+	
+Your are free:
+	
+	To share - to copy, distribute and trasmit the work
+	
+	To Remix - to adapt the work
+	
+Under the following conditions:
+	
+	You are free to make personal or commercial works.
+	
+	Attribution: If you want distribute this work, or
+	derivates, you must attribute it to Scopia Visual
+	Interfaces Systems, s.l. (http://www.scopia.es)
+
+
+apple-imac-1998 / adapted geometry, scale and finishes for After Hours
+https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/katorlegaz/apple-imac-1998.zip
+LICENSE
+	
+(C) Copyright Andrew Kator &amp; Jennifer Legaz
+	
+These files are under the Creative Commons 3.0 Attribution 3.0 United States license
+available at:
+	
+http://creativecommons.org/licenses/by/3.0/us/
+	
+You are free:
+
+	to Share � to copy, distribute, display, and perform the work
+
+	to Remix � to make derivative works
+
+Under the following conditions:
+
+	Attribution. You must attribute the work in the manner specified by the author
+	or licensor (but not in any way that suggests that they endorse you or your use of the work).
+
+	For any reuse or distribution, you must make clear to others the license terms of this work. 
+ 	The best way to do this is with a link to this web page.
+
+	Any of the above conditions can be waived if you get permission from the copyright holder.
+
+	Apart from the remix rights granted under this license, nothing in this license impairs 
+	or restricts the author&#x27;s moral rights.
+
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+</pre></details></dialog>
+<div id=loading>After Hours<small id=status role="status" aria-live="polite">Opening the penthouse…</small></div>
+<script src="./assets/raincheck-error-r3.js"></script>
+<script src="./assets/raincheck-bootstrap-floor-r4.js" defer data-pack-count="5" data-asset-count="48"></script>

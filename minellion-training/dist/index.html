@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" data-filter="crt">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#191c31"><meta name="description" content="A seven-prompt Minecraft practice dig. Rare answers take you deeper.">
+<title>Minellion · Training Grounds</title><link rel="icon" href="art/grass.png"><link rel="stylesheet" href="style.css">
+<link rel="preload" href="fonts/vt323.ttf" as="font" type="font/ttf" crossorigin>
+<script defer src="deck.js"></script><script defer src="bonus.js"></script><script defer src="vendor/howler.core.min.js"></script><script defer src="effects.js"></script><script defer src="trainer.js"></script><script defer src="menu.js"></script>
+</head>
+<body>
+<header class="hud">
+<button class="hud-button" data-dialog="modes"><span aria-hidden="true" class="hamburger"></span> Menu</button>
+<div class="tools"><button id="sound" class="hud-button" aria-label="Mute sound" aria-pressed="true" title="Mute sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z" fill="currentColor" stroke="none"/><path class="waves" d="M15 8q4 4 0 8m3-11q7 7 0 14"/><path class="slash" d="m16 9 6 6m0-6-6 6"/></svg></button>
+<button class="hud-button" data-dialog="settings" aria-label="Display and sound settings" title="Display and sound settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h5m4 0h9M3 12h12m4 0h2M3 18h3m4 0h11"/><path d="M8 3h4v6H8zm7 6h4v6h-4zM6 15h4v6H6z" fill="currentColor" stroke="none"/></svg></button></div>
+</header>
+<main>
+<section id="camp" aria-labelledby="game-title">
+<div class="surface-scene">
+<div class="sky" aria-hidden="true"><div class="stars"></div><div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div><div class="cloud cloud-three"></div><div class="horizon"></div><div class="sky-mist"></div></div>
+<div class="lift-station" aria-hidden="true"><div class="headgear"></div><div class="suspended"><div class="cable"></div><div class="cab"><i class="lamp-glow"></i><img src="art/lift.png" alt=""></div></div></div>
+<div class="fireflies" aria-hidden="true"></div>
+<div class="title-block"><h1 id="game-title" tabindex="-1">MINELLION</h1><p class="subtitle">Training Grounds</p></div>
+</div>
+<div class="lobby-controls">
+<p class="premise">The rarer your answer, the deeper you dig.</p>
+<button id="begin" class="begin"><img src="art/pick.png" alt=""><span>Begin dig</span></button>
+<div class="run-meta">7 prompts <i></i> 128 blocks to bedrock</div>
+<nav class="lobby-links" aria-label="More options"><button data-dialog="modes">Practice modes</button><span>·</span><button data-dialog="guide">How to play</button></nav>
+</div>
+</section>
+<section id="play" hidden aria-labelledby="mode-title">
+<div class="play-world" aria-hidden="true"></div>
+<div class="play-inner"><header class="play-heading"><h1 id="mode-title" tabindex="-1">Practice dig</h1></header>
+<div class="work">
+<div class="topics"><label for="topics">Topic</label><select id="topics"></select></div>
+<div id="dig-scene" hidden><div class="strata-rock" aria-hidden="true"></div><div class="scene-light" aria-hidden="true"></div>
+<div class="mine-rig" aria-hidden="true"><div class="suspended"><div class="cable"></div><div class="cab"><i class="lamp-glow"></i><img src="art/lift.png" alt=""></div></div></div><div class="shaft-trails" aria-hidden="true"></div><div class="depth-label"><strong id="layer-name">Surface</strong><span id="layer-coordinate">Y 64</span></div></div>
+<div id="depth-hud" hidden><div id="round-pips" aria-hidden="true"></div><span id="depth-value"></span><progress id="depth-progress" max="128" value="0" aria-label="Progress to bedrock"></progress><span id="depth-caption"></span></div>
+<div class="stage"><div id="activity"></div></div>
+<button class="text-button" id="return">Surface camp</button>
+</div></div></section>
+</main>
+<dialog id="modes" aria-labelledby="modes-title"><header><h2 id="modes-title">Practice modes</h2><button class="close" data-close aria-label="Close menu">×</button></header>
+<nav class="menu-list" aria-label="Choose practice mode">
+<button data-open="sprint"><img src="art/pick.png" alt="">Practice dig</button>
+<button data-open="flash"><img src="art/cards.png" alt="">Flashcards</button>
+<button data-open="quiz"><img src="art/ore.png" alt="">Type an answer</button>
+<button data-open="bank"><img src="art/book.png" alt="">Answer bank</button>
+<button data-open="bonus"><img src="art/crystal.png" alt="">Bonus cards</button>
+</nav><p class="deck-stats">Day 1 · <span id="countQ">7</span> topics · <span id="countA"></span> answers<br><span id="knownCount">0 / 7</span> top picks learned</p></dialog>
+<dialog id="guide" aria-labelledby="guide-title"><header><h2 id="guide-title">How to play</h2><button class="close" data-close aria-label="Close guide">×</button></header><p>Answer seven Minecraft prompts. Each accepted answer digs up to 30 blocks based on its Day 1 rarity.</p><p>Reach 128 blocks to hit bedrock. Choose the 20-second timer in Settings for a faster dig.</p><p class="deck-stats">Sounds by <a href="https://kenney.nl/assets">Kenney</a> · Fan-made trainer · <a href="https://minellion.io/archive">Original past digs</a></p><button data-close class="btn primary">Got it</button></dialog>
+<dialog id="settings" aria-labelledby="settings-title"><header><h2 id="settings-title">Settings</h2><button class="close" data-close aria-label="Close settings">×</button></header>
+<fieldset><legend>Screen filter</legend><div class="filter-choices"><label><input type="radio" name="filter" value="clean">Clean</label><label><input type="radio" name="filter" value="crt">CRT</label><label><input type="radio" name="filter" value="phosphor">Phosphor</label></div></fieldset>
+<label class="setting"><span>Low motion</span><input type="checkbox" id="low-motion"></label>
+<label class="setting"><span>Sound effects</span><input type="checkbox" id="audio-on"></label>
+<label class="setting volume"><span>Volume</span><input type="range" id="volume" min="0" max="100" step="5"><output for="volume" id="level"></output></label>
+<button class="text-button sample" id="preview-sound">Test rare-find sound</button><span id="audio-status" role="status"></span>
+<label class="setting"><span>20-second rounds <small>For your next dig</small></span><input type="checkbox" id="timed"></label>
+</dialog>
+<div class="screen-glass" aria-hidden="true"></div>
+</body></html>

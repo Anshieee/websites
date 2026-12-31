@@ -1,0 +1,19 @@
+[
+"In Orbit",
+"An astronaut drifts between a widescreen prologue and the narrow frontispiece of a space journal. Open the flight log to read a chapter.",
+"horizontal",
+4,
+"Drag to advance the flight log.",
+"Drag to read the next chapter.",
+"#050505",
+"#efebe0",
+"#f7703e",
+["Track the isolated figure in detail 2 with an orbital path.","Lay chapter titles in a quiet serif margin that widens into a page."],
+[
+["b",550,320,1100,640,"#030303",0],
+["g","730:778:897","400:370:356",[["f",0,0,950,713,"15-1.jpg"]],{"clip":[-475,-282,950,590],"z":"1.55:1.12:.94 q .22 * +","r":"p sin 11 *"}],
+["g","730:777:897",350,[["o",0,0,347,118,"none",{"s":"#e9e6d9","sw":1}],["o","p cos 347 *","p sin 118 *",9,9,"#ff5928"]],{"r":"-46:-33:-18 q 27 * +","z":"1.5:1:.72"}],
+["b",0,320,"0:0:1100",640,"#141414",0],
+["g",46,0,[["t",0,55,"AERONAUTICS     /     FIELD JOURNAL","Mono",14,"#f8f5e8",1,"start"],["b",0,76,42,3,"#ff602b",0],["g",0,"292:245:190 q 45 * -",[["t",0,0,"In","Italic",153,"#faf3e2",-7,"start"],["t",0,146,"Orbit","Display",196,"#faf3e2",-9,"start"]],{"z":".72:1:1 q .34 * -"}],["t",0,"485:510:479 q 130 * -",["01    Departure","02    Weightless","03    Perigee","04    Return"],"Fine",38,"#f8f5e8",0,"start",{"by":"u"}],["b",185,546,370,1,"#f8f5e8",0,{"a":"0:1:1"}],["b","v 92 * 44 +",546,89,4,"#ff5928",0,{"a":"0:1:1"}],["g",0,419,[["t",0,0,"The earth turns quietly beneath us.","Book",20,"#fff9ee",0,"start"],["t",0,34,"For the first time there is no up.","Book",20,"#fff9ee",0,"start"]],{"a":"q"}]],{}],
+["t",1053,53,"1969 — 1972","Mono",16,"#f4eee5",0,"end"]
+]]

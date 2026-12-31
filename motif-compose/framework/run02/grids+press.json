@@ -1,0 +1,16 @@
+[
+"Construct",
+"A typesetting course disassembles into a family of printed manuals. Scrub the stack to advance through the syllabus.",
+"vertical",
+5,
+"Drag vertically to change lessons.",
+"The covers separate into proof sheets.",
+"#e8e5d9",
+"#161514",
+"#f04425",
+["Turn the ruled lesson list and cut counters into the index and diagram.","Bind each lesson as a different coloured manual."],
+[
+["b",550,320,1100,640,"#e9e8df",0],
+["g",34,0,[["t",0,58,"SCHOOL OF FORM","Bold",19,"#141513",-0.7,"start"],["t",0,251,"CON","Block",180,"#151515",-6,"start"],["t",0,385,"STRUCT","Block",180,"#151515",-6,"start"],["b",200,432,400,2,"#151515",0],["g",0,"463 i 33 * +",[["b",197,-6,398,32,"#ff5326",0,{"a":"f"}],["t",7,0,["01    Construction","02    Counterforms","03    Contrast","04    The baseline","05    Sequence"],"Mono",17,"#111",0,"start"],["b",197,10,398,1,"#161616",0]],{"n":5}]],{"z":"1:.95:.78"}],
+["g","805:763:737",314,[["g","i 2 - -36:-41:-94 *","i 2 - 15 * q i 2 - * 42 * +",[["b",7,8,310,423,"#151515",0,{"a":0.34}],["b",2,6,302,418,"#faf7f1",1],["b",0,0,306,416,["#efb71c","#387150","#7776e8","#131313","#fe5526"],1],["b",-137,0,2,415,"#000",0,{"a":0.3}],["t",-117,-155,["01","02","03","04","05"],"Mono",24,"#faf8ea",0,"start",{"by":"u"}],["t",126,-155,"CONSTRUCT","Bold",18,"#faf8ea",-0.7,"end"],["g",5,5,[["b","i 20 * 104 -",0,13,"180 i 29 * p + sin 87 * +","#151515",0,{"n":12}]],{"r":"p sin 22 *"}],["t",-119,179,["Construction","Counterforms","Contrast","Baseline","Sequence"],"Tight",31,"#111",-1.2,"start",{"by":"u"}]],{"n":5,"r":"i 2 - 0:10:13 * p sin 7 * +","z":"1 f .07 * +"}]],{"z":".73:1:.89 q .14 * -"}]
+]]

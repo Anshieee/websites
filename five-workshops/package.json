@@ -1,0 +1,14 @@
+{
+  "name": "refold-studio",
+  "version": "7.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build": "python3 build.py"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "jsdom": "25.0.1"
+  }
+}

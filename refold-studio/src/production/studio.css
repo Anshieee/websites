@@ -1,0 +1,1203 @@
+#production[hidden],
+#production [hidden],
+#rfstudio #rf-workshop[hidden] {
+  display: none !important;
+}
+#rfstudio #rf-workshop,
+#openWorkshop {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-radius: 10px;
+}
+#top > .row {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+#production {
+  color: var(--ink);
+  font: 15px/1.45 'Inter',
+    'Helvetica Neue',
+    Arial,
+    sans-serif;
+  background: var(--raised);
+}
+#production .v-loading {
+  padding: 12vw;
+  text-align: center;
+}
+#production .v-desk {
+  min-height: 100vh;
+}
+#production button {
+  border-radius: 11px;
+  min-height: 36px;
+  padding: 8px 13px;
+  font-weight: 500;
+  letter-spacing: -0.12px;
+  font-size: 14px;
+  line-height: 1.35;
+}
+#production button:focus-visible {
+  outline: 2px solid var(--accent);
+}
+#production button.v-primary {
+  background: var(--accent);
+  color: var(--on-accent);
+  padding: 11px 17px;
+  min-height: 42px;
+  gap: 9px;
+}
+#production button.v-primary:hover,
+#rfstudio #rf-workshop:hover,
+#openWorkshop:hover {
+  background: var(--accent);
+}
+#production .v-header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 18px;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+  padding: 14px max(3.25%, (100% - 1330px)/2);
+}
+#production .v-brand {
+  display: flex;
+  align-items: center;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -1.1px;
+  gap: 8px;
+}
+#production .v-brand svg {
+  width: 33px;
+}
+#production .v-brand span {
+  font-size: 12px;
+  background: var(--pale);
+  color: var(--accent);
+  font-weight: 600;
+  letter-spacing: 0;
+  border-radius: 7px;
+  padding: 2px 7px;
+}
+#v-present {
+  justify-self: end;
+}
+#production .v-switch {
+  display: flex;
+  padding: 4px;
+  gap: 3px;
+  border-radius: 13px;
+  background: var(--raised);
+  align-items: stretch;
+}
+#production .v-switch button {
+  color: var(--muted);
+  border-radius: 9px;
+  min-height: 32px;
+  padding: 7px 15px;
+}
+#production .v-switch button:hover {
+  background: var(--pale);
+}
+#production .v-switch button[aria-pressed='true'] {
+  background: var(--panel);
+  color: var(--ink);
+  box-shadow: 0 1px 4px #0000001a;
+}
+#production .v-content {
+  width: min(93.5%, 1330px);
+  margin: auto;
+  padding: 24px 0 38px;
+}
+#production .v-line,
+#production .v-title,
+#production .v-actions,
+#production .v-pickhead,
+#production .v-selected,
+#production .v-mapactions,
+.v-audit .v-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+#production .v-title {
+  margin-bottom: 21px;
+}
+#production .v-title > div {
+  min-width: 0;
+}
+#production h1,
+#production h2,
+#production h3 {
+  line-height: 1.23;
+  font-weight: 600;
+}
+#production h1 {
+  font-size: clamp(25px, 2.5vw, 34px);
+  letter-spacing: -1.25px;
+  overflow-wrap: anywhere;
+}
+#production h2 {
+  font-size: 21px;
+  letter-spacing: -0.68px;
+}
+#production h3 {
+  font-size: 16px;
+  letter-spacing: -0.3px;
+}
+#production p,
+#production .v-small,
+#production .v-mapactions {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 6px;
+  line-height: 1.45;
+}
+#production .v-title p {
+  margin-top: 4px;
+}
+#production .v-actions button,
+#production #v-layout {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  min-height: 39px;
+}
+#production .v-actions button:hover,
+#production #v-layout:hover {
+  background: var(--raised);
+  border-color: var(--line-strong);
+}
+#production .v-work,
+#production .v-impact {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(350px, 28.5vw, 390px);
+  gap: 22px;
+  align-items: start;
+}
+#production .v-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow: 0 2px 5px #00000007;
+  min-width: 0;
+}
+#production .v-group {
+  min-width: 0;
+}
+#production .v-layout {
+  overflow: hidden;
+}
+#production .v-layout > .v-line {
+  padding: 12px 17px;
+}
+#production .v-layout .v-switch,
+#production .v-account .v-switch {
+  padding: 3px;
+}
+#production .v-layout button,
+#production .v-account button,
+#production .v-mapactions button {
+  font-size: 13px;
+  padding: 6px 12px;
+  min-height: 29px;
+}
+#production .v-status,
+#production #v-tally,
+#production #v-fold {
+  background: var(--raised);
+  color: var(--accent);
+  font-size: 13px;
+}
+#production .v-status:hover,
+#production #v-fold:hover {
+  background: var(--pale);
+}
+#production #v-tally {
+  padding: 5px 7px;
+  min-height: 32px;
+  background: none;
+}
+#production #v-tally:hover {
+  background: var(--pale);
+}
+#production .v-mapbox {
+  background: radial-gradient(#ffffff1c 0.76px, transparent 0.9px) 50%/16px 16px,
+    var(--raised);
+  padding: 24px 5%;
+  display: grid;
+  place-items: center;
+  min-height: 218px;
+  border-block: 1px solid var(--line);
+}
+#production #v-map {
+  width: min(100%, calc(var(--aspect) * min(39vh, 460px)));
+  height: auto;
+  display: block;
+  cursor: pointer;
+  box-shadow: 0 5px 17px #00000028,
+    0 1px 2px #00000022;
+}
+#production .v-layout .v-legend {
+  padding-block: 8px;
+  font-size: 13px;
+  font-weight: 500;
+}
+#production .v-legend b {
+  color: var(--ink);
+}
+#production .v-legend em {
+  color: var(--ink);
+  font-weight: 600;
+}
+#production .v-legend button {
+  color: var(--accent);
+  padding: 7px 5px;
+}
+#production .v-pickhead {
+  margin: 17px 0 10px;
+}
+#production .v-pickhead h2 {
+  font-size: 18px;
+}
+#production #v-pieces {
+  position: relative;
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  padding-bottom: 4px;
+  scroll-snap-type: x proximity;
+  scrollbar-color: var(--ink) transparent;
+}
+#production #v-pieces button {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  min-width: max(114px, calc((100% - 40px) / 6));
+  padding: 4px 11px 10px;
+  scroll-snap-align: center;
+}
+#production #v-pieces button:hover {
+  border-color: var(--line-strong);
+}
+#production #v-pieces button[aria-pressed='true'] {
+  background: var(--raised);
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+#production #v-pieces canvas {
+  display: block;
+  width: 103px;
+  height: 69px;
+  align-self: center;
+}
+#production #v-pieces b {
+  font-size: 13px;
+  font-weight: 600;
+}
+#production #v-pieces span {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 400;
+}
+#production .v-mapactions {
+  font-size: 13px;
+  margin-top: 9px;
+  flex-direction: row-reverse;
+  text-align: left;
+}
+#production .v-proof,
+#production .v-cost,
+#production .v-account {
+  padding: 22px;
+}
+#production .v-selected {
+  justify-content: flex-start;
+  gap: 16px;
+}
+#production .v-selected p {
+  margin-top: 4px;
+  font-size: 13px;
+}
+#production #v-product {
+  background: var(--raised);
+  border-radius: 14px;
+  width: 39%;
+  max-width: 136px;
+  height: auto;
+}
+#production #v-fold {
+  margin-top: 8px;
+  border-radius: 9px;
+  padding: 6px 11px;
+  min-height: 32px;
+}
+#production .v-divider {
+  height: 1px;
+  background: var(--line);
+  margin: 19px 0;
+}
+#production .v-check {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 14px;
+  line-height: 1.35;
+  font-weight: 450;
+  cursor: pointer;
+  padding-block: 6px;
+}
+#production .v-check input {
+  height: 17px;
+  width: 17px;
+  margin: 0;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+#production .v-check:has(:disabled) {
+  color: var(--muted);
+  cursor: default;
+}
+#production .v-check input:disabled {
+  cursor: default;
+}
+#production .v-proof > label,
+#production .v-account > label {
+  margin: 7px 0;
+}
+#production #v-pattern,
+#production #v-report {
+  width: 100%;
+  justify-content: center;
+}
+#production .v-small,
+#production #v-scale {
+  font-size: 13px;
+}
+#production #v-pattern + .v-small {
+  text-align: center;
+  margin-top: 8px;
+}
+#production #v-verdict {
+  font-size: 12px;
+  line-height: 1.35;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--raised);
+  border-radius: 7px;
+  padding: 5px 8px;
+}
+#production #v-verdict.v-good {
+  color: var(--ink);
+  background: var(--pale);
+}
+#production .v-fields {
+  display: grid;
+  grid-template-columns: 1.14fr 1fr;
+  gap: 12px;
+  margin-top: 13px;
+}
+#production .v-fields label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  min-width: 0;
+}
+#production input[type='number'],
+#production select {
+  font: 400 14px/1.3 'Inter',
+    'Helvetica Neue',
+    Arial,
+    sans-serif;
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  min-width: 0;
+  border-radius: 10px;
+  min-height: 39px;
+  padding: 8px 10px;
+}
+#production .v-fields input,
+#production .v-fields select {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+}
+#production input:focus,
+#production select:focus {
+  outline-color: var(--accent);
+}
+#production input:user-invalid {
+  border-color: var(--accent);
+}
+#production .v-warning {
+  color: var(--ink);
+}
+#production .v-list {
+  margin-top: 9px;
+}
+#production #v-scope {
+  border-radius: 11px;
+  padding: 10px 12px;
+  margin-top: 10px;
+  background: var(--raised);
+}
+.v-audit .v-line {
+  font-size: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+#production .v-impact {
+  grid-template-columns: minmax(0, 1.45fr) minmax(350px, 1fr);
+}
+#production .v-account,
+#production .v-cost {
+  padding: clamp(18px, 2.15vw, 30px);
+}
+#production .v-impact h3 {
+  margin-top: 23px;
+}
+#production .v-impact p {
+  margin-top: 9px;
+}
+#production .v-figure {
+  font-size: clamp(32px, 3.25vw, 48px);
+  margin: 19px 0 13px;
+  font-weight: 600;
+  letter-spacing: -1.6px;
+  color: var(--accent);
+  line-height: 1.15;
+}
+#production .v-figure small {
+  font-size: 16px;
+  font-weight: 450;
+  letter-spacing: -0.2px;
+  display: inline-block;
+}
+#production .v-track {
+  display: flex;
+  height: 21px;
+  border-radius: 7px;
+  overflow: hidden;
+  gap: 0;
+}
+#production .v-band0 {
+  background: var(--accent);
+}
+#production .v-band1 {
+  background: var(--line-strong);
+}
+#production .v-band2 {
+  background: var(--pale);
+}
+#production .v-totals {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-block: 18px;
+}
+#production .v-totals > div {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2px 8px;
+  align-items: baseline;
+}
+#production .v-totals span {
+  grid-column: 1/-1;
+  font-size: 13px;
+}
+#production .v-totals i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 5px;
+  border-radius: 50%;
+}
+#production .v-totals strong {
+  font-weight: 600;
+  font-size: 22px;
+  letter-spacing: -0.5px;
+}
+#production .v-log {
+  margin-top: 12px;
+}
+#production .v-log > div {
+  display: grid;
+  grid-template-columns: 1fr 92px 80px;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+  text-align: center;
+}
+#production .v-log > div span:first-child {
+  text-align: left;
+}
+#production .v-log .v-labels {
+  font-size: 13px;
+  color: var(--muted);
+}
+#production .v-log input[type='number'] {
+  text-align: center;
+  min-height: 34px;
+  padding: 6px 8px;
+}
+#production .v-cost .v-fields {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+#production #v-net,
+#production .v-foot {
+  padding: 15px 17px;
+  border-radius: 13px;
+  background: var(--raised);
+  font-size: 14px;
+  margin-top: 19px;
+}
+#production #v-net p,
+#production .v-foot p {
+  margin-top: 4px;
+  font-size: 13px;
+}
+#production #v-net .v-line {
+  margin-bottom: 6px;
+}
+#production .v-netline {
+  color: var(--accent);
+  border-top: 1px solid var(--line);
+  margin-top: 12px;
+  padding-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-weight: 600;
+  gap: 5px;
+}
+#production .v-netline strong {
+  font-size: 21px;
+  letter-spacing: -0.6px;
+}
+#production #v-report {
+  margin-top: 20px;
+}
+#production .v-show {
+  height: 100dvh;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(ellipse at 50% 35%, var(--panel), var(--pale));
+  padding: 0 3.5% 16px;
+  overflow: auto;
+}
+#refold-embedded #production .v-desk {
+  min-height: 0;
+}
+#refold-embedded #production .v-show {
+  height: min(740px, 92dvh);
+  min-height: 520px;
+}
+#production .v-showhead {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding-block: 16px;
+}
+#production .v-showhead b {
+  font-size: 21px;
+  letter-spacing: -1px;
+  color: var(--ink);
+}
+#production .v-showhead span {
+  color: var(--muted);
+  font-size: 16px;
+  margin-right: auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#production .v-showhead button {
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+#production .v-theatre {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  position: relative;
+  container-type: size;
+}
+#production .v-scene {
+  position: relative;
+  width: min(100cqw, 177.777cqh);
+  aspect-ratio: 16/9;
+}
+#production .v-scene canvas {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+}
+#production [data-part='lens'] {
+  position: absolute;
+  right: 1%;
+  bottom: 2%;
+  width: clamp(145px, 23%, 246px);
+  border-radius: 16px;
+  padding: 12px;
+  background: var(--panel);
+  box-shadow: 0 2px 18px #0000001a;
+  font-size: 13px;
+}
+#production [data-part='lens'] svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 5px 0;
+}
+#production [data-part='lens'] div {
+  font-size: 11px;
+  color: var(--muted);
+}
+#production [data-part='gallery'] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2cqw;
+  width: 100%;
+  text-align: center;
+}
+#production [data-part='gallery'] > div {
+  flex: 1;
+  min-width: 0;
+  max-width: min(460px, 90cqh);
+}
+#production [data-part='gallery'] canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+#production [data-part='gallery'] b {
+  font-size: clamp(14px, 1.8vw, 24px);
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+#production [data-part='end'] {
+  width: 100%;
+  text-align: center;
+}
+#production [data-part='end'] h2 {
+  font-size: clamp(23px, min(5cqw, 11cqh), 66px);
+  letter-spacing: -0.04em;
+}
+#production .v-endblocks {
+  display: flex;
+  gap: 1vw;
+  max-width: 1050px;
+  margin: 5cqh auto;
+}
+#production .v-endblocks > div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4cqh 1vw;
+  border-radius: 19px;
+  background: var(--panel);
+}
+#production .v-endblocks strong {
+  color: var(--accent);
+  font-size: clamp(23px, min(5.7cqw, 13cqh), 74px);
+  letter-spacing: -0.05em;
+  line-height: 1.1;
+}
+#production .v-endblocks b,
+#production [data-part='end'] p {
+  font-size: clamp(14px, 1.55vw, 22px);
+}
+#production .v-shownote {
+  text-align: center;
+  font-size: clamp(15px, 1.8vw, 22px);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.4px;
+  margin: 13px auto 19px;
+  overflow-wrap: anywhere;
+}
+#production .v-chapters,
+#production .v-playbar {
+  width: min(100%, 850px);
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  margin: 0 auto;
+}
+#production .v-chapters button {
+  flex: 1;
+  padding: 8px 2px;
+  color: var(--muted);
+}
+#production .v-chapters button[aria-pressed='true'] {
+  background: var(--panel);
+  box-shadow: 0 2px 5px #00000013;
+  color: var(--accent);
+}
+#production .v-playbar {
+  margin-top: 10px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+#production .v-playbar button {
+  padding: 8px 10px;
+}
+#production .v-playbar [data-control='play'] {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+#production .v-playbar input {
+  flex: 1;
+  min-width: 0;
+}
+#production .v-playbar span {
+  text-align: center;
+  min-width: 72px;
+}
+#production #v-currency,
+#production .v-playbar select {
+  width: auto;
+  flex: none;
+  margin: 0;
+}
+#production .v-playbar select {
+  padding: 5px 8px;
+  min-height: 33px;
+}
+@media (max-width: 1040px) {
+  #production .v-work,
+  #production .v-impact {
+    gap: 15px;
+  }
+  #production .v-content {
+    width: 96%;
+  }
+  #production .v-proof {
+    padding: 17px;
+  }
+  #production .v-totals > div {
+    grid-template-columns: 1fr;
+  }
+  #production .v-selected {
+    gap: 12px;
+  }
+  #production .v-header {
+    padding-inline: 2%;
+  }
+  #production .v-account > .v-line {
+    flex-wrap: wrap;
+  }
+  #production .v-mapbox {
+    padding: 18px 3%;
+  }
+  #production .v-mapactions span {
+    display: none;
+  }
+}
+@media (max-width: 850px) {
+  #production .v-work,
+  #production .v-impact {
+    grid-template-columns: 1fr;
+  }
+  #production .v-content {
+    width: 94%;
+    max-width: 730px;
+    padding-top: 19px;
+  }
+  #production .v-header {
+    gap: 10px;
+    padding: 11px 3%;
+  }
+  #production .v-switch button {
+    padding-inline: 10px;
+  }
+  #production .v-mapactions {
+    margin-top: 0;
+  }
+  #production .v-mapactions span {
+    display: block;
+  }
+  #production .v-proof {
+    padding: 21px;
+  }
+  #production .v-title {
+    margin-bottom: 15px;
+  }
+  #production .v-work {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #production .v-title .v-actions {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  #production .v-title > .v-actions button {
+    font-size: 13px;
+  }
+  #production .v-header .v-switch svg {
+    display: none;
+  }
+  #production .v-header .v-primary {
+    padding-inline: 11px;
+  }
+  #production #v-map {
+    width: min(100%, calc(var(--aspect) * 364px));
+  }
+  #production .v-totals > div {
+    grid-template-columns: auto 1fr;
+  }
+}
+@media (max-width: 620px) {
+  #production .v-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  #production .v-header .v-switch {
+    width: 100%;
+    order: 3;
+  }
+  #production .v-header .v-switch button {
+    flex: 1;
+  }
+  #production .v-header .v-switch svg {
+    display: block;
+  }
+  #production .v-brand {
+    font-size: 21px;
+    gap: 6px;
+  }
+  #production .v-brand svg {
+    width: 27px;
+  }
+  #production .v-header .v-primary {
+    padding: 8px 11px;
+    font-size: 13px;
+    min-height: 37px;
+  }
+  #production .v-title {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+  #production .v-title > .v-actions {
+    width: 100%;
+    gap: 8px;
+    flex-wrap: nowrap;
+  }
+  #production .v-title > .v-actions button {
+    flex: 1;
+    padding: 7px 8px;
+  }
+  #production .v-card {
+    border-radius: 15px;
+  }
+  #production .v-layout > .v-line {
+    padding: 10px;
+    gap: 3px;
+  }
+  #production .v-layout button,
+  #production .v-account button {
+    font-size: 12px;
+    padding: 6px 8px;
+  }
+  #production .v-layout .v-status {
+    font-size: 12px;
+    gap: 4px;
+  }
+  #production .v-layout .v-legend {
+    font-size: 12px;
+    flex-wrap: wrap;
+    padding-block: 5px;
+  }
+  #production .v-legend button {
+    font-size: 12px;
+    padding: 5px 3px;
+  }
+  #production .v-mapbox {
+    min-height: 0;
+    padding: 13px 10px;
+  }
+  #production .v-pickhead {
+    margin: 10px 0 7px;
+  }
+  #production .v-pickhead h2 {
+    font-size: 16px;
+  }
+  #production .v-mapactions span {
+    display: none;
+  }
+  #production #v-tally {
+    font-size: 12px;
+    padding-inline: 3px;
+    gap: 2px;
+  }
+  #production .v-proof,
+  #production .v-account,
+  #production .v-cost {
+    padding: 15px;
+  }
+  #production .v-mapactions button {
+    padding: 4px 10px;
+    min-height: 32px;
+  }
+  #production .v-totals > div {
+    grid-template-columns: 1fr;
+    align-content: start;
+    gap: 1px;
+  }
+  #production .v-totals strong {
+    font-size: 19px;
+  }
+  #production .v-totals span {
+    font-size: 12px;
+    min-height: 35px;
+  }
+  #production .v-figure small {
+    font-size: 14px;
+  }
+  #production .v-log > div {
+    grid-template-columns: 1fr 64px 60px;
+  }
+  #production .v-selected p {
+    font-size: 12px;
+  }
+  #production #v-pieces button {
+    min-width: 106px;
+    padding-inline: 8px;
+  }
+  #production #v-pieces canvas {
+    width: 91px;
+    height: 59px;
+  }
+  #production .v-fields {
+    gap: 8px;
+  }
+  #production input[type='number'],
+  #production select {
+    font-size: 13px;
+    padding: 7px;
+  }
+  #production .v-fields label {
+    font-size: 12px;
+  }
+  #production .v-check {
+    font-size: 13px;
+  }
+  #production .v-showhead {
+    gap: 7px;
+  }
+  #production .v-showhead button {
+    padding: 7px;
+  }
+  #production .v-chapters {
+    gap: 2px;
+  }
+  #production .v-chapters button {
+    font-size: clamp(10px, 2.85vw, 14px);
+  }
+  #production .v-playbar {
+    gap: 3px;
+  }
+  #production .v-playbar button {
+    padding: 7px;
+  }
+  #production .v-playbar span {
+    display: none;
+  }
+  #production [data-part='gallery'] {
+    flex-wrap: wrap;
+  }
+  #production [data-part='gallery'] > div {
+    min-width: 46%;
+    max-width: 48%;
+    display: grid;
+    justify-items: center;
+  }
+  #production [data-part='gallery'] canvas {
+    max-width: 45cqh;
+  }
+  #production .v-endblocks {
+    flex-direction: column;
+    gap: 9px;
+    margin: 3cqh auto;
+  }
+  #production .v-endblocks > div {
+    padding: 2.4cqh 12px;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr;
+    align-items: center;
+    font-size: 13px;
+  }
+  #production .v-endblocks b {
+    font-size: 13px;
+  }
+  #production [data-part='lens'] {
+    right: 0;
+    bottom: -115px;
+    padding: 7px;
+    font-size: 11px;
+  }
+}
+@media (max-height: 570px) {
+  #production .v-show {
+    min-height: 325px;
+    padding-bottom: 5px;
+  }
+  #production .v-showhead {
+    padding-block: 4px;
+  }
+  #production .v-shownote {
+    margin: 4px auto;
+    font-size: 14px;
+  }
+  #production .v-playbar {
+    margin-top: 3px;
+  }
+  #production [data-part='lens'] {
+    font-size: 10px;
+    bottom: 0;
+    padding: 6px;
+    width: 130px;
+  }
+  #production .v-endblocks {
+    flex-direction: row;
+    margin: 2cqh auto;
+  }
+  #production .v-endblocks > div {
+    display: flex;
+    padding: 2cqh 3px;
+  }
+  #production .v-endblocks b,
+  #production [data-part='end'] p {
+    font-size: 12px;
+  }
+}
+@media (max-width: 380px) {
+  #production .v-layout .v-status svg,
+  #production .v-title > .v-actions button svg {
+    display: none;
+  }
+  #production .v-header .v-primary {
+    padding: 7px 8px;
+  }
+  #production .v-legend button svg {
+    display: none;
+  }
+  #production .v-pickhead h2 {
+    font-size: 14px;
+  }
+  #production .v-layout button {
+    padding-inline: 6px;
+  }
+  #production .v-layout .v-legend {
+    font-size: 11px;
+  }
+  #production .v-header .v-switch {
+    gap: 1px;
+  }
+}
+
+#production {
+  color-scheme: dark;
+}
+#production .v-desk {
+  font-size: 16px;
+}
+#production .v-proof > p:not(.v-small):not(#v-scale),
+#production .v-impact p {
+  font-size: 15px;
+}
+#production .v-layout .v-legend {
+  flex-wrap: wrap;
+}
+#production select {
+  appearance: none;
+  padding-right: 30px;
+  background-image: linear-gradient(45deg, transparent 50%, var(--secondary) 50%),
+    linear-gradient(135deg, var(--secondary) 50%, transparent 50%);
+  background-position: calc(100% - 16px) 51%,
+    calc(100% - 11px) 51%;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+}
+#production .v-playbar select {
+  padding-right: 29px;
+}
+#production #v-pieces {
+  scroll-padding-inline: 3px;
+}
+@media (max-width: 1250px) {
+  #production #v-pieces {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(98px, 1fr));
+    gap: 7px;
+    max-height: 254px;
+    overflow-y: auto;
+    scroll-snap-type: y proximity;
+  }
+  #production #v-pieces button {
+    min-width: 0;
+    padding: 4px 6px 9px;
+    align-items: center;
+  }
+  #production #v-pieces canvas {
+    width: 88px;
+    height: 58px;
+  }
+  #production #v-pieces b {
+    font-size: 12px;
+  }
+  #production #v-pieces span {
+    font-size: 12px;
+  }
+}
+@media (max-width: 710px), (min-width: 851px) and (max-width: 1110px) {
+  #production #v-pieces {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-height: 245px;
+  }
+}
+@media (max-width: 480px) {
+  #production #v-pieces {
+    gap: 5px;
+    max-height: 213px;
+  }
+  #production #v-pieces button {
+    padding: 4px 2px 7px;
+    border-radius: 12px;
+  }
+  #production #v-pieces canvas {
+    width: 81px;
+    height: 51px;
+  }
+  #production .v-mapactions span {
+    display: none;
+  }
+  #production .v-mapactions {
+    margin-top: 3px;
+  }
+}
+@media (max-width: 360px) {
+  #production #v-pieces b {
+    font-size: 11px;
+    letter-spacing: -0.3px;
+  }
+  #production #v-pieces span {
+    font-size: 11px;
+  }
+}

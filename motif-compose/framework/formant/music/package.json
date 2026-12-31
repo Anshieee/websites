@@ -1,0 +1,10 @@
+{
+  "name": "formant-session",
+  "private": true,
+  "dependencies": {
+    "@audio-samples/piano-velocity4": "1.0.5",
+    "@audio-samples/piano-velocity8": "1.0.5",
+    "@fluid-music/tr-808": "0.0.2",
+    "@fluid-music/tr-909": "0.0.4"
+  }
+}

@@ -1,0 +1,15 @@
+[
+"Lusion",
+"horizontal",
+3,
+"Drag through the material studies",
+"Drag to change the environment",
+[
+["b",550,320,1100,640,"#0b1020",0],
+["g","550 x 36 * +","320 y 27 * +",[["f",0,-47,1570,1178,["15-2.jpg","15-0.jpg","15-1.jpg"],{"by":"u"}]],{"z":"1.12 b .7 * + q .42 * +","r":"x 4 * b 16 * +"}],
+["t",550,382,"LUSION","Tight","160:225:360","#fff",-6,"middle"],
+["t",38,53,"Studio   /   Work","Sans",20,"#fff",0,"start"],
+["t",1057,53,"Menu   +","Sans",20,"#fff",0,"end"],
+["t","i 2 % 701 * 199 +","i 2 / floor 384 * 143 +","+","Tight",45,"#fff",0,"middle",{"n":4}]
+]
+]

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Refold Studio 7.2 · Banner reuse planner</title>
+    <style>
+      /*CSS*/
+    </style>
+  </head>
+  <body>
+    <div id="production" hidden></div>
+    <!--RECOVER-->
+    <div id="designStudio" hidden>
+    <svg id="master" width="0" height="0" style="position: absolute" aria-hidden="true"></svg>
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 36 36" aria-hidden="true">
+            <path d="M2 6 20 1l14 6-17 6Z" fill="#10AA81"/>
+            <path d="M2 6v20l15 9V13Z" fill="#064B3D"/>
+            <path d="M17 13 34 7v13L17 35Z" fill="#BFEA60"/>
+            <path d="M17 13v22l17-15Z" fill="#068565"/>
+          </svg>Refold <button id="openWorkshop" data-ico="back" aria-label="Return to workshop">Workshop</button>
+      </div>
+      <nav aria-label="Studio">
+        <button id="banner" data-ico="pen">Design</button
+        ><button id="plan" data-ico="cut">Cut plan</button
+        ><button id="fold" data-ico="box">Fold in 3D</button>
+      </nav>
+      <div class="actions row">
+        <button class="square" id="undo" title="Undo" data-ico="undo"></button
+        ><button class="square" id="redo" title="Redo" data-ico="redo"></button
+        ><button class="square" id="guide" title="Studio guide" data-ico="help"></button
+        ><button class="primary" id="export" data-ico="download" aria-label="Print and export">Print<span>&amp; export</span></button>
+      </div>
+    </header>
+    <div id="app">
+      <aside id="tools" aria-label="Editing controls">
+        <div class="mobileTools">
+          <button class="mint" id="backToCanvas">Back to preview</button>
+        </div>
+        <div id="designPanel">
+          <div class="design-switch" role="group" aria-label="Banner settings">
+            <button id="editEvent" aria-pressed="true" data-ico="pen">Event &amp; size</button>
+            <button id="editStyle" aria-pressed="false" data-ico="palette">Artwork</button>
+          </div>
+          <div id="editFields">
+          <section class="pad">
+            <div class="between">
+              <h2>Banner size</h2>
+              <small id="saved"></small>
+            </div>
+            <div class="flex" id="dimensions"></div>
+            <button class="mint full mt" id="apply" hidden>Apply size &amp; update cuts</button><button class="full" id="discardSize" hidden>Discard size change</button
+            ><small id="sizeNote"></small>
+          </section>
+          <section class="pad">
+            <h2>Event details</h2>
+            <label class="field">Event name<input id="name" maxlength="52" /></label>
+            <label class="field">Tagline<input id="tag" maxlength="80" /></label>
+            <label class="field">Organiser or series<input id="org" maxlength="55" /></label>
+            <div class="flex">
+              <label class="field">Date<input id="date" maxlength="30" /></label
+              ><label class="field">Venue<input id="venue" maxlength="46" /></label>
+            </div>
+            <label class="check"
+              ><input type="checkbox" id="hem" />Hide date inside the tote hem</label
+            ><small id="hemNote" hidden></small>
+            <button class="line full mt" id="artShortcut" data-ico="palette">Edit artwork &amp; colours</button>
+          </section>
+          </div>
+          <div id="styleFields" hidden>
+          <section class="pad">
+            <h2>Logo &amp; background</h2>
+            <div class="flex mt">
+              <button class="attach" id="logoBtn" data-ico="upload">Logo</button
+              ><button class="attach" id="imageBtn" data-ico="photo">Photo</button>
+            </div>
+            <input hidden type="file" accept="image/png,image/jpeg,image/webp" id="upload" />
+            <div id="assets"></div>
+          </section>
+          <section class="pad">
+            <h2>Artwork</h2>
+            <div class="flex" id="looks"></div>
+            <label class="field" id="variantField"
+              >Composition<select id="variant">
+                <option>Original</option>
+                <option>Sunrise</option>
+                <option>High tide</option>
+                <option>Canopy</option>
+              </select></label
+            >
+            <div class="between field">
+              <h3 class="label">Colour palette</h3>
+              <button class="minor" id="resetColor">Reset colours</button>
+            </div>
+            <div class="row swatches" id="swatches"></div>
+            <div id="photoTools" hidden>
+              <label class="field"
+                >Photo position<input class="full" type="range" min="0" max="100" id="focus" /></label
+              ><button class="line full" id="extract">Use colours from photo</button>
+            </div>
+            <button class="line full mt" id="eventShortcut" data-ico="pen">Edit event details</button>
+          </section>
+          </div>
+        </div>
+        <div id="productPanel" hidden></div>
+        <div id="how" hidden></div>
+      </aside>
+      <main>
+        <div id="desk">
+          <div id="top" class="between">
+            <div id="doc"></div>
+            <button class="mint" id="openTools" aria-controls="tools"></button>
+            <div class="row">
+              <button id="photoMenu" title="Photo tools" class="line" data-ico="scan">Photo tools</button><button hidden id="returnToScan" title="Open the recovery workspace" data-ico="scan">Open recovery</button><button hidden id="scanDesign" class="line" data-ico="photo">Send to recovery</button><button id="compare" title="Compare layouts" class="line" data-ico="auto">Compare layouts</button
+              ><button
+                class="square line"
+                id="expand"
+                data-ico="expand"
+                title="Expand workspace"
+              ></button>
+            </div>
+          </div>
+          <div id="board"></div>
+          <div id="bar"></div>
+        </div>
+        <section id="gallery">
+          <div class="between">
+            <h2 id="gTitle">Finished products</h2>
+            <button id="summary"></button>
+          </div>
+          <div id="pieces"></div>
+        </section>
+      </main>
+    </div>
+    </div>
+    <div id="toast" role="status" hidden></div>
+    <dialog id="modal"></dialog>
+    <div id="paper"></div>
+    <script>
+      /*JS*/
+    </script>
+  </body>
+</html>

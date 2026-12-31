@@ -1,0 +1,26 @@
+[
+"Deadline",
+"Overprint",
+"A production countdown cut into horizontal strips. Offset the type and the film dissolves into a wall of posters.",
+[
+["split"],
+["shutter"],
+["rake"]
+],
+"horizontal",
+10,
+"Drag to rewind the countdown",
+"Drag to tear the film",
+[
+["b",550,320,1100,640,"#ff411b",0],
+["b",550,320,1100,640,"#171513",0,{"a":"0:0:1"}],
+["g",550,322,[["g","i 2 - 0:0:214 *",0,[["g","i 57 * p + sin 9 q 54 * + *",0,[["t",0,243,["09","08","07","06","05","04","03","02","01","00"],"Block",706,"#151411",-28,"middle",{"by":"u"}]],{"n":18,"clip":[-522,"i 28 * 255 -",1044,27]}]],{"n":5,"z":"1:1:0","a":"i 2 - abs 1 - -1 *"}]]],
+["g","i 5 % 215 * 120 +","i 5 / floor 178 * 143 + i 144 * p + sin q 49 * * +",[["b",0,0,203,167,["#ff4519","#f8eacc","#e0fd40"],0],["t",0,52,["CUT","05","FILM","12","END","09","REC"],"Tall",133,"#171513",-5,"middle"]],{"n":15,"z":"0:0:1","r":"i 72 * p + sin 6 *"}],
+["b",550,25,1100,50,"#171513",0],
+["t",21,34,"SILENCIO®    /    PICTURE LOCK","Mono",20,"#f9f7dd",1,"start"],
+["t",1078,34,"24 FRAMES PER SECOND","Mono",20,"#f9f7dd",1,"end"],
+["b",550,610,1100,60,"#171513",0],
+["b","i 20 *",610,1,"i 5 % 0.25 - 6 * 14 +","#ff4519",0,{"n":56}],
+["b","v 110 * 55 +",610,16,48,"#fff",0]
+]
+]

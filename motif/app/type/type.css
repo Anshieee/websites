@@ -1,0 +1,84 @@
+.typeLab{height:100dvh;width:100%;display:grid;grid-template-columns:clamp(218px,19vw,355px) minmax(0,1fr);grid-template-rows:76px minmax(0,1fr);background:var(--paper);overflow:hidden}
+.typeLab header,.typeLab header a,.typeLab nav,.typeLab aside>div:first-child,.tyLine,.tyLine label,.tyPaths,.tyMeta,.tyPointFooter,.tyPointFooter label{display:flex;align-items:center}
+.typeLab header{grid-column:1/-1;border-bottom:1px solid var(--rule);padding:0 2vw;gap:18px;background:#fafaf8;position:relative}
+.typeLab header a{font:700 31px InterTight,sans-serif;gap:6px;letter-spacing:-.075em;text-decoration:none}
+.typeLab header .mark{width:28px}
+.typeLab header strong{font:500 21px InterTight,sans-serif;border-left:1px solid #ccc;padding-left:17px;margin-right:auto}
+.typeLab nav{position:absolute;left:50%;transform:translateX(-50%);background:#eaeae5;padding:3px;border-radius:24px}
+.typeLab nav button,.tyPaths button{padding:9px 17px;border-radius:22px;font-size:14px}
+.typeLab nav button[aria-pressed=true]{background:white;box-shadow:0 1px 3px #15151519}
+.typeLab aside{min-height:0;display:flex;flex-direction:column;border-right:1px solid var(--rule)}
+.typeLab aside>div:first-child{height:60px;flex:none;padding:0 22px;justify-content:space-between}
+.typeLab aside>div:first-child button{height:38px;width:34px}
+.tyList{overflow:auto;scrollbar-width:thin}
+.tyList button{width:100%;font-size:clamp(22px,1.96vw,36px);justify-content:flex-start;padding:17px 21px;line-height:1.12;text-align:left;letter-spacing:-.045em;border-top:1px solid var(--rule)}
+.tyList button:hover{background:#ebece6}
+.tyList button[aria-pressed=true],.tyPaths button[aria-pressed=true]{background:var(--ink);color:white}
+.tyList i{background:var(--orange);width:7px;height:7px;border-radius:50%;margin-left:auto}
+.tyWork,.tyDesk,.tySpec,.tyPage{position:relative;min-height:0;min-width:0;display:flex;flex-direction:column}
+.tyDesk{flex:1;background:var(--tp);color:var(--tc)}
+.tyLine{padding:15px 2.25vw;gap:19px}
+.tyLine>input{font-size:20px;flex:1;min-width:0;border-bottom:1px solid color-mix(in srgb,currentColor 25%,transparent);padding:7px 1px;border-radius:0}
+.tyLine button{height:36px;font-size:14px}
+.tyBottom{gap:6px}
+.tyBottom label{font-size:14px;gap:7px;margin-left:9px}
+.tyBottom label:first-of-type{margin-left:auto}
+.tyBottom input{width:25px;cursor:pointer;height:28px}
+.tyBottom .tySwatch{font:500 19px InterTight;width:32px;height:32px;box-shadow:0 0 0 1px #8886;border-radius:50%}
+.tyPage,.tySpec{flex:1;overflow:hidden}
+.tyPage.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.tySpec+.tySpec{border-left:1px solid color-mix(in srgb,currentColor 25%,transparent)}
+.tyWord{position:absolute;inset:0 0 42px;overflow:hidden}
+.tyWord svg{display:block;position:relative;letter-spacing:normal;text-rendering:geometricPrecision}
+.tyWord:before,.tyWord:after{content:'';position:absolute;top:calc(50% - 8vw);left:0;right:0;height:1px;background:currentColor;opacity:.085}
+.tyWord:after{top:calc(50% + 7vw)}
+.tyName{position:absolute;bottom:4px;align-self:center;font-size:16px;border-radius:30px;padding:6px 15px;opacity:1!important}
+.tyName[aria-pressed=true]{border:1px solid currentColor}
+.tyControls{padding:17px 2.25vw 25px;border-top:1px solid var(--rule)}
+.tyPaths{gap:6px;overflow:auto;margin-bottom:22px;scrollbar-width:none}
+.tyPaths button{border:1px solid var(--rule);padding:7px 15px}
+.tyControls>div:last-child{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px 2.2vw}
+.tyControls label{min-width:0;font-size:14px}
+.tyControls output{float:right;color:#66665e;font-variant-numeric:tabular-nums}
+.typeLab input[type=range]{width:100%;height:20px;accent-color:#1b1b19;display:block;margin:5px 0 0;cursor:pointer}
+.tyToast{position:fixed;left:50%;transform:translateX(-50%);bottom:30px;background:#1a1919;color:white;padding:10px 18px;border-radius:27px}
+.tyInspect,.tyEmpty{display:grid;height:100%;color:#f3f3f0;background:#18191b;grid-template-columns:clamp(155px,15vw,245px) minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}
+.tyGlyphs{overflow:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-content:start;border-right:1px solid #fff2;scrollbar-width:thin}
+.tyGlyphs button{height:58px;font-size:26px;border-bottom:1px solid #fff1;border-right:1px solid #fff1}
+.tyGlyphs button:hover{background:#fff1}
+.tyGlyphs button[aria-pressed=true]{color:#fff;background:#fa5129}
+.tyGrid{min-width:0;min-height:0;display:flex;position:relative;flex-direction:column;background:radial-gradient(#ffffff17 .8px,transparent .9px) 0 0/19px 19px}
+.tyMeta,.tyPointFooter{padding:16px;gap:9px;flex-wrap:wrap;font-size:14px}
+.tyMeta strong{font-size:20px;margin-right:auto;font-weight:500}
+.tyMeta span{margin-right:12px;color:#bbb}
+.tyOutline{width:100%;flex:1;min-height:0;cursor:grab;touch-action:none}
+.tyOutline [data-node]{cursor:crosshair}
+.tyReadout{padding:12px;text-align:center;font:13px LabMonoDM,monospace}
+.tyPointFooter{grid-column:1/-1;justify-content:center;padding:20px;border-top:1px solid #fff2}
+.tyPointFooter label{gap:12px;margin-right:auto}
+.tyPointFooter input[type=range]{width:clamp(120px,14vw,300px);accent-color:#fc5b2c;margin:0}
+.tyPointFooter button,.tyMeta button{height:34px;padding:0 11px;border-radius:8px;background:#333435}
+.tyPointFooter button[aria-pressed=true]{background:#eeeee9;color:#161616}
+.tyPointFooter i{background:#76b9ff;width:8px;height:8px;border-radius:50%}
+.tyPointFooter i+i{background:#ff7351}
+@media(max-width:990px){.tyCss span{display:none}.tyControls>div:last-child{grid-template-columns:repeat(3,minmax(0,1fr))}.tyPaths button{padding:6px 10px}.typeLab header{gap:8px}.tyMeta span{display:none}}
+@media(max-width:760px){
+ .typeLab{grid-template-columns:100%;grid-template-rows:103px 52px minmax(0,1fr)}
+ .typeLab header{padding:0 12px 43px;gap:10px}.typeLab header a{font-size:25px}.typeLab header .mark{width:22px}.typeLab header strong{font-size:16px;padding-left:9px}
+ .typeLab header .solid{padding:0 10px;font-size:13px;min-height:34px}
+ .typeLab nav{bottom:5px}.typeLab nav button{padding:7px 16px}
+ .typeLab aside{border-bottom:1px solid var(--rule);flex-direction:row;min-width:0}
+ .typeLab aside>div:first-child{height:100%;padding:0 5px}.typeLab aside>div:first-child span{display:none}
+ .tyList{display:flex}.tyList button{width:auto;flex:none;gap:7px;white-space:nowrap;font-size:20px;padding:8px 13px;border:0}
+ .tyControls{padding:10px 14px 14px;max-height:32vh;overflow:auto}
+ .tyControls>div:last-child{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 21px}
+ .tyPaths{margin-bottom:12px}.tyLine{padding:7px 12px;gap:10px}.tyBottom{gap:4px}.tyBottom .tySwatch{width:24px;height:24px;font-size:16px}
+ .tyLine>input{font-size:16px}.tyBottom label{font-size:12px;gap:2px}
+ .tyPage.compare{grid-template-columns:100%;grid-template-rows:1fr 1fr}
+ .tySpec+.tySpec{border-left:0;border-top:1px solid currentColor}
+ .tyName{font-size:13px;padding:4px 9px}
+ .tyWord{bottom:30px}.tyInspect{grid-template-columns:100%;grid-template-rows:44px minmax(0,1fr) auto}
+ .tyGlyphs{display:flex;border-bottom:1px solid #fff2}.tyGlyphs button{height:100%;min-width:38px;font-size:20px}
+ .tyPointFooter{padding:9px;gap:6px}.tyPointFooter button,.tyMeta button{font-size:12px;padding:0 8px;height:30px}
+ .tyMeta{padding:7px}.tyPointFooter label{width:100%}.tyPointFooter input[type=range]{flex:1}.tyReadout{font-size:11px;padding:8px}
+}

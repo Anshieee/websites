@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stripe Press × Playdate · Motif Mix</title>
+<meta name="description" content="Blend two websites into an interactive hero and export your favourite hero as design.md.">
+<link rel="stylesheet" href="./fonts.css">
+<link rel="stylesheet" href="./press/shop.css">
+<link rel="preload" href="../type/instrument-serif.woff2" as="font" crossorigin>
+<link rel="preload" href="../type/dm-sans.woff2" as="font" crossorigin>
+<style>body>header{display:none!important}</style>
+</head>
+<body>
+<header>
+<a href="../" class="brand"><svg viewBox="0 0 32 32" width="31" fill="none" stroke="#ed511e" stroke-width="2.1"><circle cx="11" cy="12" r="8.5"/><circle cx="21" cy="20" r="8.5"/></svg>Motif <span>Mix</span></a>
+<section class="controls" aria-label="Source influence">
+<div class="channel"><button id="src0" aria-haspopup="dialog"></button><output id="val0" for="s0"></output><input type="range" id="s0" min="0" max="100" step="10" value="50"></div>
+<div class="channel"><button id="src1" aria-haspopup="dialog"></button><output id="val1" for="s1"></output><input type="range" id="s1" min="0" max="100" step="10" value="50"></div>
+</section>
+<button id="export"><svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 20 20"><path d="M10 2v11m-5-5 5 5 5-5M3 12v5h14v-5"/></svg>design.md</button>
+</header>
+<main>
+<section id="stage" tabindex="0" aria-label="Interactive bookstore. Use the left and right arrows or turn the crank.">
+<div id="scene">
+<div id="ground"></div>
+<div id="extras"></div>
+<div id="binding">
+ <div id="machine">
+  <div class="port"></div>
+  <div class="lcdcase"><button id="screen" data-act="open"></button></div>
+  <div class="speaker"></div><div class="led"></div>
+  <div class="pad"><button data-act="prev" aria-label="Previous book"></button><button data-act="next" aria-label="Next book"></button></div>
+  <button class="key keyB" data-act="back" aria-label="Previous page">B</button>
+  <button class="key keyA" data-act="open" aria-label="Open selected book">A</button>
+  <div class="label"></div><i class="screw"></i><i class="screw"></i><i class="screw"></i>
+ </div>
+ <div id="flap"><div id="cover" class="leaf"></div><div id="page" class="leaf"></div></div>
+ <div class="seam"></div>
+ <div id="crank"><button id="handle" aria-label="Turn the crank"><i class="pivot"></i><i class="rod"><i class="knob"></i></i></button></div>
+</div>
+<div id="folio"></div>
+</div>
+<a id="reference" target="_blank" rel="noopener"><img alt=""></a>
+</section>
+</main>
+<div id="announce" class="sr" aria-live="polite"></div>
+<dialog id="dialog" aria-labelledby="title"><div class="head"><h2 id="title"></h2><button data-act="close" aria-label="Close">×</button></div><div id="inside"></div></dialog>
+<script type="module" src="./host.mjs"></script>
+</body></html>

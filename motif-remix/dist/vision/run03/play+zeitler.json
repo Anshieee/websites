@@ -1,0 +1,17 @@
+[
+"Summer break",
+"Contact prints",
+"Pack a game for a holiday. Sort the snapshots like inventory on a handheld and spread them across the table.",
+[["split"], ["steps"], ["cut"]],
+"horizontal",
+5,
+"Drag to shuffle the snapshots",
+"Drag to pull out a print",
+[
+["b",550,320,1100,640,"#b3d4e3",0],
+["t",550,119,"Greetings from","Italic",127,"#305289",-6,"middle",{"a":1}],
+["g","i 2 - 62:121:211 * 550 +","i 144 * sin 61:29:0 * 361 + f 26 * - q f * 60 * -",[["b",5,8,333,407,"#597485",0,{"a":0.36}],["b",0,0,333,407,"#fffef6",0],["f",0,-21,306,333,["2-2.jpg","17-2.jpg","2-1.jpg","17.jpg","2-0.jpg"]],["t",0,185,["Out to sea","My high score","Room 17","Postcard","From Z."],"Hand",39,"#263361",0,"middle"],["b",10,-210,101,38,"#f6df9f",0,{"r":-6,"a":0.77}]],{"n":5,"lift":true,"r":"i 2 - 13:11:0 * p sin 10 * +","z":"1:.81:.56 f .1 * +"}],
+["g","901:884:1006","141:157:99",[["o",0,0,86,86,"#ffdf28"],["o",0,0,75,75,"none",{"s":"#172b68","sw":2}],["b",-18,-16,9,27,"#172b68",4],["b",18,-16,9,27,"#172b68",4],["p",0,0,"M-42 9Q0 70 42 9","none",{"s":"#172b68","sw":7}]],{"r":"p 30 +","z":"1:1:.7"}],
+["t","440:502:550","590:583:596","Summer break!","Hand","164:140:99","#f12e1a",-6,"middle",{"r":"-7:-7:0"}]
+]
+]

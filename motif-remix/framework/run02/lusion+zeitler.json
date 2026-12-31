@@ -1,0 +1,21 @@
+[
+"Fleur de Nuit",
+"A glass tunnel becomes a botanical specimen. Rotate its engraved petals to expose new symmetries.",
+"turn",
+12,
+"Turn the flower to change its symmetry.",
+"Turn to study the enlarged engraving.",
+"#310e1d",
+"#f8e7cc",
+"#ee904c",
+["Use the vanishing point of the mirrored tunnel for the centre of the flower.","Recast the repeated loops of the identity as one rotating monogram."],
+[
+["b",550,320,1100,640,"#391120",0],
+["g",550,320,[["f",0,-10,1330,998,"15-0.jpg",{"r":"p sin 6 *","z":"1.22 q .42 * +"}],["b",0,0,1470,1000,"#31041a",0,{"a":".23:.53:.78"}]],{"clip":["-550:-550:-292","-320:-320:-273","1100:1100:584","640:640:546","0:0:270"]}],
+["g",550,320,[["g",0,0,[["p",0,0,"M0 0 C-96 -132 -86 -235 0 -269 C86 -235 96 -132 0 0 C-39 -98 -41 -181 0 -244 C41 -181 39 -98 0 0Z","none",{"s":"#fce6be","sw":".7:1:1.6"}]],{"n":12,"r":"i 30 * p + q i * 2 * +"}],["o",0,0,278,278,"none",{"s":"#fce6be","sw":0.8}],["o",0,0,284,284,"none",{"s":"#fce6be","sw":0.7}]],{"z":".4:.95:.82 q .72 * + p 3 * sin .1 * +","r":"p .24 *"}],
+["g",550,321,[["t",-12,-5,"Fleur de","Italic",157,"#ffe9d3",-6,"middle"],["t",0,128,"Nuit","Display",204,"#ffe9d3",-9,"middle"]],{"a":"1 q -","z":"1.41:1:.71"}],
+["t",37,51,"Maison F.","Italic",37,"#fbe9ce",-1,"start"],
+["t",1060,47,"JARDIN NOCTURNE","Mono",14,"#fbe9ce",2,"end"],
+["t",39,599,"Collection Nº 12","Fine",25,"#fbe9ce",0,"start"],
+["t",1058,599,"Paris, Minuit","Italic",27,"#fbe9ce",0,"end"]
+]]

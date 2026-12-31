@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Motif Compose</title><meta name="description" content="Combine two design references and turn a journal into a moving landscape, a record or a kinetic sculpture. Play with the result and export your design.">
+<link rel="stylesheet" href="./studio.css"><link rel="preload" as="font" type="font/ttf" crossorigin href="./type/CormorantGaramond_400Regular.ttf">
+</head><body>
+<header><div class="brand"><svg id="mark" width="29" height="29" viewBox="-16 -16 32 32" aria-hidden="true"></svg>Motif <span>Compose</span></div>
+<div class="tabs"><a href="./vision/mix.html" style="color:inherit;text-decoration:none;padding:0 14px">Mix</a><button id="studio" class="active">Studio</button><button id="lab">Lab</button><button id="browse">All pairs <small>15</small></button></div>
+<div class="actions"><button id="brief" aria-label="Edit brief" data-icon="edit" title="Edit brief">Edit brief</button><button id="share" aria-label="Share mix" title="Share mix" data-icon="link"></button><button id="save" class="dark" data-icon="save" title="Export design">Export</button></div></header>
+<main>
+<div class="mix">
+<button id="one" class="source"></button>
+<div class="balance"><output id="wa"></output><input id="balance" type="range" min="0" max="100" value="50" aria-label="Influence of second source"><output id="wb"></output></div>
+<button id="two" class="source"></button>
+<button data-icon="swap" id="swap" aria-label="Swap source order" title="Swap order"></button>
+</div>
+<div class="workspace"><section id="stage" aria-label="Interactive website preview">
+<div class="surface" id="base"></div><div class="surface" id="over" aria-hidden="true"></div>
+<canvas id="art" aria-hidden="true"></canvas>
+<div id="rows" hidden></div><div class="inside"><div class="pub"><b id="mono"></b><span id="tag"></span></div>
+<nav><button id="index">Index</button><button id="about">About</button></nav>
+<div class="caption"><div class="pager"><button id="prev" aria-label="Previous entry" data-icon="left"></button><button id="next" aria-label="Next entry" data-icon="right"></button></div>
+<span id="counter"></span><button id="read"></button></div>
+<div class="bottom"><button id="sound" data-icon="play">Listen</button><button id="open">Open essay <span>+</span></button></div></div>
+<div id="detail" hidden></div>
+</section></div>
+<div id="tuning" hidden>
+<div class="seed"><button id="roll" data-icon="dice">Shuffle</button><button id="undo" data-icon="undo" aria-label="Undo shuffle"></button></div>
+<label><span id="shapeLabel"></span><input type="range" min="0" max="100" id="shape"><output id="shapeValue"></output></label>
+<label><span id="detailLabel"></span><input type="range" min="0" max="100" id="density"><output id="densityValue"></output></label>
+<button id="resetLab">Reset</button></div>
+<footer><div id="choices"></div><div class="tools">
+<button id="why" data-icon="sliders">Inspect</button><i></i>
+<button data-icon="desktop" aria-label="Desktop" class="active" id="desktop"></button>
+<button data-icon="mobile" aria-label="Phone" id="phone"></button>
+<button data-icon="pause" aria-label="Pause motion" id="pause"></button>
+<button data-icon="expand" id="expand" aria-label="Full preview"></button>
+</div></footer>
+</main>
+<section id="gallery" hidden><div class="galleryTitle"><h1>All pairs</h1><a href="./vision/mix.html" style="font-size:.9rem;color:inherit">Composition studies</a><div><button class="active" data-filter="all">All 15</button><button data-filter="study">Pilot 3</button><button data-filter="other">Held out 12</button><button data-filter="solo">Solo 6</button></div></div><div id="cards"></div></section>
+<dialog id="dialog"><div class="dialogHead"><h2></h2><button id="close" data-icon="x" aria-label="Close"></button></div><div id="contents"></div></dialog>
+<script type="module" src="./app.mjs"></script></body></html>

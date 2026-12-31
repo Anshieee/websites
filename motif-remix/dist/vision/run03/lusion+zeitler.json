@@ -1,0 +1,22 @@
+[
+"The Silk Engine",
+"The loom",
+"Pull a monogram into a shimmering skein of spun metal. Untwist the silk to read its pattern.",
+[
+["bloom"],
+["arch",510,312],
+["tide"]
+],
+"turn",
+16,
+"Turn to twist the filament",
+"Move to spread the fibres",
+[
+["b",550,320,1100,640,"*#544237 #362826 #160e14",0],
+["g","370:565:815","332:307:303",[["c",0,0,160,"h 2 * p + time .36 * + sin 235 * h 5 * i 2 * + cos 44 * +","h 3 * x 38 * + sin 173 * h i 3 * + cos 83 * +","none",{"n":55,"s":">#ae7341 #ffe9af #fff9da #af7345 #fbd697","sw":"1 q 1.3 * +"}]],{"r":"-31:14:90 y 11 * +","z":"1.9:1.04:.86 q .48 * +"}],
+["g","546:552:287","327:315:306",[["t",0,0,"Silk","Italic",174,"#fff6d9",-9,"middle"],["t",0,98,"Engine","Fine",122,"#fff6d9",-3,"middle"]],{"z":"1.56:.67:1.32","a":"1 q -"}],
+["t",46,54,"The weaving room","Italic",35,"#ffeab6",0,"start"],
+["t",1052,49,"Nº  16","Display",27,"#ffdaa2",0,"end"],
+["t",550,598,"FILAMENTS     OF     LIGHT","Mono",15,"#ffeacc",5,"middle"]
+]
+]

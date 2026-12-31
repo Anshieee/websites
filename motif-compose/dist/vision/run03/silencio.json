@@ -1,0 +1,14 @@
+[
+"Silencio",
+"horizontal",
+4,
+"Drag to rotate the label",
+"Drag to switch editions",
+[
+["b",550,320,1100,640,"|#fff #f9f9f7 #dad9d7",0],
+["g","550 p sin 165 * +",312,[["b",0,0,169,290,">#999 #ddd #fff #e5e5e6 #aaa #dadada",9],["o",0,-145,84,12,"#aaa"],["o",0,-145,72,9,"#eee"],["b","i 4 * 55 -",-82,"i 7 * 3 % 1 +",54,"#252527",0,{"n":28}],["t",0,23,["01","02","03","04"],"Tight",99,"#6f6f71",-6,"middle",{"by":"u"}]],{"r":"p sin 8 * b 23 * -","z":"1 b .7 * + q .79 * +"}],
+["g",550,322,[["t",0,-22,"DIGITAL","Tight",130,"#0f0f0f",-7,"middle"],["t",0,96,"PRODUCTS","Tight",130,"#0f0f0f",-7,"middle"],["t",0,164,"FOR CONTEMPORARY   ×   BRANDS","Tight",32,"#0f0f0f",-1,"middle"]],{"z":"1 b .52 * + q .38 * -"}],
+["t",550,53,"SILENCIO® VISUAL LANGUAGES","Mono",14,"#121212",0,"middle"],
+["b",1060,"i 5 * 254 +",14,"i 5 * 3 % 1 +","#111",0,{"n":28}]
+]
+]

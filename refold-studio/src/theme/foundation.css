@@ -1,0 +1,603 @@
+/* Interface tokens shared across the workshop, editors and file dialogs. */
+:root,
+#production,
+#rfstudio {
+  --ui: RefoldSans, 'Adwaita Sans', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui,
+    sans-serif;
+}
+body,
+#production,
+#rfstudio,
+#modal {
+  font-family: var(--ui);
+  color: var(--ink);
+  letter-spacing: 0;
+}
+body {
+  background: var(--space);
+}
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+button,
+#production button {
+  font-weight: 500;
+  letter-spacing: 0;
+  border-radius: var(--field-radius);
+  transition: background-color 0.16s,
+    border-color 0.16s,
+    color 0.16s,
+    box-shadow 0.16s,
+    transform 0.15s;
+}
+button:enabled:active {
+  transform: scale(0.98);
+}
+button:disabled {
+  cursor: default;
+}
+button:focus-visible,
+summary:focus-visible,
+#production button:focus-visible,
+#rfstudio button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+button.primary,
+#production button.v-primary,
+#rfstudio #rf-workshop,
+#openWorkshop {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-color: transparent;
+  font-weight: 600;
+}
+button.primary:hover,
+#production button.v-primary:hover,
+#rfstudio #rf-workshop:hover,
+#openWorkshop:hover {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+#production {
+  background: var(--space);
+}
+#production .v-desk {
+  min-height: 100dvh;
+}
+#production .v-card {
+  border-radius: var(--card-radius);
+  border-color: var(--line);
+  box-shadow: var(--edge);
+}
+#production .v-content {
+  width: min(93%, 1350px);
+  padding: 25px 0 36px;
+}
+#production .v-header {
+  display: flex;
+  align-items: stretch;
+  gap: clamp(26px, 4.6vw, 78px);
+  background: var(--panel);
+  padding: 0 max(3.5%, (100% - 1350px)/2);
+  height: 72px;
+  flex-wrap: nowrap;
+  border-bottom: 1px solid var(--line);
+}
+#production .v-brand,
+.brand,
+#rfstudio .rf-brand {
+  font-family: var(--ui);
+  letter-spacing: -1.25px;
+  font-weight: 600;
+  font-size: 25px;
+  gap: 8px;
+  align-items: center;
+  line-height: 1;
+}
+#production .v-brand svg,
+.brand > svg,
+#rfstudio .rf-brand svg {
+  width: 34px;
+  height: 34px;
+}
+#production .v-header .v-switch {
+  align-self: stretch;
+  align-items: stretch;
+  gap: 23px;
+  padding: 0;
+  order: 0;
+  width: auto;
+  border-radius: 0;
+  background: none;
+}
+#production .v-header .v-switch button {
+  display: flex;
+  position: relative;
+  gap: 8px;
+  min-height: 0;
+  flex: none;
+  padding: 0 4px;
+  font-size: 14px;
+  color: var(--muted);
+  border: 0;
+  border-radius: 0;
+  font-weight: 500;
+  background: transparent;
+  box-shadow: none;
+}
+#production .v-header .v-switch button::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 2px;
+  right: 2px;
+  height: 3px;
+  border-radius: 2px 2px 0 0;
+  background: var(--accent);
+  transform: scaleX(0);
+  transition: transform 0.2s;
+}
+#production .v-header .v-switch button:hover,
+#production .v-header .v-switch button[aria-pressed='true'] {
+  color: var(--accent);
+  background: none;
+}
+#production .v-header .v-switch button[aria-pressed='true'] {
+  font-weight: 600;
+}
+#production .v-header .v-switch button[aria-pressed='true']::after {
+  transform: scaleX(1);
+}
+#production .v-header .v-switch button svg {
+  display: inline;
+}
+#production .site-actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+#production #v-recover {
+  padding: 10px 11px;
+  color: var(--secondary);
+}
+#production #v-recover:hover {
+  background: var(--pale);
+  color: var(--accent);
+}
+#production #v-present {
+  background: var(--accent);
+  min-height: 42px;
+  padding: 10px 16px;
+  box-shadow: 0 1px 2px #00000010;
+}
+#production #v-present:hover {
+  background: var(--accent);
+}
+#production #v-present svg {
+  fill: var(--accent);
+  stroke: var(--accent);
+}
+#production .v-title {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-items: center;
+  margin: 0 0 22px;
+}
+#production h1,
+#production .v-title h1,
+#production .r-ledhead h1 {
+  font-size: clamp(29px, 2.65vw, 37px);
+  letter-spacing: -0.05em;
+  font-weight: 600;
+  line-height: 1.17;
+  overflow-wrap: anywhere;
+}
+#production h2 {
+  font-size: 20px;
+  letter-spacing: -0.04em;
+  font-weight: 600;
+}
+#production h3 {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+#production .project-meta {
+  margin-top: 8px;
+  display: flex;
+  gap: 14px;
+  color: var(--muted);
+  font-size: 14px;
+  align-items: center;
+  font-variant-numeric: tabular-nums;
+  flex-wrap: wrap;
+  line-height: 1.25;
+}
+#production .project-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+#production .project-meta span + span:before {
+  content: '';
+  width: 1px;
+  height: 13px;
+  background: var(--pale);
+  margin-right: 7px;
+}
+#production .v-title > .v-actions {
+  gap: 10px;
+  width: auto;
+  flex: none;
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: nowrap;
+}
+#production .v-title > .v-actions button {
+  flex: none;
+  min-height: 42px;
+  padding: 9px 15px;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+}
+#production .v-title > .v-actions button svg {
+  display: inline;
+}
+#production .v-actions button:not(.v-primary) {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  box-shadow: 0 1px 2px #0000000a;
+}
+#production .v-actions button:not(.v-primary):hover {
+  border-color: var(--line-strong);
+  background: var(--panel);
+}
+#production .v-title #v-svg {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-color: transparent;
+  box-shadow: 0 2px 3px #0000000c;
+}
+#production .v-title #v-svg:hover {
+  background: var(--accent);
+}
+#production .v-body,
+#production .v-group {
+  min-width: 0;
+}
+#production .v-switch {
+  background: var(--raised);
+  padding: 4px;
+  border-radius: 13px;
+  gap: 2px;
+}
+#production .v-switch button {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0;
+  border-radius: 10px;
+  color: var(--muted);
+}
+#production .v-switch button[aria-pressed='true'] {
+  color: var(--ink);
+  font-weight: 600;
+  background: var(--panel);
+  box-shadow: 0 1px 4px #00000018,
+    0 0 0 1px #00000006;
+}
+#production .v-figure,
+#production .r-kpis b,
+#production .r-compare,
+#production .v-netline {
+  font-variant-numeric: tabular-nums;
+}
+#modal {
+  border-radius: 22px;
+  padding: 24px 26px;
+  background: var(--panel);
+  max-height: 91dvh;
+  overflow: auto;
+}
+#modal::backdrop {
+  background: #00000080;
+  backdrop-filter: blur(5px);
+}
+#modal > .between > h2 {
+  letter-spacing: -0.04em;
+  font-size: 22px;
+  font-weight: 600;
+}
+#modal #close {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--raised);
+  color: var(--secondary);
+  flex-shrink: 0;
+}
+#modal #close:hover {
+  background: var(--pale);
+}
+#modal .r-download h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--secondary);
+  margin: 22px 0 10px;
+}
+#modal .r-download button {
+  border-radius: 14px;
+  padding: 14px;
+  gap: 12px;
+  background: var(--panel);
+  border-color: var(--line);
+  justify-content: flex-start;
+}
+#modal .r-download button:hover {
+  border-color: var(--line-strong);
+  background: var(--panel);
+}
+#modal .r-download button strong {
+  font-weight: 600;
+  line-height: 1.3;
+}
+#modal .r-download button small {
+  line-height: 1.35;
+  margin-top: 3px;
+}
+#modal .r-download button span:last-child {
+  margin-left: auto;
+  flex: none;
+}
+#modal .r-download button .dl-glyph {
+  width: 39px;
+  height: 41px;
+  background: var(--raised);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 11px;
+}
+#modal .r-download button .dl-glyph svg {
+  color: var(--ink);
+}
+#modal .r-download p {
+  font-size: 13px;
+  padding: 12px 14px;
+  background: var(--raised);
+  border-radius: 12px;
+}
+#modal .r-download label {
+  font-size: 14px;
+}
+#toast {
+  border-radius: 13px;
+  box-shadow: 0 4px 24px #00000025;
+  pointer-events: none;
+}
+@media (max-width: 1100px) {
+  #production .v-header {
+    gap: 28px;
+    padding-inline: 2.5%;
+    height: 66px;
+  }
+  #production .v-content {
+    width: 95%;
+    padding-top: 21px;
+  }
+  #production .v-header .v-switch {
+    gap: 12px;
+  }
+  #production .site-actions {
+    gap: 5px;
+  }
+  #production #v-present {
+    font-size: 13px;
+    padding: 10px 12px;
+    gap: 6px;
+  }
+  #production .v-brand {
+    font-size: 23px;
+  }
+}
+@media (max-width: 955px) {
+  #production .v-header {
+    gap: 20px;
+  }
+  #production .v-header .v-switch {
+    gap: 10px;
+  }
+  #production .v-header .v-switch button {
+    font-size: 13px;
+    gap: 5px;
+  }
+  #production #v-recover {
+    padding: 9px;
+  }
+  #production #v-recover span {
+    display: none;
+  }
+  #production #v-recover svg {
+    width: 21px;
+    height: 21px;
+  }
+}
+@media (max-width: 805px) {
+  #production .v-header {
+    column-gap: 12px;
+  }
+  #production .v-title > .v-actions button {
+    font-size: 13px;
+    padding: 9px 11px;
+    min-height: 39px;
+  }
+  #production .v-title {
+    margin-bottom: 18px;
+  }
+  #production .v-content {
+    width: 95%;
+  }
+  #production .v-header .v-switch button svg {
+    display: none;
+  }
+  #production .v-brand svg {
+    width: 31px;
+    height: 31px;
+  }
+  #production .project-meta {
+    gap: 10px;
+    font-size: 13px;
+  }
+  #production .project-meta span + span:before {
+    margin-right: 3px;
+  }
+}
+@media (max-width: 685px) {
+  #production .v-header {
+    height: auto;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 10px 4% 0;
+    gap: 5px 8px;
+    justify-content: space-between;
+  }
+  #production .v-header .v-switch {
+    width: 100%;
+    order: 3;
+    gap: 2vw;
+    height: 44px;
+  }
+  #production .v-header .v-switch button {
+    flex: 1;
+    gap: 6px;
+    font-size: 14px;
+    padding: 0 1px;
+  }
+  #production .v-header .v-switch button svg {
+    width: 16px;
+    display: inline;
+  }
+  #production .site-actions {
+    gap: 5px;
+  }
+  #production .v-title {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  #production .v-title > .v-actions {
+    width: 100%;
+    display: flex;
+    gap: 9px;
+  }
+  #production .v-title > .v-actions button {
+    flex: 1;
+    font-size: 14px;
+    padding: 8px 6px;
+  }
+  #production .v-title h1 {
+    font-size: 28px;
+  }
+  #production .v-content {
+    width: 93%;
+    padding: 18px 0 28px;
+  }
+  #production .project-meta {
+    gap: 12px;
+    margin-top: 6px;
+  }
+  #production .project-meta span {
+    gap: 5px;
+  }
+  #production .v-title {
+    margin-bottom: 15px;
+  }
+  #production .v-brand {
+    font-size: 23px;
+    gap: 6px;
+  }
+  #production #v-present {
+    min-height: 38px;
+    font-size: 13px;
+  }
+  #modal {
+    padding: 18px;
+    border-radius: 19px;
+    width: min(94%, 520px);
+  }
+}
+@media (max-width: 390px) {
+  #production .v-brand {
+    font-size: 21px;
+    gap: 4px;
+  }
+  #production .v-brand svg {
+    width: 28px;
+    height: 28px;
+  }
+  #production #v-recover {
+    padding: 4px;
+  }
+  #production #v-present {
+    padding: 7px 8px;
+    gap: 4px;
+    font-size: 12px;
+  }
+  #production .v-header .v-switch button {
+    font-size: 13px;
+  }
+  #production .project-meta {
+    font-size: 12px;
+    gap: 8px;
+  }
+  #production .site-actions {
+    gap: 2px;
+  }
+  #production .v-title > .v-actions button {
+    font-size: 13px;
+  }
+  #modal .r-download button .dl-glyph {
+    display: none;
+  }
+}
+@media (max-width: 355px) {
+  #production .v-header .v-switch button svg,
+  #production .project-meta svg {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+#production .v-header .v-switch button[aria-pressed='true'] {
+  box-shadow: none;
+}
+#production .v-header .v-switch button:focus-visible {
+  border-radius: 6px;
+}
+@media (max-width: 415px) {
+  #production .v-header .v-switch button {
+    font-size: 13px;
+  }
+  #production .v-title > .v-actions button {
+    min-height: 41px;
+  }
+}

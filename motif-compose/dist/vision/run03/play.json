@@ -1,0 +1,14 @@
+[
+"Playdate",
+"horizontal",
+3,
+"Drag through the hardware",
+"Drag to inspect the internals",
+[
+["b",550,320,1100,640,"#ffca2e",0],
+["g",550,320,[["f",0,0,1223,640,["17.jpg","17-2.jpg","17-1.jpg"],{"by":"u"}]],{"r":"b -9 *","z":"1 b .52 * + q .46 * +","clip":[-550,-320,1100,640]}],
+["g",25,28,[["b",67,38,136,79,"#151319",12],["t",67,34,"play","Bold",39,"#ffcd36",-2,"middle"],["t",67,65,"date","Bold",39,"#ffcd36",-2,"middle"]]],
+["g",966,538,[["o",0,0,72,72,"#ffdd53"],["t",0,-2,"Season","Bold",23,"#140c19",-1,"middle"],["t",0,32,"One","Bold",36,"#140c19",-1,"middle"]],{"r":"13 p 9 * sin 10 * +"}],
+["t",32,603,["01   /   CONSOLE","02   /   IN HAND","03   /   INSIDE"],"Mono",16,"#211825",1,"start",{"by":"u"}]
+]
+]

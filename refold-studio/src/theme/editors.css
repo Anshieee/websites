@@ -1,0 +1,603 @@
+/* The design and recovery workspaces use the same controls as Workshop. */
+#designStudio {
+  background: var(--panel);
+}
+#designStudio header {
+  background: var(--panel);
+}
+#designStudio header nav {
+  padding: 4px;
+  border-radius: 14px;
+  background: var(--raised);
+  border-color: transparent;
+}
+#designStudio header nav button {
+  font-weight: 500;
+  letter-spacing: 0;
+}
+#designStudio header nav button.active {
+  color: var(--ink);
+  font-weight: 600;
+  box-shadow: 0 1px 4px #00000016;
+  border-color: var(--line);
+}
+#designStudio #openWorkshop,
+#rfstudio #rf-workshop {
+  border-radius: 11px;
+  font: 580 13px var(--ui);
+  letter-spacing: 0;
+  display: inline-flex;
+  gap: 6px;
+  padding: 9px 11px;
+  background: var(--raised);
+  color: var(--ink);
+  border-color: transparent;
+}
+#designStudio #openWorkshop {
+  margin-left: 9px;
+}
+#designStudio #openWorkshop:hover,
+#rfstudio #rf-workshop:hover {
+  background: var(--pale);
+  color: var(--ink);
+}
+#designStudio #openWorkshop svg,
+#rfstudio #rf-workshop svg {
+  width: 16px;
+  height: 16px;
+}
+#designStudio #export {
+  padding: 10px 15px;
+  border-radius: 12px;
+  min-height: 40px;
+  font-size: 14px;
+  gap: 7px;
+  letter-spacing: 0;
+}
+#designStudio #export span {
+  margin-left: -3px;
+}
+#designStudio #returnToScan,
+#designStudio #scanDesign,
+#designStudio #compare,
+#designStudio #expand {
+  background: var(--panel);
+  white-space: nowrap;
+  font-size: 13px;
+  max-width: none;
+  padding: 8px 11px;
+  min-height: 36px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  font-weight: 500;
+  color: var(--ink);
+  letter-spacing: 0;
+}
+#designStudio #top .row button:hover {
+  background: var(--raised);
+}
+#designStudio #top .row {
+  gap: 7px;
+}
+#designStudio #top #expand {
+  padding-inline: 8px;
+}
+#designStudio #desk {
+  background-color: var(--raised);
+}
+#designStudio .pad h2,
+#designStudio #gallery h2 {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+#designStudio .pad h3 {
+  font-weight: 600;
+  letter-spacing: 0;
+}
+#designStudio .field {
+  font-size: 13px;
+  font-weight: 500;
+}
+#designStudio .unitField {
+  padding: 0 8px 0 11px;
+  gap: 4px;
+  border-radius: 13px;
+  background: var(--panel);
+}
+#designStudio .unitField > span {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+  background: var(--raised);
+  border-radius: 7px;
+  padding: 4px 6px;
+}
+#designStudio .unitField input {
+  font-weight: 470;
+  letter-spacing: -0.03em;
+  outline: none;
+  font-size: 14px;
+}
+#designStudio .unitField:focus-within > span {
+  color: var(--accent);
+  background: var(--pale);
+}
+#designStudio input[type='text'],
+#designStudio .field select,
+#designStudio .field > input[type='number'] {
+  font-family: var(--ui);
+  letter-spacing: 0;
+  font-size: 14px;
+  border-radius: 13px;
+}
+#designStudio .counter button {
+  border-radius: 10px;
+}
+#designStudio .counter {
+  border-radius: 13px;
+}
+#designStudio #saved {
+  color: var(--muted);
+  letter-spacing: 0;
+}
+#designStudio .thumb {
+  border-radius: 11px;
+}
+#designStudio .attach {
+  border-color: var(--line-strong);
+}
+#designStudio #bar button.primary {
+  border-radius: 13px;
+}
+#designStudio #gallery .caption {
+  font-size: 13px;
+}
+#designStudio #gallery #summary {
+  border-radius: 11px;
+}
+#designStudio #plan.active,
+#designStudio #fold.active,
+#designStudio #banner.active {
+  transform: none;
+}
+#designStudio #summary b {
+  font-weight: 600;
+}
+#designStudio .key {
+  color: var(--secondary);
+}
+#rfstudio {
+  color-scheme: dark;
+}
+#rfstudio .rf-switch {
+  border: 0;
+  background: var(--raised);
+}
+#rfstudio .rf-switch button {
+  font-weight: 500;
+}
+#rfstudio .rf-steps button {
+  font-weight: 500;
+}
+#rfstudio .rf-project button {
+  min-height: 36px;
+}
+#rfstudio .rf-stage {
+  background-color: var(--raised);
+}
+#rfstudio button {
+  letter-spacing: 0;
+  border-radius: 12px;
+  font-weight: 500;
+}
+#rfstudio .rf-panel h2,
+#rfstudio .rf-controls h2 {
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+#rfstudio button#rf-next {
+  border-radius: 13px;
+}
+#modal .download {
+  gap: 13px;
+  align-items: center;
+}
+#modal .download .fileIcon {
+  background: var(--raised);
+  padding: 8px;
+  border-radius: 10px;
+}
+#modal .download .svgBadge {
+  font-size: 12px;
+  font-weight: 500;
+}
+#modal .download small {
+  font-weight: 420;
+  line-height: 1.4;
+}
+@media (max-width: 1100px) and (min-width: 781px) {
+  #designStudio header {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 8px;
+  }
+  #designStudio #export span {
+    display: none;
+  }
+  #designStudio #export {
+    padding: 9px 11px;
+  }
+  #designStudio .brand {
+    gap: 5px;
+    font-size: 22px;
+  }
+  #designStudio #openWorkshop {
+    font-size: 12px;
+    padding: 8px;
+    margin-left: 5px;
+  }
+  #designStudio #top {
+    flex-wrap: wrap;
+  }
+  #designStudio #top .row {
+    gap: 5px;
+  }
+  #designStudio #top .row button {
+    font-size: 12px;
+    padding: 7px 9px;
+  }
+  #designStudio #top #doc {
+    min-width: 0;
+  }
+  #designStudio #gallery h2 {
+    font-size: 16px;
+  }
+}
+@media (max-width: 915px) and (min-width: 781px) {
+  #designStudio header nav button {
+    font-size: 13px;
+    gap: 4px;
+    padding: 8px;
+  }
+  #designStudio header nav button svg {
+    display: none;
+  }
+  #designStudio #openWorkshop svg {
+    display: none;
+  }
+  #designStudio .brand > svg {
+    width: 30px;
+  }
+  #designStudio .actions > .square {
+    padding: 6px;
+  }
+  #designStudio #top .row button:not(#expand) svg {
+    display: none;
+  }
+}
+@media (max-width: 780px) {
+  #designStudio header {
+    padding: 10px 3%;
+    gap: 9px 6px;
+  }
+  #designStudio .brand {
+    font-size: 21px;
+    gap: 5px;
+  }
+  #designStudio .brand > svg {
+    width: 28px;
+    height: 28px;
+  }
+  #designStudio #openWorkshop {
+    padding: 7px 8px;
+    font-size: 12px;
+    margin-left: 5px;
+  }
+  #designStudio #top .row {
+    gap: 4px;
+    justify-content: flex-start;
+  }
+  #designStudio #top .row button {
+    font-size: 12px;
+    padding: 7px 8px;
+    min-height: 33px;
+  }
+  #designStudio #top #returnToScan {
+    margin-left: 0;
+  }
+  #designStudio .unitField input {
+    font-size: 16px;
+  }
+  #designStudio .mobileTools {
+    background: var(--panel);
+  }
+  #rfstudio .rf-brand {
+    font-size: 21px;
+    gap: 5px;
+  }
+  #rfstudio .rf-brand svg {
+    width: 27px;
+  }
+  #rfstudio #rf-workshop svg {
+    display: none;
+  }
+  #rfstudio #rf-workshop {
+    padding: 7px 9px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 565px) {
+  #designStudio #export span,
+  #designStudio #openWorkshop svg {
+    display: none;
+  }
+  #designStudio #export {
+    padding: 8px 10px;
+    min-height: 36px;
+    font-size: 13px;
+  }
+  #designStudio #top .row button:not(#expand) svg {
+    display: none;
+  }
+  #designStudio .actions > .square {
+    padding: 5px;
+  }
+  #designStudio #gallery h2 {
+    font-size: 16px;
+  }
+  #designStudio #top .row button {
+    font-size: 11.5px;
+    padding: 6px;
+  }
+  #designStudio #top .row {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+@media (max-width: 395px) {
+  #designStudio .brand {
+    font-size: 18px;
+    gap: 4px;
+  }
+  #designStudio .brand > svg {
+    width: 24px;
+  }
+  #designStudio #openWorkshop {
+    font-size: 11.5px;
+    padding-inline: 6px;
+  }
+  #designStudio #export svg {
+    display: none;
+  }
+  #designStudio #export {
+    font-size: 12px;
+    padding: 7px 8px;
+    min-height: 33px;
+  }
+  #designStudio .actions > .square {
+    padding: 4px;
+  }
+  #designStudio .actions > .square svg {
+    width: 16px;
+  }
+  #rfstudio .rf-brand {
+    font-size: 18px;
+  }
+  #rfstudio #rf-workshop {
+    padding: 6px;
+    font-size: 12px;
+  }
+  #rfstudio .rf-project {
+    gap: 4px;
+  }
+  #designStudio #top .row button {
+    font-size: 11px;
+  }
+}
+@media (max-width: 354px) {
+  #designStudio .brand > svg {
+    display: none;
+  }
+  #rfstudio .rf-brand svg {
+    display: none;
+  }
+  #rfstudio .rf-brand {
+    font-size: 17px;
+  }
+}
+#designStudio .design-switch {
+  display: flex;
+  gap: 3px;
+  border-radius: 14px;
+  background: var(--raised);
+  margin: 16px 16px 0;
+  padding: 4px;
+}
+#designStudio .design-switch button {
+  flex: 1;
+  padding: 8px 7px;
+  min-height: 37px;
+  font-size: 0.875rem;
+  color: var(--secondary);
+  gap: 6px;
+}
+#designStudio .design-switch button[aria-pressed='true'] {
+  color: var(--ink);
+  font-weight: 600;
+}
+#designStudio .design-switch button svg {
+  width: 16px;
+}
+#designStudio .edit-target {
+  position: absolute;
+  z-index: 1;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  cursor: text;
+  background: transparent;
+}
+#designStudio .edit-target:hover,
+#designStudio .edit-target:focus-visible {
+  background: var(--panel);
+  border-color: var(--line);
+  outline: 1px solid var(--accent);
+}
+#designStudio .field,
+#designStudio .note,
+#designStudio .check {
+  font-size: 0.875rem;
+}
+#designStudio #discardSize {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+#designStudio .look {
+  border-radius: 12px;
+  overflow: hidden;
+}
+#designStudio .look svg {
+  transition: transform 0.35s var(--ease);
+}
+#designStudio .look:hover svg {
+  transform: scale(1.045);
+}
+#designStudio .look.active {
+  color: var(--accent);
+}
+#designStudio #photoMenu {
+  padding: 8px 11px;
+  font-size: 0.875rem;
+  min-height: 36px;
+  font-weight: 500;
+  border-color: var(--line);
+}
+#designStudio #sheet {
+  border-radius: 2px;
+}
+#designStudio #gallery .caption {
+  font-size: 0.875rem;
+}
+#designStudio [data-drag] {
+  transition: filter 0.18s;
+}
+#designStudio [data-drag]:hover {
+  filter: brightness(1.09);
+}
+#designStudio .swatches label {
+  transition: transform 0.2s var(--ease);
+}
+#designStudio .swatches label:hover {
+  transform: translateY(-3px);
+}
+#designStudio .design-switch [aria-pressed='true'],
+#designStudio #camera.rf-slide:before {
+  background: var(--pale);
+}
+#modal .photo-paths {
+  margin-top: 15px;
+  display: grid;
+  gap: 9px;
+}
+#modal .photo-paths button {
+  display: flex;
+  white-space: normal;
+  justify-content: flex-start;
+  text-align: left;
+  border: 1px solid var(--line);
+  gap: 15px;
+  padding: 15px;
+  font-size: 1rem;
+}
+#modal .photo-paths small {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--muted);
+  font-weight: 430;
+}
+#modal .photo-paths svg {
+  color: var(--accent);
+}
+#modal #rf-modal-title {
+  overflow-wrap: anywhere;
+}
+#designStudio #sheet svg {
+  display: block;
+}
+#designStudio #sheet button {
+  min-width: 0;
+  min-height: 0;
+}
+#rfstudio .rf-steps button b {
+  transition: color 0.25s,
+    background-color 0.25s,
+    transform 0.25s;
+}
+#rfstudio .rf-steps button[aria-pressed='true'] b {
+  transform: scale(1.08);
+}
+@media (max-width: 780px) {
+  #designStudio #top {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    flex-wrap: nowrap;
+  }
+  #designStudio #top .row {
+    width: auto;
+    flex-wrap: nowrap;
+    gap: 5px;
+    justify-content: flex-end;
+  }
+  #designStudio #openTools {
+    min-height: 36px;
+    align-items: center;
+    padding-inline: 10px;
+  }
+  #designStudio #top .row button {
+    font-size: 0.8125rem;
+    min-height: 36px;
+  }
+  #designStudio #top #photoMenu {
+    font-size: 0;
+    width: 36px;
+    padding: 7px;
+    gap: 0;
+  }
+  #designStudio #top .row #photoMenu svg {
+    display: block;
+  }
+  #designStudio .mobileTools {
+    padding: 8px 14px;
+    border-bottom: 1px solid var(--line);
+  }
+  #designStudio .field input,
+  #designStudio select:not(#speed) {
+    font-size: 1rem;
+  }
+  #designStudio .actionline {
+    font-size: 0.8125rem;
+  }
+  #designStudio #gallery .caption small {
+    font-size: 0.75rem;
+  }
+}
+@media (max-width: 360px) {
+  #designStudio #top #compare {
+    font-size: 0;
+    padding: 7px;
+    gap: 0;
+    width: 36px;
+  }
+  #designStudio #top .row #compare svg {
+    display: block;
+  }
+  #designStudio .design-switch button {
+    font-size: 0.8125rem;
+  }
+  #designStudio .design-switch {
+    margin-inline: 12px;
+  }
+}

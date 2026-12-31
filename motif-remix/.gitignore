@@ -1,0 +1,5 @@
+.motif/
+.env*
+*.recipe.json
+node_modules/
+__pycache__/

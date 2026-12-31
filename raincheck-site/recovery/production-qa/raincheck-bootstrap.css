@@ -1,0 +1,25 @@
+/* Independent of the original preferences shell and later-floor loading overlay. */
+#raincheckBoot {
+  position:fixed; inset:0; z-index:2147483000; isolation:isolate;
+  box-sizing:border-box; display:grid; place-items:center;
+  padding:clamp(22px,8vw,84px); overflow:auto;
+  background:radial-gradient(ellipse at 52% 38%,#172838 0%,#111b28 48%,#080e16 100%);
+  color:#f5eedf; font:400 15px/1.6 system-ui,sans-serif;
+}
+body > #raincheckBoot:not([hidden]){z-index:2147483000!important;touch-action:pan-y pinch-zoom}
+#raincheckBoot[hidden],#raincheckBoot [hidden]{display:none!important}
+#raincheckBootPanel{width:min(100%,420px); margin:auto}
+#raincheckBootTitle{margin:0 0 .4rem; font:400 clamp(2rem,10vw,4rem)/.98 Georgia,serif;letter-spacing:-.04em}
+#raincheckBootTitle em{color:#e4b983;font-weight:400}
+#raincheckBootTrack{height:2px;max-width:14rem;margin:1.55rem 0 1.15rem;overflow:hidden;background:#3c4852}
+#raincheckBootTrack::before{content:"";display:block;width:37%;height:100%;background:#d8aa73;animation:raincheck-boot-drift 1.6s ease-in-out infinite alternate}
+#raincheckBootStatus{margin:0;font-size:1rem;font-weight:650;letter-spacing:.01em}
+#raincheckBootDetail{margin:.28rem 0 0;color:#c0ccd6;font-size:.875rem}
+#raincheckBootRetry,#raincheckBootReload{display:inline-block;min-height:44px;margin-top:1rem;padding:.48rem .82rem;border:1px solid #8f7865;border-radius:5px;background:#242c36;color:#f5eedf;line-height:1.6;cursor:pointer;text-decoration:none}
+#raincheckBootRetry:focus-visible,#raincheckBootReload:focus-visible{outline:2px solid #e4b983;outline-offset:3px}
+#raincheckBoot[data-phase=failed] #raincheckBootTrack::before{animation:none;width:100%;background:#a17f73}
+#raincheckBootSlow{display:none;margin:.6rem 0 0;color:#d0b698;font-size:.86rem}
+#raincheckBoot[data-slow=true]:not([data-phase=failed]) #raincheckBootSlow{display:block}
+@keyframes raincheck-boot-drift{from{transform:translateX(0)}to{transform:translateX(172%)}}
+@media(prefers-reduced-motion:reduce){#raincheckBootTrack::before{animation:none;width:45%}}
+

@@ -1,0 +1,62 @@
+ANSH CHAUHAN   /   THE COAST
+
+High Water    ·  Motif     ·  grand piano, electric piano and strings
+Open Line     ·  Kelp      ·  clean electric guitar and a sampled backbeat
+Paper Wings   ·  Compose   ·  vibraphone, marimba and picked guitar
+
+These three arrangements share a 32-bar score in D major at 90 BPM.
+Choose Follow scenes in Creative space / Tapes to hear the lead change
+as you cross the horizon. Pick a track to stay with one arrangement.
+
+Recordings and instruments
+
+Salamander Grand Piano V3 by Alexander Holm, CC BY 3.0.
+https://archive.org/details/SalamanderGrandPianoV3
+https://creativecommons.org/licenses/by/3.0/
+Velocity layers 4 and 8 were resampled, transposed, edited and mixed.
+
+Roland TR-707 recordings by Francois Dion and TR-808 recordings by
+Michael Fischer. Edited, retuned and sequenced from the sample libraries
+packaged by Charles Holbrow for Fluid Music.
+https://github.com/fluid-music/open-drums
+
+TimGM6mb by Tim Brechbill and David Bolton, rendered with FluidSynth.
+Mix and effects rendered using Pedalboard and SciPy.
+Only the finished stereo music is played here.
+
+
+Earlier recordings
+──────────────────
+FORMANT  /  MOTIF MIX
+Music for Lusion × Silencio
+
+Soft Signal   ·  96 BPM    ·  electric piano, fingered bass, vibraphone and TR-808
+After Rain    ·  84 BPM    ·  grand piano, cello, strings and soft percussion
+Night Bus     ·  116 BPM   ·  organ, synth bass, guitar, piano and TR-909
+
+Three original 16-bar arrangements for the speaker and turntable editions.
+Music was sequenced with pretty_midi, rendered with FluidSynth and mixed with
+Spotify's Pedalboard. Each arrangement has four independently playable parts.
+
+SAMPLE CREDITS
+
+Salamander Grand Piano V3 by Alexander Holm
+https://archive.org/details/SalamanderGrandPianoV3
+Creative Commons Attribution 3.0
+https://creativecommons.org/licenses/by/3.0/
+The velocity 4 and 8 recordings were resampled, transposed, edited, layered
+and processed for these tracks. Distributed as @audio-samples/piano-velocity4
+and @audio-samples/piano-velocity8.
+
+TR-808 recordings by Michael Fischer
+http://machines.hyperreal.org/categories/drum-machines/TR-808/samples/
+TR-909 recordings from the Hyperreal drum machine archive
+http://machines.hyperreal.org/categories/drum-machines/TR-909/samples/
+Both collections are packaged by Charles Holbrow for Fluid Music.
+https://github.com/fluid-music/open-drums
+The percussion parts use edited and sequenced recordings from these kits.
+
+TimGM6mb instrument sound bank by Tim Brechbill and David Bolton
+https://github.com/craffel/pretty-midi
+Used in the FluidSynth instrument renders. The site streams the rendered
+stereo parts. The source sound bank is not included in the site.

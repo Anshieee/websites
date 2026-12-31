@@ -1,0 +1,2190 @@
+{
+  "name": "Bias",
+  "continuity": "Keep the same selected look and its construction note across ratios, at either source boundary and when switching editions.",
+  "observations": [
+    {
+      "id": "zeitler",
+      "signature": "The cover frames a tall, hairline menu inside warm still life. Detail 1 repeats an interlocked monogram like warp threads.",
+      "interaction": "The cover shows an open navigation panel with a close affordance. Propose pull-to-reveal for the layer beneath.",
+      "composition": "A soft inset project sample faces a strict slate half on the laptop. Detail 2 sets a single angled phone on a woven field.",
+      "personality": "Quiet, tactile studio. Objects look hand placed.",
+      "typography": "A narrow high-contrast serif in capitals carries navigation. Small practical type sits low.",
+      "imagery": "Low warm daylight, wood and plaster on the cover. Detail 3 gives a canvas bag and strap the hero role.",
+      "materials": "Walnut, ink blue, parchment, faded blue weave and monogrammed cloth.",
+      "motion": "No recorded movement. Infer slow unwrapping from the textile and the menu split.",
+      "density": "A small knot of information leaves room around the product.",
+      "navigation": "A vertical sequence of destinations with a tiny secondary contact block."
+    },
+    {
+      "id": "grids",
+      "signature": "Huge stepped black shapes on grey at the top of the cover. Detail 1 makes the negative space into letter counters.",
+      "interaction": "A scroll cue and timed rows suggest exploration by chapter. Propose grabbing a row to inspect it.",
+      "composition": "A full-width shallow masthead. The right half fills with ruled rows and the left stays empty down to the low title.",
+      "personality": "Pedagogical, exacting, with a playful disregard for how big type should be.",
+      "typography": "Geometric modular display letters against a tightly spaced low grotesk title. Tiny sans entries with hanging numerals.",
+      "imagery": "No conventional photos appear in either frame. The letter grid supplies the image.",
+      "materials": "Pure black ink, white paper and warm grey in the header.",
+      "motion": "No recorded movement. Suggest stepped alignment as the active row changes.",
+      "density": "Very dense horizontal courses against an exceptionally clear field.",
+      "navigation": "Number, chapter, duration. Seventeen entries lead the eye down the right edge."
+    }
+  ],
+  "editions": [
+    {
+      "id": "pleat",
+      "name": "Pleat",
+      "gesture": "Pull the pleated image open",
+      "idea": "Pull the portrait sideways to unfold the garment. Pick another look to see how its fabric holds the folds.",
+      "arc": [
+        "Photo inset beside a tall slate menu",
+        "Monogram wallpaper with a desk print and a fluted edge",
+        "Full-bleed diptych with a vertical fan at the seam",
+        "Gallery accordion between two cropped neighbours",
+        "Freestanding pleated portrait splitting a giant type specimen",
+        "Portrait teased into unequal column modules under block type",
+        "Accordion drops into horizontal stepped treads",
+        "Side-on sample with a measured right index",
+        "Narrow proof at the edge of an overscale syllabus"
+      ],
+      "poses": [
+        {
+          "step": 1,
+          "layout": "Echo the open navigation on Zeitler’s screen. Place a sharp photograph over the softly lit left half and stack six serif destinations on slate.",
+          "mobile": "Keep the open menu in two columns below the print. Place the current look beneath the six destinations.",
+          "gesture": "Press on the portrait to open the narrow fold, then choose the next item from the atelier menu.",
+          "transition": "Draw the inset out of the cover, keeping the vertical divide as the first fold. At the adjacent source, slide a single opaque mask across the image over 460ms. Keep the receding sheet inside its own column.",
+          "type": "Instrument Serif at 107px with 39px garment names in the vertical menu.",
+          "surface": "Warm defocused fabric and a dusk-blue right page with bone-white letters.",
+          "left": "Carry over the open navigation, inset card, quiet contact block and looped corner signature.",
+          "right": "Introduce a repeated numerical spine and uniform selection increments.",
+          "colors": [
+            "#3c4752",
+            "#f2e6d8",
+            "#f6c293"
+          ],
+          "params": {
+            "fold": [
+              6,
+              5,
+              0,
+              0,
+              0
+            ],
+            "back": "studio",
+            "wide": {
+              "art": [
+                292,
+                309,
+                321,
+                419,
+                0
+              ],
+              "title": [
+                "word",
+                741,
+                89,
+                108
+              ],
+              "menu": [
+                "menu",
+                649,
+                178,
+                467,
+                307
+              ],
+              "caption": [
+                649,
+                517
+              ],
+              "hint": [
+                292,
+                563
+              ],
+              "others": [],
+              "decals": [
+                [
+                  1143,
+                  32,
+                  "mark",
+                  "r"
+                ],
+                [
+                  1107,
+                  111,
+                  "Collection Nº 03",
+                  "r"
+                ]
+              ]
+            },
+            "phone": {
+              "art": [
+                195,
+                150,
+                184,
+                243,
+                0
+              ],
+              "title": [
+                "word",
+                99,
+                382,
+                88
+              ],
+              "menu": [
+                "compact",
+                24,
+                435,
+                344,
+                132
+              ],
+              "caption": [
+                24,
+                590
+              ],
+              "hint": [
+                195,
+                303
+              ],
+              "others": [],
+              "decals": [
+                [
+                  360,
+                  371,
+                  "mark",
+                  "r"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "step": 2,
+          "layout": "Hang a single fluted print inside a plain central mount on monogrammed blue wallpaper. Let the name run above and the selection down its left margin.",
+          "mobile": "Keep a small border of woven marks around an inset portrait mount with a horizontal selector.",
+          "gesture": "Pull to feel the narrow creases smooth away. Select a numbered material at the margin.",
+          "transition": "Tilt the sheet as it lifts out of the warm mount. Pinch only the outermost flutes.",
+          "type": "A 135px narrow Roman name and a sentence-case list in Instrument Serif.",
+          "surface": "A dove-blue repeat, brown ink and a cotton unprinted centre.",
+          "left": "Repeat a drawn B in vertical chains on blue like the interlocked project initials.",
+          "right": "Sort six names against a uniform vertical run of folio numbers.",
+          "colors": [
+            "#eee6d8",
+            "#402016",
+            "#8b3b26"
+          ],
+          "params": {
+            "fold": [
+              22,
+              9,
+              0,
+              0,
+              0
+            ],
+            "back": "repeat",
+            "wide": {
+              "art": [
+                732,
+                307,
+                361,
+                480,
+                4
+              ],
+              "title": [
+                "word",
+                387,
+                119,
+                135
+              ],
+              "menu": [
+                "menu",
+                243,
+                216,
+                267,
+                287
+              ],
+              "caption": [
+                240,
+                523
+              ],
+              "hint": [
+                731,
+                577
+              ],
+              "others": [],
+              "decals": []
+            },
+            "phone": {
+              "art": [
+                195,
+                260,
+                223,
+                300,
+                3
+              ],
+              "title": [
+                "word",
+                195,
+                67,
+                87
+              ],
+              "menu": [
+                "rail",
+                47,
+                574,
+                296,
+                52
+              ],
+              "caption": [
+                48,
+                475
+              ],
+              "hint": [
+                195,
+                437
+              ],
+              "others": [],
+              "decals": []
+            }
+          }
+        },
+        {
+          "step": 3,
+          "layout": "A bleed of magnified fabric takes the left side. A single fanned panel crosses its vertical join, with a large name and short horizontal contact strip to the right.",
+          "mobile": "Drop the join to a horizontal line behind the portrait and set the title just below it.",
+          "gesture": "Drag across the seam to flatten the panel. Pick a textile from the short strip.",
+          "transition": "Open the hinged pair like a book. Let the left page turn to reveal the fabric of the new selection.",
+          "type": "Instrument Serif 212px. Leave its close letterspacing intact.",
+          "surface": "Warm vellum beside a crop of the selected textile.",
+          "left": "Rework the large soft backdrop and sharp inset on the studio laptop.",
+          "right": "The split follows a fixed module. Place the selector and caption against the same baseline grid.",
+          "colors": [
+            "#f5e8d9",
+            "#341e19",
+            "#993517"
+          ],
+          "params": {
+            "fold": [
+              10,
+              16,
+              -38,
+              0,
+              0
+            ],
+            "back": "macro",
+            "wide": {
+              "art": [
+                472,
+                307,
+                380,
+                511,
+                -5
+              ],
+              "title": [
+                "word",
+                959,
+                163,
+                212
+              ],
+              "menu": [
+                "rail",
+                788,
+                349,
+                342,
+                65
+              ],
+              "caption": [
+                791,
+                483
+              ],
+              "hint": [
+                956,
+                303
+              ],
+              "others": [],
+              "decals": [
+                [
+                  1143,
+                  39,
+                  "Collection Nº 03",
+                  "r"
+                ]
+              ]
+            },
+            "phone": {
+              "art": [
+                195,
+                193,
+                240,
+                319,
+                -4
+              ],
+              "title": [
+                "word",
+                195,
+                441,
+                89
+              ],
+              "menu": [
+                "rail",
+                23,
+                598,
+                344,
+                54
+              ],
+              "caption": [
+                23,
+                512
+              ],
+              "hint": [
+                195,
+                380
+              ],
+              "others": [],
+              "decals": []
+            }
+          }
+        },
+        {
+          "step": 4,
+          "layout": "A triptych on ink blue. The full central exposure floats higher than two tilted neighbours. Tuck the name in the clear top margin.",
+          "mobile": "Turn the two neighbours into selectable tabs at the short edges and reserve the lower quarter for navigation.",
+          "gesture": "Pick a neighbouring print or a swatch. Pull the print to flatten its fluted edges.",
+          "transition": "The angled side prints move behind the selected sheet. Straighten its top and retain a rhythm of short creases.",
+          "type": "High-contrast Instrument Serif at 100px. Centre the name on the hanging line.",
+          "surface": "Faded slate, porcelain type and a warm cream accent.",
+          "left": "Frame three fashion portraits as small physical objects in a dark studio.",
+          "right": "Align all three optical centres on a single course, with a measured six-part selector.",
+          "colors": [
+            "#25313d",
+            "#f4ebd9",
+            "#e6ad82"
+          ],
+          "params": {
+            "fold": [
+              12,
+              14,
+              5,
+              0,
+              0
+            ],
+            "back": "dark",
+            "wide": {
+              "art": [
+                600,
+                307,
+                337,
+                411,
+                0
+              ],
+              "title": [
+                "word",
+                600,
+                56,
+                100
+              ],
+              "menu": [
+                "rail",
+                814,
+                535,
+                350,
+                62
+              ],
+              "caption": [
+                36,
+                526
+              ],
+              "hint": [
+                600,
+                562
+              ],
+              "others": [
+                [
+                  180,
+                  316,
+                  195,
+                  -10
+                ],
+                [
+                  1020,
+                  316,
+                  195,
+                  10
+                ]
+              ],
+              "decals": [
+                [
+                  34,
+                  24,
+                  "mark"
+                ],
+                [
+                  1160,
+                  32,
+                  "Nº 03",
+                  "r"
+                ]
+              ]
+            },
+            "phone": {
+              "art": [
+                195,
+                281,
+                255,
+                347,
+                0
+              ],
+              "title": [
+                "word",
+                195,
+                53,
+                96
+              ],
+              "menu": [
+                "rail",
+                21,
+                593,
+                348,
+                55
+              ],
+              "caption": [
+                22,
+                512
+              ],
+              "hint": [
+                195,
+                481
+              ],
+              "others": [
+                [
+                  -19,
+                  293,
+                  111,
+                  -9
+                ],
+                [
+                  409,
+                  293,
+                  111,
+                  9
+                ]
+              ],
+              "decals": [
+                [
+                  24,
+                  23,
+                  "mark"
+                ],
+                [
+                  366,
+                  33,
+                  "Nº 03",
+                  "r"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "step": 5,
+          "layout": "Split the name Bias into two enormous facing syllables. Suspend a fan of fine folds between them at 600,302. Set the active material low left and six cloth swatches low right.",
+          "mobile": "Print the complete masthead above a pleated 300-wide panel. Move the swatches below the gesture.",
+          "gesture": "Pull either edge to stretch the folds flat. Tap to hold the portrait open. Select another look by its fabric.",
+          "transition": "Lift the centre print into an arch and tuck alternating ridges forward. Separate the name at the spine. Reduce the ridge amplitude at the chosen portrait’s focal point.",
+          "type": "Instrument Serif at 326px for the split wordmark. Set the edition and folio in DM Mono.",
+          "surface": "Warm uncoated stock, carbon type, a soft crease shadow.",
+          "left": "The counterforms, tactile pleats and generous margins borrow the textile studio’s rhythm.",
+          "right": "The entire image is a column system. A compact numbered strip acts as its index.",
+          "colors": [
+            "#eeeae1",
+            "#1c1a16",
+            "#a33219"
+          ],
+          "params": {
+            "fold": [
+              14,
+              24,
+              55,
+              0,
+              0
+            ],
+            "back": "paper",
+            "wide": {
+              "art": [
+                600,
+                303,
+                467,
+                464,
+                0
+              ],
+              "title": [
+                "split",
+                600,
+                282,
+                326
+              ],
+              "menu": [
+                "rail",
+                827,
+                542,
+                333,
+                60
+              ],
+              "caption": [
+                40,
+                523
+              ],
+              "hint": [
+                600,
+                586
+              ],
+              "others": [],
+              "decals": [
+                [
+                  36,
+                  24,
+                  "mark"
+                ],
+                [
+                  1160,
+                  32,
+                  "Collection № 03",
+                  "r"
+                ],
+                [
+                  600,
+                  32,
+                  "STUDIES IN DRAPE",
+                  "c"
+                ]
+              ]
+            },
+            "phone": {
+              "art": [
+                195,
+                294,
+                303,
+                350,
+                0
+              ],
+              "title": [
+                "word",
+                195,
+                58,
+                104
+              ],
+              "menu": [
+                "rail",
+                24,
+                599,
+                342,
+                54
+              ],
+              "caption": [
+                24,
+                518
+              ],
+              "hint": [
+                195,
+                485
+              ],
+              "others": [],
+              "decals": [
+                [
+                  20,
+                  22,
+                  "mark"
+                ],
+                [
+                  369,
+                  30,
+                  "Nº 03",
+                  "r"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "step": 6,
+          "layout": "Carve a black modular masthead across the top. Suspend five unequal widths of material on the left, beside a numbered contents page.",
+          "mobile": "Put the stepped modules underneath a 55px masthead. Dock the six entries in two columns.",
+          "gesture": "Drag the columns together to see the original image. Pick a different entry from the contents.",
+          "transition": "The fine accordion separates into five tabs. Drop alternate ends and open a measured gap. Pass through a flat sheet before recutting, with a broad uninterrupted tab at the face of each look.",
+          "type": "BIAS drawn from five rows of rectangular counters. Use Inter Tight for a generous index.",
+          "surface": "Pale neutral rag with black headings and a vermilion pointer.",
+          "left": "Let the cloth extend past its frame in different lengths like the threads in the monogram.",
+          "right": "The geometric alphabet now owns the skyline and the right-side row order controls the collection.",
+          "colors": [
+            "#e2e2da",
+            "#0a0a09",
+            "#af301b"
+          ],
+          "params": {
+            "fold": [
+              5,
+              4,
+              6,
+              40,
+              8
+            ],
+            "back": "paper",
+            "wide": {
+              "art": [
+                335,
+                352,
+                543,
+                401,
+                0
+              ],
+              "title": [
+                "pixel",
+                600,
+                63,
+                1196,
+                126
+              ],
+              "menu": [
+                "index",
+                687,
+                186,
+                477,
+                307
+              ],
+              "caption": [
+                687,
+                531
+              ],
+              "hint": [
+                335,
+                590
+              ],
+              "others": [],
+              "decals": [
+                [
+                  686,
+                  157,
+                  "Collection / 03"
+                ],
+                [
+                  1164,
+                  157,
+                  "Construction",
+                  "r"
+                ]
+              ]
+            },
+            "phone": {
+              "art": [
+                195,
+                226,
+                305,
+                292,
+                0
+              ],
+              "title": [
+                "pixel",
+                195,
+                29,
+                390,
+                58
+              ],
+              "menu": [
+                "compact",
+                20,
+                441,
+                350,
+                132
+              ],
+              "caption": [
+                20,
+                601
+              ],
+              "hint": [
+                195,
+                406
+              ],
+              "others": [],
+              "decals": []
+            },
+            "focus": [
+              0.697,
+              0.55,
+              0.675,
+              0.536,
+              0.42,
+              0.584
+            ]
+          }
+        },
+        {
+          "step": 7,
+          "layout": "Suspend an ascending staircase of strips from a hairline grid. Let the title sit on the low step and float the swatches up to the opposite corner.",
+          "mobile": "Turn the staircase into a diagonal cut crossing the full column. Balance the black title against the caption below.",
+          "gesture": "Select a swatch and pull horizontally until each strip returns to a common baseline.",
+          "transition": "Break the tabs into a diagonal score. Let the leftmost piece drop while the last rises to the upper rule. Keep neighbouring strips level at the profile.",
+          "type": "Use tightly set Inter Tight in capitals at 127px with a small monospaced running head.",
+          "surface": "Pale drafting blue and black outlines, soft blue-grey rules.",
+          "left": "Translate the repeated vertical monogram on blue paper into a set of descending hems.",
+          "right": "The texture and title both obey twelve measured tracks, interrupted by diagonal movement.",
+          "colors": [
+            "#c2d4db",
+            "#0b141a",
+            "#752a18"
+          ],
+          "params": {
+            "fold": [
+              9,
+              0,
+              0,
+              -134,
+              6
+            ],
+            "back": "grid",
+            "wide": {
+              "art": [
+                705,
+                302,
+                764,
+                436,
+                0
+              ],
+              "title": [
+                "sans",
+                171,
+                525,
+                127
+              ],
+              "menu": [
+                "rail",
+                51,
+                71,
+                318,
+                61
+              ],
+              "caption": [
+                836,
+                527
+              ],
+              "hint": [
+                600,
+                598
+              ],
+              "others": [],
+              "decals": [
+                [
+                  48,
+                  30,
+                  "Plate 03 / Bias cut"
+                ],
+                [
+                  1150,
+                  28,
+                  "mark",
+                  "r"
+                ]
+              ]
+            },
+            "phone": {
+              "art": [
+                195,
+                306,
+                358,
+                369,
+                0
+              ],
+              "title": [
+                "sans",
+                116,
+                63,
+                97
+              ],
+              "menu": [
+                "rail",
+                19,
+                600,
+                352,
+                56
+              ],
+              "caption": [
+                19,
+                513
+              ],
+              "hint": [
+                195,
+                477
+              ],
+              "others": [],
+              "decals": [
+                [
+                  365,
+                  30,
+                  "mark",
+                  "r"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "step": 8,
+          "layout": "Move the gathered cloth to a narrow specimen at far left. Run a full-height ruled catalogue on the right and a compact block wordmark overhead.",
+          "mobile": "Keep a vertical accordion on the left with a tall right-hand index, then place the note and flourish below it.",
+          "gesture": "Open the tight folds to inspect each sample from the ruled catalogue.",
+          "transition": "Collapse the long staircase into a densely pleated column. Expand the six row rules to the right.",
+          "type": "Black rectilinear BIAS mark above a closely set Inter Tight list.",
+          "surface": "White board, black type, thin graphite rules.",
+          "left": "Hold a single shadowed specimen against untouched space and let the fabric dictate the contrast.",
+          "right": "Use the large graphic mark as a shelf and give each row a precise number, title and material.",
+          "colors": [
+            "#faf9f4",
+            "#0e0e0d",
+            "#992618"
+          ],
+          "params": {
+            "fold": [
+              18,
+              20,
+              15,
+              0,
+              2
+            ],
+            "back": "plain",
+            "wide": {
+              "art": [
+                304,
+                334,
+                267,
+                407,
+                0
+              ],
+              "title": [
+                "pixel",
+                299,
+                65,
+                528,
+                77
+              ],
+              "menu": [
+                "index",
+                607,
+                105,
+                557,
+                382
+              ],
+              "caption": [
+                609,
+                528
+              ],
+              "hint": [
+                304,
+                582
+              ],
+              "others": [],
+              "decals": [
+                [
+                  608,
+                  49,
+                  "Construction studies"
+                ],
+                [
+                  1166,
+                  49,
+                  "Season 03",
+                  "r"
+                ]
+              ]
+            },
+            "phone": {
+              "art": [
+                113,
+                271,
+                164,
+                294,
+                0
+              ],
+              "title": [
+                "pixel",
+                194,
+                51,
+                350,
+                66
+              ],
+              "menu": [
+                "index",
+                216,
+                127,
+                155,
+                285
+              ],
+              "caption": [
+                25,
+                530
+              ],
+              "hint": [
+                109,
+                455
+              ],
+              "others": [],
+              "decals": [
+                [
+                  366,
+                  455,
+                  "mark",
+                  "r"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "step": 9,
+          "layout": "Pin the block masthead flush to every top edge. Place a small folded sample in the blank left field with the title dropping to the baseline and a dense numbered list high right.",
+          "mobile": "Let the indexed sample and the tiny material list read down one column under the full-width letter grid.",
+          "gesture": "Open the little proof by pulling across it. Choose a ruled chapter to fit another textile.",
+          "transition": "Slide the numbered rows up to the masthead. Let the sample shrink toward the source’s blank area. At the adjacent source, slide a single opaque mask across the image over 460ms. Keep the receding sheet inside its own column.",
+          "type": "Use the overscale modular alphabet and a second compact season imprint in Inter Tight.",
+          "surface": "White paper with dense black bars and a pale grey header backing.",
+          "left": "The little shadowed photograph acts like the discrete preview inside the studio menu.",
+          "right": "The ruled contents, geometric banner and very low title follow the lecture index.",
+          "colors": [
+            "#ffffff",
+            "#070707",
+            "#9f2819"
+          ],
+          "params": {
+            "fold": [
+              6,
+              3,
+              0,
+              13,
+              2
+            ],
+            "back": "syllabus",
+            "wide": {
+              "art": [
+                294,
+                315,
+                212,
+                260,
+                0
+              ],
+              "title": [
+                "pixel",
+                600,
+                50,
+                1200,
+                100
+              ],
+              "menu": [
+                "index",
+                634,
+                110,
+                546,
+                246
+              ],
+              "caption": [
+                635,
+                416
+              ],
+              "hint": [
+                294,
+                481
+              ],
+              "others": [],
+              "decals": [
+                [
+                  16,
+                  121,
+                  "Design studies × Bias"
+                ],
+                [
+                  590,
+                  121,
+                  "06 looks",
+                  "r"
+                ],
+                [
+                  614,
+                  572,
+                  "BIAS S03",
+                  "large"
+                ]
+              ]
+            },
+            "phone": {
+              "art": [
+                195,
+                179,
+                164,
+                222,
+                0
+              ],
+              "title": [
+                "pixel",
+                195,
+                24,
+                390,
+                48
+              ],
+              "menu": [
+                "index",
+                16,
+                351,
+                358,
+                200
+              ],
+              "caption": [
+                17,
+                581
+              ],
+              "hint": [
+                195,
+                317
+              ],
+              "others": [],
+              "decals": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pattern",
+      "name": "Pattern",
+      "gesture": "Slide a tailor’s circular inspection window over a print to switch between surface and line",
+      "idea": "Move the lens over the photograph to study its cut. Tap the lens to switch between the finished look and its line drawing.",
+      "arc": [
+        "Quiet atelier print on a warm table",
+        "Paired slate drafting board and portrait",
+        "Floating overlapping pin-up proofs on tinted cloth",
+        "Large sewing pattern and small offset front print",
+        "Six overlapping prints on a workbench, a circular window cuts through the top sheet",
+        "Single red drafting plate against a strip of contact prints",
+        "Numbered light table with all six looks spaced out",
+        "Bleached gridded plate facing a contact column",
+        "Chapter index with an enlarged line study"
+      ],
+      "poses": [
+        {
+          "step": 1,
+          "layout": "A solitary portrait lies at an angle on sunlit paper. Let a tall serif list and a pen-drawn B carry the open space.",
+          "mobile": "Keep the open menu in two columns below the print. Place the current look beneath the six destinations.",
+          "gesture": "Trace the sleeve with the inspection ring and tap to turn the print over.",
+          "transition": "Lift one loose sheet from the studio cover. Let the circular mark settle over the folded fabric. At the adjacent source, slide a single opaque mask across the image over 460ms. Keep the receding sheet inside its own column.",
+          "type": "Instrument Serif for the large heading and six quiet navigation entries.",
+          "surface": "Warm sand, brown ink, ivory mount and soft light.",
+          "left": "A physical object catches raking light against a warm wall, like the captured laptop.",
+          "right": "The folio numbers and measured registration ring introduce technical order.",
+          "colors": [
+            "#d3b39b",
+            "#341e13",
+            "#752915"
+          ],
+          "params": {
+            "back": "warm",
+            "lens": [
+              0.63,
+              0.57,
+              0.21,
+              0
+            ],
+            "wide": {
+              "art": [
+                831,
+                296,
+                335,
+                438,
+                9
+              ],
+              "title": [
+                "word",
+                230,
+                93,
+                144
+              ],
+              "menu": [
+                "menu",
+                110,
+                193,
+                373,
+                273
+              ],
+              "caption": [
+                111,
+                511
+              ],
+              "hint": [
+                837,
+                577
+              ],
+              "others": [],
+              "decals": [
+                [
+                  547,
+                  46,
+                  "mark"
+                ]
+              ]
+            },
+            "phone": {
+              "art": [
+                195,
+                224,
+                172,
+                227,
+                7
+              ],
+              "title": [
+                "word",
+                195,
+                45,
+                74
+              ],
+              "menu": [
+                "compact",
+                24,
+                435,
+                344,
+                132
+              ],
+              "caption": [
+                24,
+                590
+              ],
+              "hint": [
+                195,
+                392
+              ],
+              "others": [],
+              "decals": [
+                [
+                  23,
+                  21,
+                  "mark"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "step": 2,
+          "layout": "Place a full-height line drawing on a slate drafting board. Return the portrait as a circular detail against its chalk surface. Place the menu in the warm margin.",
+          "mobile": "Set the dark board between the headline and the illuminated swatch row.",
+          "gesture": "Move the fabric window over the schematic. Tap to study the photograph against the dark support.",
+          "transition": "Reverse the print over the split and square the pale outline with the dark board.",
+          "type": "A high vertical Roman wordmark at 140px with a single-column serif menu.",
+          "surface": "Ink-blue mounting card on natural linen with chalk lines.",
+          "left": "Repeat the studio’s split menu in reverse and adopt its muted slate.",
+          "right": "Translate the title’s linear skeleton into a geometry lesson.",
+          "colors": [
+            "#ebe2d6",
+            "#332522",
+            "#95431b"
+          ],
+          "params": {
+            "back": "draft",
+            "lens": [
+              0.49,
+              0.55,
+              0.31,
+              1
+            ],
+            "wide": {
+              "art": [
+                868,
+                303,
+                384,
+                502,
+                0
+              ],
+              "title": [
+                "word",
+                209,
+                99,
+                140
+              ],
+              "menu": [
+                "menu",
+                91,
+                193,
+                394,
+                288
+              ],
+              "caption": [
+                91,
+                515
+              ],
+              "hint": [
+                869,
+                587
+              ],
+              "others": [],
+              "decals": [
+                [
+                  489,
+                  51,
+                  "mark",
+                  "r"
+                ]
+              ]
+            },
+            "phone": {
+              "art": [
+                195,
+                269,
+                228,
+                298,
+                0
+              ],
+              "title": [
+                "word",
+                195,
+                53,
+                94
+              ],
+              "menu": [
+                "rail",
+                20,
+                594,
+                350,
+                54
+              ],
+              "caption": [
+                21,
+                511
+              ],
+              "hint": [
+                195,
+                465
+              ],
+              "others": [],
+              "decals": []
+            }
+          }
+        },
+        {
+          "step": 3,
+          "layout": "Pin a stack of proofs on quiet blue, opposite a wall of monograms. Use an italic title above the swatches.",
+          "mobile": "Turn the left wall into a narrow panel behind two tucked prints. Place the title high in the untouched space.",
+          "gesture": "Shuffle a proof into the active position by tapping it. Pull the window over the visible folds.",
+          "transition": "Fan the square mounts into a stack, with the active print turning counterclockwise.",
+          "type": "Cormorant Garamond Italic at 218px and a plain DM Sans caption.",
+          "surface": "Soft blue card and a darker blue repeating stamp.",
+          "left": "Bring the diagonal phone on weave into a paper stack, with a new initial on the reverse.",
+          "right": "A fixed alignment line holds the six selectors beneath the italic counterforms.",
+          "colors": [
+            "#b5c9d3",
+            "#2f211c",
+            "#8e321b"
+          ],
+          "params": {
+            "back": "half",
+            "lens": [
+              0.37,
+              0.55,
+              0.28,
+              0
+            ],
+            "wide": {
+              "art": [
+                330,
+                300,
+                315,
+                412,
+                -9
+              ],
+              "title": [
+                "italic",
+                921,
+                159,
+                218
+              ],
+              "menu": [
+                "rail",
+                766,
+                345,
+                339,
+                66
+              ],
+              "caption": [
+                766,
+                485
+              ],
+              "hint": [
+                895,
+                291
+              ],
+              "others": [
+                [
+                  380,
+                  280,
+                  321,
+                  12
+                ],
+                [
+                  273,
+                  294,
+                  329,
+                  -16
+                ],
+                [
+                  391,
+                  346,
+                  291,
+                  3
+                ]
+              ],
+              "decals": [
+                [
+                  1146,
+                  26,
+                  "mark",
+                  "r"
+                ]
+              ]
+            },
+            "phone": {
+              "art": [
+                189,
+                286,
+                206,
+                269,
+                -7
+              ],
+              "title": [
+                "italic",
+                195,
+                54,
+                101
+              ],
+              "menu": [
+                "rail",
+                20,
+                594,
+                350,
+                57
+              ],
+              "caption": [
+                21,
+                510
+              ],
+              "hint": [
+                195,
+                477
+              ],
+              "others": [
+                [
+                  224,
+                  278,
+                  211,
+                  12
+                ],
+                [
+                  149,
+                  284,
+                  213,
+                  -18
+                ]
+              ],
+              "decals": []
+            }
+          }
+        },
+        {
+          "step": 4,
+          "layout": "A tracing fills the page to the left, and a small angled proof overlaps its lower corner. Keep the name and swatches on the right.",
+          "mobile": "Make the drawing the dominant image and pin a single neighbouring proof over one corner.",
+          "gesture": "Drag the aperture on the line drawing to see the finished textile. Tap for the reverse view.",
+          "transition": "Slide the active sheet out of the dark stack, tip it upright and exchange its emulsion for tracing paper.",
+          "type": "Large Instrument Serif letters, quiet archival numerals underneath.",
+          "surface": "Parchment mount and blue pencil lines on ivory paper.",
+          "left": "The pale studio table and off-axis mounted portrait retain the identity designer’s touch.",
+          "right": "Trace the garment’s visible layers in the same pose as the photograph.",
+          "colors": [
+            "#ede2ce",
+            "#342219",
+            "#903a22"
+          ],
+          "params": {
+            "back": "paper",
+            "lens": [
+              0.53,
+              0.48,
+              0.32,
+              1
+            ],
+            "wide": {
+              "art": [
+                373,
+                300,
+                402,
+                523,
+                0
+              ],
+              "title": [
+                "word",
+                895,
+                171,
+                209
+              ],
+              "menu": [
+                "rail",
+                743,
+                359,
+                351,
+                65
+              ],
+              "caption": [
+                747,
+                476
+              ],
+              "hint": [
+                369,
+                597
+              ],
+              "others": [
+                [
+                  597,
+                  442,
+                  155,
+                  12
+                ]
+              ],
+              "decals": [
+                [
+                  1160,
+                  34,
+                  "mark",
+                  "r"
+                ],
+                [
+                  892,
+                  303,
+                  "Pattern studies",
+                  "c"
+                ]
+              ]
+            },
+            "phone": {
+              "art": [
+                169,
+                258,
+                242,
+                317,
+                0
+              ],
+              "title": [
+                "word",
+                282,
+                46,
+                71
+              ],
+              "menu": [
+                "rail",
+                23,
+                595,
+                344,
+                58
+              ],
+              "caption": [
+                24,
+                503
+              ],
+              "hint": [
+                195,
+                462
+              ],
+              "others": [
+                [
+                  323,
+                  342,
+                  85,
+                  12
+                ]
+              ],
+              "decals": [
+                [
+                  24,
+                  21,
+                  "mark"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "step": 5,
+          "layout": "Lay all six proofs in an uneven spread on pale blue graph paper. Place the active portrait on top, with a movable circular aperture into its pattern.",
+          "mobile": "Let the loose prints peek from the sides of the active sheet. Put the six precise targets underneath.",
+          "gesture": "Drag the lens across a print. Tap to turn it into the line drawing with the photograph inside the aperture. Drag a spare print to reposition it or tap to select.",
+          "transition": "Bring the full spread onto the cutting mat. Keep the inspection ring anchored to the same point on the garment.",
+          "type": "An oversized narrow serif name in the upper left with practical monospaced notations.",
+          "surface": "Blued cutting mat, white proof edges and graphite tracing lines.",
+          "left": "Unposed paper, a calligraphic name and tactile layers borrow the casual tabletop arrangement.",
+          "right": "The light grid indexes the pattern. A six-frame collection replaces the timed lessons.",
+          "colors": [
+            "#bbd0dc",
+            "#172027",
+            "#882e1a"
+          ],
+          "params": {
+            "back": "grid",
+            "lens": [
+              0.43,
+              0.58,
+              0.26,
+              0
+            ],
+            "wide": {
+              "art": [
+                600,
+                308,
+                335,
+                438,
+                -6
+              ],
+              "title": [
+                "word",
+                135,
+                78,
+                150
+              ],
+              "menu": [
+                "rail",
+                824,
+                536,
+                341,
+                60
+              ],
+              "caption": [
+                37,
+                523
+              ],
+              "hint": [
+                600,
+                585
+              ],
+              "others": [
+                [
+                  305,
+                  290,
+                  215,
+                  -14
+                ],
+                [
+                  875,
+                  234,
+                  206,
+                  11
+                ],
+                [
+                  1063,
+                  318,
+                  162,
+                  -6
+                ],
+                [
+                  149,
+                  343,
+                  159,
+                  5
+                ],
+                [
+                  816,
+                  398,
+                  156,
+                  16
+                ]
+              ],
+              "decals": [
+                [
+                  1162,
+                  35,
+                  "Pattern room   /   03",
+                  "r"
+                ]
+              ]
+            },
+            "phone": {
+              "art": [
+                195,
+                286,
+                245,
+                320,
+                -6
+              ],
+              "title": [
+                "word",
+                195,
+                56,
+                104
+              ],
+              "menu": [
+                "rail",
+                22,
+                597,
+                346,
+                56
+              ],
+              "caption": [
+                22,
+                512
+              ],
+              "hint": [
+                195,
+                480
+              ],
+              "others": [
+                [
+                  58,
+                  245,
+                  134,
+                  -17
+                ],
+                [
+                  345,
+                  291,
+                  140,
+                  13
+                ]
+              ],
+              "decals": [
+                [
+                  25,
+                  22,
+                  "mark"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "step": 6,
+          "layout": "Lock a vermilion masthead above three small studies at right. Set a cropped shoulder study at the left with a clear vertical gutter.",
+          "mobile": "Hang a full-width cropped plate under the block title. Return the primary selectors to a clear bottom row.",
+          "gesture": "Sweep the lens over the cropped fabric. Tap for its tracing, or pin a smaller proof in front.",
+          "transition": "Square the leading plate and pull the surrounding prints into a three-frame row. Move the lens with the shoulder.",
+          "type": "A hard black modular masthead and short utilitarian sans labels.",
+          "surface": "Signal vermilion stock with black ink and warm white print borders.",
+          "left": "Use the portrait as a sampled detail set in the handmade monogram’s place.",
+          "right": "One module now determines the print run and how the wordmark locks to it.",
+          "colors": [
+            "#ee502c",
+            "#140e0b",
+            "#251412"
+          ],
+          "params": {
+            "back": "plain",
+            "lens": [
+              0.5,
+              0.42,
+              0.23,
+              0
+            ],
+            "wide": {
+              "art": [
+                295,
+                329,
+                422,
+                461,
+                0
+              ],
+              "title": [
+                "pixel",
+                873,
+                105,
+                561,
+                145
+              ],
+              "menu": [
+                "rail",
+                672,
+                519,
+                352,
+                62
+              ],
+              "caption": [
+                671,
+                401
+              ],
+              "hint": [
+                315,
+                602
+              ],
+              "others": [
+                [
+                  680,
+                  290,
+                  113,
+                  0
+                ],
+                [
+                  852,
+                  290,
+                  113,
+                  0
+                ],
+                [
+                  1024,
+                  290,
+                  113,
+                  0
+                ]
+              ],
+              "decals": []
+            },
+            "phone": {
+              "art": [
+                195,
+                251,
+                270,
+                337,
+                0
+              ],
+              "title": [
+                "pixel",
+                195,
+                31,
+                390,
+                62
+              ],
+              "menu": [
+                "rail",
+                22,
+                599,
+                346,
+                56
+              ],
+              "caption": [
+                21,
+                510
+              ],
+              "hint": [
+                195,
+                467
+              ],
+              "others": [],
+              "decals": []
+            }
+          }
+        },
+        {
+          "step": 7,
+          "layout": "Light all six negatives in a single straight line. The inspected plate is nearly double width. Use the empty row above for a low black title.",
+          "mobile": "Reflow five negatives into a short proof strip below a single active frame, with a page title taking the top row.",
+          "gesture": "Use the five surrounding prints as direct navigation. Drag the loupe in either direction on the selected negative.",
+          "transition": "Retire the red support and level all six prints on the same centre line.",
+          "type": "Inter Tight capitals with close tracking and a smaller numeric key.",
+          "surface": "Black light table with white registration marks and silver gelatin edges.",
+          "left": "The six small objects appear individually mounted and lit like brand samples.",
+          "right": "Regular courses with one double column replace editorial overlap.",
+          "colors": [
+            "#1a1a18",
+            "#f3f1e9",
+            "#f8b68c"
+          ],
+          "params": {
+            "back": "blackgrid",
+            "lens": [
+              0.59,
+              0.56,
+              0.29,
+              0
+            ],
+            "wide": {
+              "art": [
+                572,
+                302,
+                281,
+                367,
+                0
+              ],
+              "title": [
+                "sans",
+                169,
+                64,
+                93
+              ],
+              "menu": [
+                "contacts",
+                0,
+                0,
+                1,
+                1
+              ],
+              "caption": [
+                38,
+                519
+              ],
+              "hint": [
+                569,
+                556
+              ],
+              "others": [
+                [
+                  103,
+                  302,
+                  133,
+                  0
+                ],
+                [
+                  283,
+                  302,
+                  133,
+                  0
+                ],
+                [
+                  824,
+                  302,
+                  124,
+                  0
+                ],
+                [
+                  965,
+                  302,
+                  124,
+                  0
+                ],
+                [
+                  1106,
+                  302,
+                  124,
+                  0
+                ]
+              ],
+              "decals": [
+                [
+                  1155,
+                  44,
+                  "Contact sheet / 03",
+                  "r"
+                ],
+                [
+                  1146,
+                  539,
+                  "mark",
+                  "r"
+                ]
+              ]
+            },
+            "phone": {
+              "art": [
+                195,
+                236,
+                218,
+                285,
+                0
+              ],
+              "title": [
+                "sans",
+                123,
+                44,
+                74
+              ],
+              "menu": [
+                "contacts",
+                0,
+                0,
+                1,
+                1
+              ],
+              "caption": [
+                21,
+                568
+              ],
+              "hint": [
+                195,
+                405
+              ],
+              "others": [
+                [
+                  47,
+                  467,
+                  56,
+                  0
+                ],
+                [
+                  121,
+                  467,
+                  56,
+                  0
+                ],
+                [
+                  195,
+                  467,
+                  56,
+                  0
+                ],
+                [
+                  269,
+                  467,
+                  56,
+                  0
+                ],
+                [
+                  343,
+                  467,
+                  56,
+                  0
+                ]
+              ],
+              "decals": [
+                [
+                  364,
+                  21,
+                  "03 / 06",
+                  "r"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "step": 8,
+          "layout": "Put a pair of contact exposures on a narrow white margin and the larger inspected drawing inside graph paper at right. Set a blunt block label above the contacts.",
+          "mobile": "Move the contacts beside the active drawing below a small strip of modular type.",
+          "gesture": "Move the magnifier across the blueprint. Select a nearby proof to bring it to scale.",
+          "transition": "Turn the six exposures into a vertical sample and enlarge one negative into its line diagram.",
+          "type": "Bold black pixel stencil on the left, small sans construction note below it.",
+          "surface": "Cool gridded paper and indigo tracing lines with neutral photographs.",
+          "left": "Offset the large drawing with a pair of personal keepsakes.",
+          "right": "A narrow masthead now sits within the measured left field and a full-height guide grid.",
+          "colors": [
+            "#f2f1ee",
+            "#161717",
+            "#982819"
+          ],
+          "params": {
+            "back": "rightgrid",
+            "lens": [
+              0.57,
+              0.39,
+              0.25,
+              1
+            ],
+            "wide": {
+              "art": [
+                881,
+                299,
+                358,
+                468,
+                0
+              ],
+              "title": [
+                "pixel",
+                273,
+                93,
+                490,
+                125
+              ],
+              "menu": [
+                "rail",
+                54,
+                506,
+                352,
+                67
+              ],
+              "caption": [
+                55,
+                386
+              ],
+              "hint": [
+                882,
+                587
+              ],
+              "others": [
+                [
+                  130,
+                  262,
+                  115,
+                  0
+                ],
+                [
+                  285,
+                  262,
+                  115,
+                  0
+                ]
+              ],
+              "decals": [
+                [
+                  526,
+                  235,
+                  "mark",
+                  "r"
+                ]
+              ]
+            },
+            "phone": {
+              "art": [
+                243,
+                254,
+                210,
+                274,
+                0
+              ],
+              "title": [
+                "pixel",
+                155,
+                48,
+                273,
+                58
+              ],
+              "menu": [
+                "rail",
+                19,
+                593,
+                352,
+                60
+              ],
+              "caption": [
+                20,
+                501
+              ],
+              "hint": [
+                195,
+                448
+              ],
+              "others": [
+                [
+                  62,
+                  180,
+                  73,
+                  0
+                ],
+                [
+                  62,
+                  313,
+                  73,
+                  0
+                ]
+              ],
+              "decals": []
+            }
+          }
+        },
+        {
+          "step": 9,
+          "layout": "One quiet line drawing sits above a small modular footer. Place dense chapter rows flush against a full-width black masthead.",
+          "mobile": "Condense the drawing to fit the upper section with the rule index underneath.",
+          "gesture": "Hold the aperture over the drafting lines to see the original material. Select another construction in the index.",
+          "transition": "Dissolve the contact column into numbered rows while the pattern slides into the left field. At the adjacent source, slide a single opaque mask across the image over 460ms. Keep the receding sheet inside its own column.",
+          "type": "A full-width stepped BIAS, a tightly tracked low folio and plain Inter Tight labels.",
+          "surface": "Black ink on white with hairline grey divisions.",
+          "left": "The monogram’s looping outlines become continuous drape studies.",
+          "right": "The syllabus header and rigid chapter field take over the entire layout.",
+          "colors": [
+            "#ffffff",
+            "#090908",
+            "#94361f"
+          ],
+          "params": {
+            "back": "syllabus",
+            "lens": [
+              0.44,
+              0.64,
+              0.23,
+              1
+            ],
+            "wide": {
+              "art": [
+                301,
+                314,
+                262,
+                343,
+                0
+              ],
+              "title": [
+                "pixel",
+                600,
+                47,
+                1200,
+                94
+              ],
+              "menu": [
+                "index",
+                615,
+                110,
+                566,
+                260
+              ],
+              "caption": [
+                617,
+                414
+              ],
+              "hint": [
+                301,
+                516
+              ],
+              "others": [],
+              "decals": [
+                [
+                  14,
+                  111,
+                  "Pattern / 03"
+                ],
+                [
+                  587,
+                  574,
+                  "BIAS S03",
+                  "large"
+                ]
+              ]
+            },
+            "phone": {
+              "art": [
+                195,
+                185,
+                166,
+                217,
+                0
+              ],
+              "title": [
+                "pixel",
+                195,
+                27,
+                390,
+                54
+              ],
+              "menu": [
+                "index",
+                17,
+                351,
+                356,
+                203
+              ],
+              "caption": [
+                18,
+                589
+              ],
+              "hint": [
+                195,
+                316
+              ],
+              "others": [],
+              "decals": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "director": "motif.director/1",
+  "revision": "motif.interactive/1",
+  "digest": "359a9c9d55d732c4c2f1d1b03ae3dc2814e26704bb33bb3c63585fd2e01f6a7f",
+  "sources": [
+    {
+      "id": "zeitler",
+      "name": "Zeitler Design",
+      "url": "https://zeitlerdesign.com/",
+      "img": "./evidence/2.jpg"
+    },
+    {
+      "id": "grids",
+      "name": "Grids S03",
+      "url": "https://grids03.obys.agency/",
+      "img": "./evidence/8.jpg"
+    }
+  ],
+  "brief": "Browse six looks from one experimental fashion collection and inspect the construction of each garment."
+}

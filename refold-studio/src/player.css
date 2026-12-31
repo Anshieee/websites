@@ -1,0 +1,343 @@
+body[data-mode='fold'] #desk {
+  background: radial-gradient(ellipse at 48% 40%, var(--panel), var(--raised) 72%, var(--pale));
+}
+body[data-mode='fold'] #top {
+  z-index: 1;
+}
+#viewer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+#viewer canvas {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: grab;
+}
+#viewer canvas:active {
+  cursor: grabbing;
+}
+#viewer canvas:focus-visible {
+  outline-offset: -5px;
+}
+#loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+}
+#camera,
+.zoom {
+  position: absolute;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  box-shadow: 0 2px 5px #00000009;
+  border-radius: 10px;
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+}
+#camera {
+  top: 16px;
+  left: 24px;
+}
+#camera button {
+  font-size: 13px;
+  padding: 6px 10px;
+  color: var(--secondary);
+}
+#camera button[aria-pressed='true'] {
+  background: var(--pale);
+  color: var(--ink);
+}
+.zoom {
+  flex-direction: column;
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.gesture {
+  position: absolute;
+  right: 25px;
+  bottom: 15px;
+  pointer-events: none;
+  color: var(--muted);
+  font-size: 13px;
+}
+#chapters {
+  display: grid;
+  gap: 4px;
+  margin-top: 13px;
+}
+#chapters button {
+  padding: 8px;
+  text-align: left;
+  white-space: normal;
+  justify-content: flex-start;
+  gap: 10px;
+  font-weight: 500;
+}
+#chapters button span {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  flex: none;
+  background: var(--raised);
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 600;
+}
+#chapters .past span {
+  background: var(--raised);
+  color: var(--accent);
+}
+#chapters .current {
+  background: var(--pale);
+  color: var(--ink);
+  font-weight: 600;
+}
+#chapters .current span {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+#how .miniMap {
+  margin-bottom: 0;
+}
+#mm {
+  width: 100%;
+  margin: 8px 0;
+}
+#transport {
+  padding: 18px 22px;
+  width: min(690px, calc(100% - 42px));
+  margin: 3px auto 22px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 4px 18px #0000000d;
+}
+.stepSummary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+#phaseCount {
+  color: var(--ink);
+  background: var(--raised);
+  font-size: 13px;
+  border-radius: 7px;
+  padding: 3px 9px;
+  font-variant-numeric: tabular-nums;
+}
+#stepText {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 6px;
+  min-height: 2.9em;
+  max-width: 65ch;
+}
+.transportRow {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-top: 8px;
+}
+#play {
+  border-radius: 100%;
+  background: var(--accent);
+  width: 44px;
+  height: 44px;
+  color: var(--on-accent);
+  flex-shrink: 0;
+}
+#play:hover {
+  background: var(--accent);
+}
+#play[data-state='play'] path {
+  fill: var(--on-accent);
+}
+#scrub {
+  flex: 1;
+  min-width: 25px;
+  appearance: none;
+  height: 28px;
+  padding: 0;
+  background: linear-gradient(to right, var(--accent) var(--done), var(--pale) var(--done)) center / 100%
+    5px no-repeat;
+  cursor: pointer;
+  margin: 0 8px;
+}
+#scrub::-moz-range-thumb {
+  background: var(--accent);
+  border: 2px solid var(--line);
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px #00000044;
+}
+#scrub::-webkit-slider-thumb {
+  appearance: none;
+  background: var(--accent);
+  border: 2px solid var(--line);
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px #00000044;
+}
+#time {
+  font-size: 13px;
+  color: var(--secondary);
+  font-variant-numeric: tabular-nums;
+  min-width: 42px;
+}
+#speed {
+  width: auto;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 8px;
+  margin: 0 3px 0 0;
+  cursor: pointer;
+}
+#jumpEnd {
+  font-size: 13px;
+}
+@media (max-height: 760px) {
+  #transport {
+    margin-bottom: 12px;
+    padding: 13px 17px;
+  }
+  #chapters button {
+    padding: 6px;
+  }
+}
+@media (max-width: 1040px) {
+  #transport {
+    padding: 14px;
+    width: calc(100% - 26px);
+  }
+  .transportRow {
+    gap: 4px;
+  }
+  #camera {
+    left: 14px;
+    top: 12px;
+  }
+  .zoom {
+    right: 14px;
+  }
+  .gesture {
+    right: 14px;
+  }
+  #camera button {
+    padding: 6px 8px;
+  }
+}
+@media (min-width: 781px) and (max-width: 886px) {
+  #time {
+    display: none;
+  }
+  .transportRow button.square {
+    padding: 6px;
+  }
+  #scrub {
+    margin: 0 4px;
+  }
+}
+@media (max-width: 780px) {
+  body[data-mode='fold'] #board {
+    height: clamp(286px, 42svh, 480px);
+  }
+  body.wide[data-mode='fold'] #board {
+    height: calc(100svh - 360px);
+  }
+  #viewer {
+    overflow: visible;
+  }
+  #camera {
+    top: -37px;
+    left: auto;
+    right: 56px;
+    z-index: 2;
+  }
+  body[data-mode='fold'] #top {
+    z-index: auto;
+  }
+  body[data-mode='fold'] #doc {
+    max-width: calc(100% - 213px);
+  }
+  #camera button {
+    font-size: 12px;
+    padding: 5px 7px;
+  }
+  .zoom {
+    right: 10px;
+    padding: 2px;
+  }
+  .zoom button {
+    padding: 6px;
+  }
+  .gesture {
+    font-size: 11px;
+    bottom: 7px;
+  }
+  #transport {
+    margin-bottom: 12px;
+    padding: 12px;
+  }
+  #stepText {
+    font-size: 13px;
+    min-height: 3em;
+  }
+  #chapter {
+    font-size: 17px;
+  }
+  .transportRow {
+    gap: 2px;
+  }
+  .transportRow .square {
+    padding: 6px;
+  }
+  #scrub {
+    margin: 0 6px;
+  }
+  #play {
+    width: 38px;
+    height: 38px;
+  }
+  #speed {
+    padding: 7px 3px;
+  }
+  #jumpEnd {
+    padding: 7px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 500px) {
+  #time {
+    display: none;
+  }
+  #how .miniMap {
+    margin-top: 12px;
+  }
+}
+@media (max-width: 368px) {
+  #jumpEnd {
+    padding: 6px 4px;
+  }
+  #speed {
+    padding: 6px 0;
+  }
+  .transportRow button.square {
+    padding: 4px;
+  }
+  #transport {
+    width: calc(100% - 14px);
+    padding: 10px;
+  }
+}

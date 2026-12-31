@@ -1,0 +1,3 @@
+# Original release recovery source
+
+Exact files extracted without edits from the archived After-Hours-Hosted-Reflection-Source.zip at Anshieee/kelp-packets commit 63bde6501cc594dcb8fc7e3dac59ab4d92272613, path projects/raincheck/offline/After-Hours-Hosted-Reflection-Source.zip. Source ZIP Git blob: 9fbac95d232eb88fc70e2508b115ff603746d2b8. Source ZIP SHA256: 93767c23b6040e3cdfe6cf224ef72779874b5450699875343afe6210153fe94e. All ZIP CRC and path checks passed. No credentials matched the source scan. These are original release QA/build recovery scripts and UI authoring code; not the full precompiled game engine source. See README.md for input dependencies and reproduction steps. No scripts were executed.

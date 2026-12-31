@@ -1,0 +1,22 @@
+[
+"Paperback City",
+"The long shelf",
+"The alignment grid turns into a tower seen from above. Unstack its storeys into a path of individual pages.",
+[
+["gate"],
+["steps"],
+["cut"]
+],
+"vertical",
+14,
+"Drag to lift a floor",
+"Drag to isolate a storey",
+[
+["b",550,320,1100,640,"#152ab9",0],
+["t",28,74,"Paperback City","Fine",77,"#fff5cf",-2,"start"],
+["t",1074,56,"AN EXERCISE IN STRUCTURE","Mono",16,"#fff5cf",1,"end"],
+["g","608:573:550",320,[["g","i 6.5 - 0:0:76 * i 27 * p + sin 10:77:8 * +","i 6.5 - -18:-31:-20 * f 30 * - q f * 67 * -",[["p",0,0,"M-215 0L-16 89L215 0V16L-16 109L-215 16Z","#a4a4d5",{"s":"#101965","sw":2}],["p",0,0,"M-215 0L-16 89V109L-215 16Z","#ff5036"],["p",0,0,"M-215 0L16 -92L215 0L-16 89Z","#faf5df",{"s":"#101965","sw":2}],["p",0,0,"M-134 0L13 -62L137 -4L-14 58Z","#152ab9"],["t",0,16,["14","13","12","11","10","09","08","07","06","05","04","03","02","01"],"Book",50,"#fff",-2,"middle"]],{"n":14,"z":"1.2:1:.44 f .23 * +","r":"i 6.5 - 0:0:8 * q f * 28 * +"}]]],
+["t",31,605,"01—14","Tight",56,"#faf5df",-3,"start"],
+["t",1069,605,"Building in print","Italic",40,"#faf5df",-1,"end"]
+]
+]
