@@ -7,7 +7,8 @@ const paperEase='cubic-bezier(.2,.74,.18,1)';
 const num=n=>String(n).padStart(2,'0');
 const icon=(id,extra='')=>'<svg class="icon '+extra+'" aria-hidden="true"><use href="#'+id+'"/></svg>';
 const range=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
-const site=slug=>'https://'+slug+'.ansh-chauhan-6902.chatgpt.site/';
+const siteUrls={'motif':'https://motif.kl9p0g.workers.dev/','kelp-assistant':'https://kelp-app.vercel.app/','motif-compose':'https://motif-compose.vercel.app/'};
+const site=slug=>siteUrls[slug]||'https://ansh-chauhan.vercel.app/';
 const projects=[
   {
     id:'motif',name:'Motif',slug:'motif',kind:'Design archive',board:'#ff5027',ink:'#19150f',
