@@ -2,27 +2,27 @@
 
 Source for every website Ansh owns, one folder per site. Each folder holds the source as archived in the private `chatgpt-archive` backup on 24 December 2026, extracted from the archive's own source ZIPs, plus the archive's `HANDOFF.md`, `SAVED-VERSIONS.md` and checksum manifests where it recorded them.
 
-Every live URL below was loaded on 1 January 2027 and the page it served was compared with the folder's own built `index.html`. Eight matched byte for byte. Two folders have no working deployment.
+Every live URL below was loaded on 1 January 2027 and the page it served was compared with the folder's own built `index.html`. Nine matched byte for byte. `motif` serves its own page at its new address but the folder holds source only, so there was no built file to compare it against.
 
 | Folder | Site | Live URL | Host | Files | Source last touched |
 | --- | --- | --- | --- | --- | --- |
-| `motif` | Motif, web design library | none, see below | none | 625 | 2026-12-24 |
+| `motif` | Motif, web design library | https://motif.kl9p0g.workers.dev | Cloudflare Workers | 625 | 2026-12-24 |
 | `motif-compose` | Motif Compose | https://motif-compose.vercel.app | Vercel | 290 | 2026-12-24 |
 | `motif-remix` | Motif Remix | https://motif-remix.vercel.app | Vercel | 322 | 2026-12-24 |
 | `ansh-chauhan` | Portfolio | https://ansh-chauhan.vercel.app | Vercel | 163 | 2026-12-24 |
 | `split-cubing` | split., speedcubing analytics | https://split-cubing.vercel.app | Vercel | 11 | 2026-12-24 |
 | `minellion-training` | Minellion, Training Grounds | https://minellion-training.vercel.app | Vercel | 41 | 2026-12-24 |
 | `rubiks-cube-stats` | split., cubing analytics, single-file snapshot | https://rubiks-cube-stats.vercel.app | Vercel | 2 | 2026-12-24 |
-| `raincheck-site` | After Hours: Raincheck, WebGL2 game | none, see below | none | 29 | 2026-12-24 |
+| `raincheck-site` | After Hours: Raincheck, WebGL2 game | https://after-hours-raincheck.pages.dev | Cloudflare Pages | 29 | 2026-12-24 |
 | `refold-studio` | Refold Studio | https://refold-studio.vercel.app | Vercel, with a Render mirror at https://refold.onrender.com | 126 | 2026-12-24 |
 | `five-workshops` | Five Workshops, the Refold "Five ways to use Refold" edition | https://five-workshops-site.vercel.app | Vercel | 120 | 2026-12-24 |
 
-## Sites with no live URL
+## Addresses that are not these sites
 
-- **motif**. `https://motif.vercel.app` belongs to a different app: a shadcn demo dashboard with placeholder "Baskets" cards and colleagues named Justin, Jimi, Thijs, Daan and Tobias. It is not the design library. The original address, `https://motif.ansh-chauhan-6902.chatgpt.site`, returns 404. A Cloudflare Worker deployment is prepared at `https://motif.kl9p0g.workers.dev`, but that host answers "There is nothing here yet", so the site is not serving there yet. The folder's own `README.md` is still the starter template's, which is why it reads "Sites Vinext starter".
+- **motif**. `https://motif.vercel.app` belongs to a different app: a shadcn demo dashboard with placeholder "Baskets" cards and colleagues named Justin, Jimi, Thijs, Daan and Tobias. It is not the design library. The original address, `https://motif.ansh-chauhan-6902.chatgpt.site`, returns 404. The folder's own `README.md` is still the starter template's, which is why it reads "Sites Vinext starter".
 - **raincheck-site**. `https://raincheck-site.vercel.app` now serves a different project, a fuel price product also called Raincheck, with the headline "Get gas at your own price". It is not the After Hours game. The original address, `https://after-hours-raincheck.ansh-chauhan-6902.chatgpt.site`, returns 404.
 
-## Two rows that changed on 1 January 2027
+## Rows that changed on 1 January 2027
 
 - `motif` pointed at `https://motif.vercel.app`, which serves a different app.
 - `five-workshops` pointed at a `...-git-main-...` preview URL that redirects to a Vercel login. The public deployment is `https://five-workshops-site.vercel.app`. Its page title reads "Refold Studio 7.2" because Five Workshops is built from the Refold codebase, but the page it serves is the Five Workshops gallery, "Five ways to use Refold", and its built HTML is byte for byte the file in `five-workshops/dist`.
