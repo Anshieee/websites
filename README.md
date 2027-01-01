@@ -4,6 +4,10 @@ Source for every website Ansh owns, one folder per site. Each folder holds the s
 
 Every live URL below was loaded on 1 January 2027 and the page it served was compared with the folder's own built `index.html`. Nine matched byte for byte. `motif` serves its own page at its new address but the folder holds source only, so there was no built file to compare it against.
 
+| [Motif](https://motif.kl9p0g.workers.dev) | [Portfolio](https://ansh-chauhan.vercel.app) |
+| --- | --- |
+| [<img src="media/motif.webp" width="400" alt="Motif: a wall of website covers, then the atlas and ring views, then one site's colours and screenshots">](https://motif.kl9p0g.workers.dev) | [<img src="media/portfolio.webp" width="400" alt="Portfolio: scrolling from a painted building past the Kelp, Motif and Compose sections to a desk by the sea">](https://ansh-chauhan.vercel.app) |
+
 | Folder | Site | Live URL | Host | Files | Source last touched |
 | --- | --- | --- | --- | --- | --- |
 | `motif` | Motif, web design library | https://motif.kl9p0g.workers.dev | Cloudflare Workers | 625 | 2026-12-24 |
@@ -42,4 +46,4 @@ Most folders are static: serve the folder, or its `dist/` where one exists, with
 
 ## Provenance
 
-Extracted from the private `chatgpt-archive` backup: the archived source ZIPs were unpacked in place and every non-website folder (exams, spreadsheets, research archives, the Raincheck Blender parts) was dropped. Nothing was rebuilt or edited. The original archive is unchanged and still holds the ZIPs, the Motif Remix v1 snapshot and the older portfolio preview.
+Extracted from the private `chatgpt-archive` backup: the archived source ZIPs were unpacked in place and every non-website folder (exams, spreadsheets, research archives, the Raincheck Blender parts) was dropped. Nothing was rebuilt. One edit since: in `ansh-chauhan`, the Kelp, Motif and Compose links now point at live addresses instead of the dead `chatgpt.site` ones. The original archive is unchanged and still holds the ZIPs, the Motif Remix v1 snapshot and the older portfolio preview.
